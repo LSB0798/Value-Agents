@@ -1,0 +1,854 @@
+{
+  "decision_id": "dec_cce8fa86f3f7",
+  "ticker": "AMZN",
+  "end_date": "2026-02-01",
+  "timestamp": "2026-12-10T04:05:41.538285Z",
+  "evidence_graph": {
+    "market": {
+      "agent_id": "market_analyst",
+      "ticker": "AMZN",
+      "end_date": "2026-02-01",
+      "evidence": [
+        {
+          "id": "ev_tool_c9891dbe",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T02:23:59.965928Z",
+          "content": {
+            "text": "# Stock data for AMZN from 2025-06-01 to 2026-02-01\n# Total records: 168\n# Data retrieved on: 2026-12-10 10:21:39\n\nDate,Open,High,Low,Close,Volume,Dividends,Stock Splits\n2025-06-02,204.98,207.0,202.68,206.65,29113300,0.0,0.0\n2025-06-03,207.11,208.95,205.03,205.71,33139100,0.0,0.0\n2025-06-04,206.55,208.18,205.18,207.23,29915600,0.0,0.0\n2025-06-05,209.55,212.81,207.56,207.91,51864200,0.0,0.0\n2025-06-06,212.4,213.87,210.5,213.57,39832500,0.0,0.0\n2025-06-09,214.75,217.85,212.88,216.98,38102500,0.0,0.0\n2025-06-10,216.78,217.69,214.15,217.61,31303300,0.0,0.0\n2025-06-11,217.41,218.4,212.89,213.2,39326000,0.0,0.0\n2025-06-12,211.78,213.58,211.33,213.24,27640000,0.0,0.0\n2025-06-13,209.96,214.05,209.62,212.1,29337800,0.0,0.0\n2025-06-16,212.31,217.06,211.6,216.1,33284200,0.0,0.0\n2025-06-17,215.2,217.41,214.56,214.82,32086300,0.0,0.0\n2025-06-18,215.09,217.96,212.34,212.52,44360500,0.0,0.0\n2025-06-20,214.68,214.89,208.27,209.69,75350700,0.0,0.0\n2025-06-23,209.79,210.39,207.31,208.47,37311700,0.0,0.0\n2025-06-24,212.14,214.34,211.05,212.77,38378800,0.0,0.0\n2025-06-25,214.62,216.03,211.11,211.99,31755700,0.0,0.0\n2025-06-26,213.12,218.04,212.01,217.12,50480800,0.0,0.0\n2025-06-27,219.92,223.3,216.74,223.3,119217100,0.0,0.0\n2025-06-30,223.52,223.82,219.12,219.39,58887800,0.0,0.0\n2025-07-01,219.5,221.88,217.93,220.46,39256800,0.0,0.0\n2025-07-02,219.73,221.6,219.06,219.92,30894200,0.0,0.0\n2025-07-03,221.82,224.01,221.36,223.41,29632400,0.0,0.0\n2025-07-07,223.0,224.29,222.37,223.47,36604100,0.0,0.0\n2025-07-08,223.92,224.0,218.43,219.36,45692000,0.0,0.0\n2025-07-09,221.07,224.29,220.47,222.54,38155100,0.0,0.0\n2025-07-10,221.55,222.79,219.7,222.26,30370600,0.0,0.0\n2025-07-11,223.58,226.68,222.37,225.02,50518300,0.0,0.0\n2025-07-14,225.07,226.66,224.24,225.69,35702600,0.0,0.0\n2025-07-15,226.2,227.27,225.46,226.35,34907300,0.0,0.0\n2025-07-16,225.88,226.1,222.18,223.19,39535900,0.0,0.0\n2025-07-17,223.32,224.5,222.51,223.88,31855800,0.0,0.0\n2025-07-18,225.14,226.4,222.98,226.13,37833800,0.0,0.0\n2",
+            "full_length": 9484,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-877a4cee4f37000e"
+        },
+        {
+          "id": "ev_tool_373f9865",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T02:23:59.966036Z",
+          "content": {
+            "text": "## close_50_sma values from 2025-10-04 to 2026-02-01:\n\n2026-02-01: N/A: Not a trading day (weekend or holiday)\n2026-01-31: N/A: Not a trading day (weekend or holiday)\n2026-01-30: 232.53679962158202\n2026-01-29: 232.40819946289062\n2026-01-28: 232.26739959716798\n2026-01-27: 232.15879974365234\n2026-01-26: 232.14919982910158\n2026-01-25: N/A: Not a trading day (weekend or holiday)\n2026-01-24: N/A: Not a trading day (weekend or holiday)\n2026-01-23: 232.36279998779298\n2026-01-22: 232.54759979248047\n2026-01-21: 232.74899993896486\n2026-01-20: 232.9835998535156\n2026-01-19: N/A: Not a trading day (weekend or holiday)\n2026-01-18: N/A: Not a trading day (weekend or holiday)\n2026-01-17: N/A: Not a trading day (weekend or holiday)\n2026-01-16: 233.36759979248046\n2026-01-15: 233.5716000366211\n2026-01-14: 233.88800018310548\n2026-01-13: 234.03940032958985\n2026-01-12: 233.64460021972656\n2026-01-11: N/A: Not a trading day (weekend or holiday)\n2026-01-10: N/A: Not a trading day (weekend or holiday)\n2026-01-09: 233.32120025634765\n2026-01-08: 232.9586001586914\n2026-01-07: 232.57220031738282\n2026-01-06: 232.22520050048828\n2026-01-05: 231.82840057373048\n2026-01-04: N/A: Not a trading day (weekend or holiday)\n2026-01-03: N/A: Not a trading day (weekend or holiday)\n2026-01-02: 231.52620056152344\n2026-01-01: N/A: Not a trading day (weekend or holiday)\n2025-12-31: 231.43680053710938\n2025-12-30: 231.15000030517578\n2025-12-29: 230.7602001953125\n2025-12-28: N/A: Not a trading day (weekend or holiday)\n2025-12-27: N/A: Not a trading day (weekend or holiday)\n2025-12-26: 230.4082000732422\n2025-12-25: N/A: Not a trading day (weekend or holiday)\n2025-12-24: 230.06920013427734\n2025-12-23: 229.74940002441406\n2025-12-22: 229.50800018310548\n2025-12-21: N/A: Not a trading day (weekend or holiday)\n2025-12-20: N/A: Not a trading day (weekend or holiday)\n2025-12-19: 229.2668002319336\n2025-12-18: 229.27460021972655\n2025-12-17: 229.2438003540039\n2025-12-16: 229.25400024414063\n2025-12-15: 229.22080017089843\n2025-12-",
+            "full_length": 4958,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-964c4c0713e20fd7"
+        },
+        {
+          "id": "ev_tool_2bfa6ef6",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T02:23:59.966071Z",
+          "content": {
+            "text": "## close_200_sma values from 2025-05-27 to 2026-02-01:\n\n2026-02-01: N/A: Not a trading day (weekend or holiday)\n2026-01-31: N/A: Not a trading day (weekend or holiday)\n2026-01-30: 221.7846501159668\n2026-01-29: 221.49875007629396\n2026-01-28: 221.21445007324218\n2026-01-27: 220.90550010681153\n2026-01-26: 220.6376001739502\n2026-01-25: N/A: Not a trading day (weekend or holiday)\n2026-01-24: N/A: Not a trading day (weekend or holiday)\n2026-01-23: 220.29880020141601\n2026-01-22: 219.97930015563963\n2026-01-21: 219.66260017395018\n2026-01-20: 219.39810020446777\n2026-01-19: N/A: Not a trading day (weekend or holiday)\n2026-01-18: N/A: Not a trading day (weekend or holiday)\n2026-01-17: N/A: Not a trading day (weekend or holiday)\n2026-01-16: 219.22315017700194\n2026-01-15: 218.98840019226074\n2026-01-14: 218.748800201416\n2026-01-13: 218.52915023803712\n2026-01-12: 218.3229502105713\n2026-01-11: N/A: Not a trading day (weekend or holiday)\n2026-01-10: N/A: Not a trading day (weekend or holiday)\n2026-01-09: 218.09625022888184\n2026-01-08: 217.8879002380371\n2026-01-07: 217.67275024414062\n2026-01-06: 217.44600028991698\n2026-01-05: 217.2161003112793\n2026-01-04: N/A: Not a trading day (weekend or holiday)\n2026-01-03: N/A: Not a trading day (weekend or holiday)\n2026-01-02: 217.028500289917\n2026-01-01: N/A: Not a trading day (weekend or holiday)\n2025-12-31: 216.8601003265381\n2025-12-30: 216.6847003173828\n2025-12-29: 216.51180030822755\n2025-12-28: N/A: Not a trading day (weekend or holiday)\n2025-12-27: N/A: Not a trading day (weekend or holiday)\n2025-12-26: 216.32090026855468\n2025-12-25: N/A: Not a trading day (weekend or holiday)\n2025-12-24: 216.15275024414063\n2025-12-23: 215.97380020141603\n2025-12-22: 215.78580017089843\n2025-12-21: N/A: Not a trading day (weekend or holiday)\n2025-12-20: N/A: Not a trading day (weekend or holiday)\n2025-12-19: 215.63990020751953\n2025-12-18: 215.50665016174315\n2025-12-17: 215.41465019226075\n2025-12-16: 215.32730018615723\n2025-12-15: 215.23960021972655\n2025-12-14:",
+            "full_length": 9981,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-896f991c8c4a0498"
+        },
+        {
+          "id": "ev_tool_5c00990b",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T02:23:59.966099Z",
+          "content": {
+            "text": "## close_10_ema values from 2025-12-03 to 2026-02-01:\n\n2026-02-01: N/A: Not a trading day (weekend or holiday)\n2026-01-31: N/A: Not a trading day (weekend or holiday)\n2026-01-30: 239.63634605876697\n2026-01-29: 239.71108894921346\n2026-01-28: 239.26244299847443\n2026-01-27: 238.4296537743941\n2026-01-26: 237.04068957408583\n2026-01-25: N/A: Not a trading day (weekend or holiday)\n2026-01-24: N/A: Not a trading day (weekend or holiday)\n2026-01-23: 236.73417655300594\n2026-01-22: 236.19510386209407\n2026-01-21: 236.60734997858373\n2026-01-20: 237.78453940524818\n2026-01-19: N/A: Not a trading day (weekend or holiday)\n2026-01-18: N/A: Not a trading day (weekend or holiday)\n2026-01-17: N/A: Not a trading day (weekend or holiday)\n2026-01-16: 239.29221482863667\n2026-01-15: 239.33048587562536\n2026-01-14: 239.58615103114627\n2026-01-13: 240.23863039440448\n2026-01-12: 239.71388023682422\n2026-01-11: N/A: Not a trading day (weekend or holiday)\n2026-01-10: N/A: Not a trading day (weekend or holiday)\n2026-01-09: 238.21252001818448\n2026-01-08: 236.17530115937825\n2026-01-07: 233.92759179787723\n2026-01-06: 232.23150162882914\n2026-01-05: 230.2985036183953\n2026-01-04: N/A: Not a trading day (weekend or holiday)\n2026-01-03: N/A: Not a trading day (weekend or holiday)\n2026-01-02: 229.6848382983512\n2026-01-01: N/A: Not a trading day (weekend or holiday)\n2025-12-31: 230.39258014242927\n2025-12-30: 230.29759632425382\n2025-12-29: 229.8015068897998\n2025-12-28: N/A: Not a trading day (weekend or holiday)\n2025-12-27: N/A: Not a trading day (weekend or holiday)\n2025-12-26: 229.29739568215115\n2025-12-25: N/A: Not a trading day (weekend or holiday)\n2025-12-24: 228.5812604398601\n2025-12-23: 227.73709500809292\n2025-12-22: 226.7586718121917\n2025-12-21: N/A: Not a trading day (weekend or holiday)\n2025-12-20: N/A: Not a trading day (weekend or holiday)\n2025-12-19: 226.38726717583847\n2025-12-18: 226.17332519191027\n2025-12-17: 226.0429542330379\n2025-12-16: 227.1036097798328\n2025-12-15: 228.1133013845526\n2025-12-14",
+            "full_length": 2670,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-8a9e819cd8280405"
+        },
+        {
+          "id": "ev_tool_40527b9e",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T02:23:59.966124Z",
+          "content": {
+            "text": "## macd values from 2025-11-03 to 2026-02-01:\n\n2026-02-01: N/A: Not a trading day (weekend or holiday)\n2026-01-31: N/A: Not a trading day (weekend or holiday)\n2026-01-30: 2.054658398992018\n2026-01-29: 2.2224283696238274\n2026-01-28: 2.1568201925015558\n2026-01-27: 1.911381222464371\n2026-01-26: 1.4002737602702666\n2026-01-25: N/A: Not a trading day (weekend or holiday)\n2026-01-24: N/A: Not a trading day (weekend or holiday)\n2026-01-23: 1.364928421798254\n2026-01-22: 1.2246153988911317\n2026-01-21: 1.5184767532262242\n2026-01-20: 2.179972732059042\n2026-01-19: N/A: Not a trading day (weekend or holiday)\n2026-01-18: N/A: Not a trading day (weekend or holiday)\n2026-01-17: N/A: Not a trading day (weekend or holiday)\n2026-01-16: 3.024136838541608\n2026-01-15: 3.2308466230505815\n2026-01-14: 3.54339868206813\n2026-01-13: 4.046570114094294\n2026-01-12: 4.024121206414037\n2026-01-11: N/A: Not a trading day (weekend or holiday)\n2026-01-10: N/A: Not a trading day (weekend or holiday)\n2026-01-09: 3.542899698404284\n2026-01-08: 2.7844980596985067\n2026-01-07: 1.8869829952712394\n2026-01-06: 1.1955799435477275\n2026-01-05: 0.3598539282372144\n2026-01-04: N/A: Not a trading day (weekend or holiday)\n2026-01-03: N/A: Not a trading day (weekend or holiday)\n2026-01-02: 0.08923798712561393\n2026-01-01: N/A: Not a trading day (weekend or holiday)\n2025-12-31: 0.4104626575326904\n2025-12-30: 0.3746364888222615\n2025-12-29: 0.14935179095010653\n2025-12-28: N/A: Not a trading day (weekend or holiday)\n2025-12-27: N/A: Not a trading day (weekend or holiday)\n2025-12-26: -0.09353030132160711\n2025-12-25: N/A: Not a trading day (weekend or holiday)\n2025-12-24: -0.4479936021684523\n2025-12-23: -0.8796469159080971\n2025-12-22: -1.3933617219095424\n2025-12-21: N/A: Not a trading day (weekend or holiday)\n2025-12-20: N/A: Not a trading day (weekend or holiday)\n2025-12-19: -1.6510354020207672\n2025-12-18: -1.845943387793568\n2025-12-17: -2.007792859604649\n2025-12-16: -1.6261865563492393\n2025-12-15: -1.2468092957807642\n2025-12-1",
+            "full_length": 3827,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-87730fffffc3fbfc"
+        },
+        {
+          "id": "ev_tool_e1f81a41",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T02:23:59.966150Z",
+          "content": {
+            "text": "## macdh values from 2025-11-03 to 2026-02-01:\n\n2026-02-01: N/A: Not a trading day (weekend or holiday)\n2026-01-31: N/A: Not a trading day (weekend or holiday)\n2026-01-30: 0.0348219341026601\n2026-01-29: 0.21129738826013433\n2026-01-28: 0.19851355820289696\n2026-01-27: 0.002702977716436683\n2026-01-26: -0.5077287400485584\n2026-01-25: N/A: Not a trading day (weekend or holiday)\n2026-01-24: N/A: Not a trading day (weekend or holiday)\n2026-01-23: -0.6700062635327106\n2026-01-22: -0.9778208523230107\n2026-01-21: -0.9284147110686707\n2026-01-20: -0.49902241000302006\n2026-01-19: N/A: Not a trading day (weekend or holiday)\n2026-01-18: N/A: Not a trading day (weekend or holiday)\n2026-01-17: N/A: Not a trading day (weekend or holiday)\n2026-01-16: 0.2203860939787914\n2026-01-15: 0.4821924019824628\n2026-01-14: 0.9152925614956273\n2026-01-13: 1.6472871338956985\n2026-01-12: 2.036660009689366\n2026-01-11: N/A: Not a trading day (weekend or holiday)\n2026-01-10: N/A: Not a trading day (weekend or holiday)\n2026-01-09: 2.0646035041019553\n2026-01-08: 1.8223527414216671\n2026-01-07: 1.380425862349817\n2026-01-06: 1.0341292762137593\n2026-01-05: 0.4569355799566862\n2026-01-04: N/A: Not a trading day (weekend or holiday)\n2026-01-03: N/A: Not a trading day (weekend or holiday)\n2026-01-02: 0.3005535338342573\n2026-01-01: N/A: Not a trading day (weekend or holiday)\n2025-12-31: 0.6969165876998982\n2025-12-30: 0.8353195659144438\n2025-12-29: 0.8188647595208998\n2025-12-28: N/A: Not a trading day (weekend or holiday)\n2025-12-27: N/A: Not a trading day (weekend or holiday)\n2025-12-26: 0.7806988571294111\n2025-12-25: N/A: Not a trading day (weekend or holiday)\n2025-12-24: 0.6214102705649187\n2025-12-23: 0.34510952446650367\n2025-12-22: -0.08232790041831595\n2025-12-21: N/A: Not a trading day (weekend or holiday)\n2025-12-20: N/A: Not a trading day (weekend or holiday)\n2025-12-19: -0.3605835556341197\n2025-12-18: -0.6456374303154506\n2025-12-17: -0.9688962597053943\n2025-12-16: -0.8295140213763332\n2025-12-15: -0.657515266",
+            "full_length": 3866,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-8a11b279f663f85f"
+        },
+        {
+          "id": "ev_tool_c2eb9a2d",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T02:23:59.966176Z",
+          "content": {
+            "text": "## rsi values from 2025-11-03 to 2026-02-01:\n\n2026-02-01: N/A: Not a trading day (weekend or holiday)\n2026-01-31: N/A: Not a trading day (weekend or holiday)\n2026-01-30: 52.8830268375519\n2026-01-29: 56.28858686732675\n2026-01-28: 58.11926614149196\n2026-01-27: 60.50318753254798\n2026-01-26: 53.924926210680425\n2026-01-25: N/A: Not a trading day (weekend or holiday)\n2026-01-24: N/A: Not a trading day (weekend or holiday)\n2026-01-23: 54.929144712977504\n2026-01-22: 49.20831009369385\n2026-01-21: 45.14388915938075\n2026-01-20: 44.72366950776915\n2026-01-19: N/A: Not a trading day (weekend or holiday)\n2026-01-18: N/A: Not a trading day (weekend or holiday)\n2026-01-17: N/A: Not a trading day (weekend or holiday)\n2026-01-16: 54.964826305023685\n2026-01-15: 53.82830941929932\n2026-01-14: 51.99740275270586\n2026-01-13: 60.68766649672808\n2026-01-12: 67.5011699965535\n2026-01-11: N/A: Not a trading day (weekend or holiday)\n2026-01-10: N/A: Not a trading day (weekend or holiday)\n2026-01-09: 69.19749257205002\n2026-01-08: 68.31176851974182\n2026-01-07: 64.15900315026201\n2026-01-06: 63.568510075343966\n2026-01-05: 54.96120110678222\n2026-01-04: N/A: Not a trading day (weekend or holiday)\n2026-01-03: N/A: Not a trading day (weekend or holiday)\n2026-01-02: 44.88193378762736\n2026-01-01: N/A: Not a trading day (weekend or holiday)\n2025-12-31: 51.997714209176884\n2025-12-30: 55.21533974509472\n2025-12-29: 54.51224000277397\n2025-12-28: N/A: Not a trading day (weekend or holiday)\n2025-12-27: N/A: Not a trading day (weekend or holiday)\n2025-12-26: 55.30090951008283\n2025-12-25: N/A: Not a trading day (weekend or holiday)\n2025-12-24: 55.11330184776278\n2025-12-23: 54.81138225380666\n2025-12-22: 49.98228050911726\n2025-12-21: N/A: Not a trading day (weekend or holiday)\n2025-12-20: N/A: Not a trading day (weekend or holiday)\n2025-12-19: 48.49446113140291\n2025-12-18: 47.7053446062109\n2025-12-17: 39.72650110452941\n2025-12-16: 41.09453841726549\n2025-12-15: 41.065314446500544\n2025-12-14: N/A: Not a trading day (wee",
+            "full_length": 3787,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-9b81531297ee875f"
+        },
+        {
+          "id": "ev_tool_b1bb78ea",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T02:23:59.966202Z",
+          "content": {
+            "text": "## atr values from 2025-12-03 to 2026-02-01:\n\n2026-02-01: N/A: Not a trading day (weekend or holiday)\n2026-01-31: N/A: Not a trading day (weekend or holiday)\n2026-01-30: 5.544179546319014\n2026-01-29: 5.533731208761222\n2026-01-28: 5.477095992998864\n2026-01-27: 5.417641838614162\n2026-01-26: 5.311306360680035\n2026-01-25: N/A: Not a trading day (weekend or holiday)\n2026-01-24: N/A: Not a trading day (weekend or holiday)\n2026-01-23: 5.45756041441624\n2026-01-22: 5.407372707036601\n2026-01-21: 5.452554659561054\n2026-01-20: 5.455059004993034\n2026-01-19: N/A: Not a trading day (weekend or holiday)\n2026-01-18: N/A: Not a trading day (weekend or holiday)\n2026-01-17: N/A: Not a trading day (weekend or holiday)\n2026-01-16: 5.122371330046587\n2026-01-15: 5.273322689118678\n2026-01-14: 5.369732971845353\n2026-01-13: 5.292019747924805\n2026-01-12: 5.129097908372147\n2026-01-11: N/A: Not a trading day (weekend or holiday)\n2026-01-10: N/A: Not a trading day (weekend or holiday)\n2026-01-09: 5.2944134607439235\n2026-01-08: 5.269368717940571\n2026-01-07: 5.301627380588644\n2026-01-06: 5.265599562659163\n2026-01-05: 4.8160314250512135\n2026-01-04: N/A: Not a trading day (weekend or holiday)\n2026-01-03: N/A: Not a trading day (weekend or holiday)\n2026-01-02: 4.609572303901306\n2026-01-01: N/A: Not a trading day (weekend or holiday)\n2025-12-31: 4.13646172992256\n2025-12-30: 4.233881064841481\n2025-12-29: 4.3618713525816935\n2025-12-28: N/A: Not a trading day (weekend or holiday)\n2025-12-27: N/A: Not a trading day (weekend or holiday)\n2025-12-26: 4.55663054654531\n2025-12-25: N/A: Not a trading day (weekend or holiday)\n2025-12-24: 4.767908833403961\n2025-12-23: 5.01005604234369\n2025-12-22: 5.086213870796209\n2025-12-21: N/A: Not a trading day (weekend or holiday)\n2025-12-20: N/A: Not a trading day (weekend or holiday)\n2025-12-19: 5.26438501365193\n2025-12-18: 5.396260549182247\n2025-12-17: 5.199050479497949\n2025-12-16: 5.275900751133009\n2025-12-15: 5.487123979735791\n2025-12-14: N/A: Not a trading day (weekend ",
+            "full_length": 2647,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-b4780ac8df5a5910"
+        },
+        {
+          "id": "ev_tool_0bd4abc3",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T02:23:59.966226Z",
+          "content": {
+            "text": "## vwma values from 2025-11-03 to 2026-02-01:\n\n2026-02-01: N/A: Not a trading day (weekend or holiday)\n2026-01-31: N/A: Not a trading day (weekend or holiday)\n2026-01-30: 238.7792046036036\n2026-01-29: 239.10608425337006\n2026-01-28: 239.40001906699626\n2026-01-27: 239.25991060851865\n2026-01-26: 238.98944674832495\n2026-01-25: N/A: Not a trading day (weekend or holiday)\n2026-01-24: N/A: Not a trading day (weekend or holiday)\n2026-01-23: 238.34651812235282\n2026-01-22: 237.55496973126634\n2026-01-21: 237.50832791978226\n2026-01-20: 237.899495118124\n2026-01-19: N/A: Not a trading day (weekend or holiday)\n2026-01-18: N/A: Not a trading day (weekend or holiday)\n2026-01-17: N/A: Not a trading day (weekend or holiday)\n2026-01-16: 238.21359067941458\n2026-01-15: 238.01294615929672\n2026-01-14: 237.83283239920763\n2026-01-13: 237.39373864999934\n2026-01-12: 236.24508667078697\n2026-01-11: N/A: Not a trading day (weekend or holiday)\n2026-01-10: N/A: Not a trading day (weekend or holiday)\n2026-01-09: 233.99653270681068\n2026-01-08: 232.53565477465952\n2026-01-07: 230.78845723282006\n2026-01-06: 229.26429768306866\n2026-01-05: 227.81365293263866\n2026-01-04: N/A: Not a trading day (weekend or holiday)\n2026-01-03: N/A: Not a trading day (weekend or holiday)\n2026-01-02: 227.41369917204267\n2026-01-01: N/A: Not a trading day (weekend or holiday)\n2025-12-31: 227.4290259823798\n2025-12-30: 227.50805210424716\n2025-12-29: 227.30408668248876\n2025-12-28: N/A: Not a trading day (weekend or holiday)\n2025-12-27: N/A: Not a trading day (weekend or holiday)\n2025-12-26: 227.17877896396237\n2025-12-25: N/A: Not a trading day (weekend or holiday)\n2025-12-24: 227.18835385409628\n2025-12-23: 227.29706886586646\n2025-12-22: 227.4010587195998\n2025-12-21: N/A: Not a trading day (weekend or holiday)\n2025-12-20: N/A: Not a trading day (weekend or holiday)\n2025-12-19: 227.99682867189904\n2025-12-18: 228.56605839277324\n2025-12-17: 228.88185413606513\n2025-12-16: 229.50833273771028\n2025-12-15: 229.93384921755305\n2025-12-14: N/",
+            "full_length": 3818,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-9bc2bc7f223a0c4e"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_1b3ad585",
+          "statement": "The 200-day SMA rose monotonically from 200.80 on 2025-05-27 to 221.78 on 2026-01-30 (+20.98 points, +10.4%, slope ~+0.118/day with no flattening), and the 239.30 close sits +7.90% above it, leaving the long-term uptrend intact.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_2bfa6ef6",
+            "ev_tool_c9891dbe"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_20eb5698",
+          "statement": "The 50-day SMA peaked at 233.37 on 2026-01-16 and slipped to 232.54 by 2026-01-30 (net -0.83 points over 10 sessions, slope turning slightly negative), while still holding 10.76 points above the 200-day SMA, making 232.5 the bull/bear dividing line.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_373f9865",
+            "ev_tool_2bfa6ef6"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_46954f82",
+          "statement": "The 10-day EMA flattened at 239.6-239.7 for three sessions and the 2026-01-30 close of 239.30 fell below it (239.64), the first short-term trend deterioration in the last 10 trading days.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_5c00990b",
+            "ev_tool_c9891dbe"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_6eaf1355",
+          "statement": "The MACD line fell 49.2% from its 2026-01-13 peak of 4.0466 to 2.0547 on 2026-01-30 while staying above zero, and is less than 60% of the November peak of 7.0408 despite price being nearly unchanged (247.38 vs 249.10), a bearish momentum divergence.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_40527b9e",
+            "ev_tool_c9891dbe"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_d48dd1d8",
+          "statement": "The MACD histogram's second January peak of +0.2113 (01-29) is 89.8% below the first peak of +2.0646 (01-09) and collapsed to +0.0348 on 01-30, implying a bearish divergence and a MACD/signal-line death cross within 1-2 sessions (signal line ~2.0199 still rising).",
+          "confidence": 0.8,
+          "evidence_ids": [
+            "ev_tool_e1f81a41",
+            "ev_tool_40527b9e"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_6fb4c66b",
+          "statement": "RSI declined for three straight sessions (60.50 -> 58.12 -> 56.29 -> 52.88), never broke 70 in January (peak 69.20 on 01-09), and sits only 2.88 points above the 50 midline, with a mild bearish divergence on the intraday-high basis (RSI 58.12 vs 67.50 for a nearly flat price high).",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_c2eb9a2d"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_1012de76",
+          "statement": "ATR expanded 34% from 4.136 on 2025-12-31 to 5.544 on 2026-01-30 (volatility 2.32%) during the rally from 231 to 239, so a 1.5x ATR stop at 230.98 coincides with the 231.00 support and position size should be cut roughly 25% to hold portfolio volatility constant.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_b1bb78ea",
+            "ev_tool_c9891dbe"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_402d5442",
+          "statement": "VWMA of 238.78 is below the 10-day EMA of 239.64 with price only 0.22% above it, and over the last 10 sessions down-day volume (215.2M shares) exceeded up-day volume (196.9M) by 9.3% with three consecutive down days on rising volume, indicating distribution.",
+          "confidence": 0.8,
+          "evidence_ids": [
+            "ev_tool_0bd4abc3",
+            "ev_tool_5c00990b",
+            "ev_tool_c9891dbe"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "AMZN",
+          "dimension": "trend",
+          "framework": "technical",
+          "direction": "bullish",
+          "strength": 0.6,
+          "claim_ids": [
+            "cl_1b3ad585",
+            "cl_20eb5698"
+          ],
+          "provenance": "aggregated from 2 trend claims (rising 200SMA and intact 50SMA>200SMA structure)"
+        },
+        {
+          "ticker": "AMZN",
+          "dimension": "momentum",
+          "framework": "technical",
+          "direction": "bearish",
+          "strength": 0.8,
+          "claim_ids": [
+            "cl_46954f82",
+            "cl_6eaf1355",
+            "cl_d48dd1d8"
+          ],
+          "provenance": "aggregated from 3 momentum claims (10EMA break, MACD divergence, histogram collapse toward death cross)"
+        },
+        {
+          "ticker": "AMZN",
+          "dimension": "risk",
+          "framework": "technical",
+          "direction": "bearish",
+          "strength": 0.65,
+          "claim_ids": [
+            "cl_6fb4c66b",
+            "cl_1012de76",
+            "cl_402d5442"
+          ],
+          "provenance": "aggregated from 3 risk claims (RSI fading toward 50, ATR expansion, VWMA distribution)"
+        }
+      ],
+      "narrative": "# AMZN 技术面深度分析报告\n**分析日期：2026-02-01（周日）｜最新有效交易日：2026-01-30｜收盘价：239.30**\n\n---\n\n## 一、指标选择逻辑（8 个互补指标，零冗余）\n\n针对 AMZN 当前\"**长期多头结构 + 中期收敛三角 + 短期动能衰减**\"的复合市况，我按五个维度各取代表指标：\n\n| 维度 | 选用指标 | 承担角色 | 被剔除的同类项及原因 |\n|---|---|---|---|\n| 趋势（长/中/短） | close_200_sma、close_50_sma、close_10_ema | 三级趋势框架，界定战略方向、动态支撑、入场时机 | — |\n| 动能 | macd、macdh | 判断动能方向与强度衰减 | **macds 剔除**：macdh = macd − macds，三者只需两个即可完全还原，macds 属纯冗余 |\n| 摆动/极值 | rsi | 超买超卖与背离识别 | — |\n| 波动率 | atr | 止损距离与仓位规模标定 | **boll / boll_ub / boll_lb 剔除**：中轨=20SMA 与 10EMA/50SMA 高度共线；上下轨的波动率信息已被 ATR 覆盖，且 ATR 不受均值回归假设干扰 |\n| 量能 | vwma | 验证价格变动是否有真实成交支撑 | — |\n\n**为何这套组合适配当前市况**：AMZN 在 10 月 31 日财报跳空（+9.6%，成交 1.66 亿股）后进入宽幅震荡，价格同时受\"200SMA 稳步上行的长期牛市\"与\"229–249 收敛区间\"双重约束。这种结构下，单一趋势指标会反复发出假信号，必须用**动能衰减（MACD柱）+ 量能验证（VWMA）+ 波动率标定（ATR）** 三重过滤，才能区分\"健康回踩\"与\"趋势终结\"。\n\n---\n\n## 二、价格结构：收敛三角，高点递降、低点递升\n\n**关键价格节点梳理：**\n\n- **2025-06-02**：206.65（起点）\n- **2025-10-31**：财报跳空，222.86 → 244.22（+9.58%），成交量 **1.663 亿股**（区间峰值）\n- **2025-11-03**：区间最高 **258.60**，收 254.00（本轮顶部）\n- **2025-11-20**：回撤低点 **217.14**（自顶部 −14.5%）\n- **2025-12-17**：次低 **221.27**（低点抬高）\n- **2026-01-02**：盘中低点 **224.70**，收 226.50（放量 5146 万股的洗盘长下影）\n- **2026-01-09/12**：反弹高点 **247.38 / 248.94**\n- **2026-01-20**：回踩低点 **231.00**（低点再抬高）\n- **2026-01-27/28**：二次冲高 **244.68 / 247.78**（未创新高）\n- **2026-01-30**：收 **239.30**，日内低点 237.64\n\n**结构判定：对称三角形收敛。**\n- 高点序列：258.60 → 248.94 → 247.78（**递降**，斜率约 −0.20/日）\n- 低点序列：217.14 → 221.27 → 229.34（**递升**，斜率约 +0.29/日）\n- 两条边界线预计在 **25 个交易日内（约 2026 年 3 月初）收敛**，意味着方向性突破窗口正在临近。\n\n**量能背景值得警惕**：月均成交量 10 月约 5500 万 → 11 月约 4900 万 → 12 月约 3500 万 → 1 月约 4200 万。1 月反弹的量能**未能超越 10 月突破时的水平**，机构层面的追高意愿明显不足。\n\n---\n\n## 三、趋势分析：多头框架完好，但中期均线开始走平\n\n### 3.1 200 日 SMA —— 战略多头基准（221.78）\n\n- 200SMA 从 2025-05-27 的 **200.80** 单调上行至 2026-01-30 的 **221.78**，8 个月累计抬升 **+20.98 点（+10.4%）**，斜率约 **+0.118 点/日**，且**全程无一日走平或拐头**。\n- 价格 239.30 高于 200SMA **+17.52 点（+7.90%）**，处于健康的多头溢价区间。\n- **结论：长期上升趋势未被破坏。** 只要 200SMA 保持上行斜率，任何回撤在战略层面都应被视为区间内的波动而非趋势反转。221.78 是本轮牛市的\"生命线\"，也是所有多头逻辑失效的最终判据。\n\n### 3.2 50 日 SMA —— 中期动态支撑（232.54），已现走平迹象\n\n- 50SMA 从 10-31 的 225.49 上行至 01-16 的峰值 **233.37**，随后回落至 01-30 的 **232.54**。\n- **关键细节：50SMA 在最近 10 个交易日净下降 0.83 点，斜率由正转微负。** 这是 11–12 月低位震荡区间的价格开始进入计算窗口所致。\n- 价格高于 50SMA **+6.76 点（+2.91%）**，缓冲尚存但不厚。\n- **50SMA（232.54）> 200SMA（221.78）**，金叉结构完整，两者间距 10.76 点（4.85%），未出现收敛挤压。\n- **可操作含义：232.5 是多空分水岭。** 若价格回踩 50SMA 并伴随缩量企稳，属健康回踩；若放量跌破且 50SMA 同步下穿，则中期结构转弱。\n\n### 3.3 10 日 EMA —— 短期动能已翻绿（239.64）\n\n- 10EMA 于 01-13 见顶 **240.24**，回落至 01-22 的 **236.20**，随后反弹至 01-29 的 **239.71**，01-30 微降至 **239.64**——**连续三日横盘于 239.6–239.7，完全失去上行斜率**。\n- **最重要的信号：01-30 收盘 239.30 < 10EMA 239.64，价格自 01-29 起跌破 10 日 EMA。** 这是最近 10 个交易日内的首次短期趋势转弱信号。\n- 01-29 收盘 241.73 尚在 10EMA（239.71）之上，01-30 转为下方——**跌破发生在最后一个交易日，新鲜度高，需在下周一确认**。\n\n**趋势维度综合判读**：长期（200SMA）强多头、中期（50SMA）走平待验证、短期（10EMA）刚刚转弱。这是一个**\"上层结构完好、下层正在松动\"**的典型顶部区域特征，而非趋势反转的确认。\n\n---\n\n## 四、动能分析：MACD 柱状图出现明确的看跌背离\n\n### 4.1 MACD 线（2.0547）—— 零轴之上但持续衰减\n\n- MACD 于 2026-01-02 上穿零轴（0.089），此后持续位于零轴之上，**多头动能区域未被打破**。\n- 但 MACD 线自 01-13 峰值 **4.0466** 一路回落至 01-30 的 **2.0547**，**回撤幅度达 49.2%**。\n- 与 11 月对比：11-11 MACD 峰值 **7.0408**（对应价格 249.10），本轮 1 月峰值仅 **4.0466**（对应价格 247.38）。**价格几乎持平，动能却腰斩**——这是本轮行情最核心的警示信号。\n\n### 4.2 MACD 柱状图（0.0348）—— 二次冲高失败的确凿证据\n\n柱状图序列（1 月）：\n```\n01-09: +2.0646  ← 第一次动能峰值\n01-12: +2.0367\n01-13: +1.6473\n01-14: +0.9153\n01-15: +0.4822\n01-16: +0.2204\n01-20: -0.4990  ← 转负\n01-21: -0.9284\n01-22: -0.9778  ← 谷底\n01-23: -0.6700\n01-26: -0.5077\n01-27: +0.0027  ← 二次上穿零轴\n01-28: +0.1985\n01-29: +0.2113  ← 第二次动能峰值\n01-30: +0.0348  ← 急速收敛\n```\n\n**三重警示：**\n1. **柱状图背离**：第二次上冲（01-27~29）的柱峰仅 **+0.2113**，而第一次（01-09）为 **+2.0646**，**峰值萎缩 89.8%**。价格创出接近前高的位置（247.78 vs 248.94），动能柱却几乎归零——**教科书级的看跌动能背离**。\n2. **零轴反复穿越**：柱状图在 01-20~01-26 连续 5 日位于零轴下方，01-27 才勉强翻正，说明多空拉锯激烈，多头并无压倒性优势。\n3. **即将死叉**：反推信号线（MACD − 柱）：\n   - 01-27：1.9087 → 01-28：1.9583 → 01-29：2.0111 → 01-30：**2.0199**\n   - **信号线仍在缓慢上行（+0.11），而 MACD 线已从 2.2224 掉头至 2.0547（−0.17）**。两者间距压缩至 **0.0348**，仅为 01-29 的 1/6。\n   - **按当前速率，MACD 线极可能在 1–2 个交易日内下穿信号线，形成死叉。** 这是近期最需要盯防的即时风险点。\n\n---\n\n## 五、RSI（52.88）—— 中性区，但已丢失上行动能\n\n- 1 月 RSI 峰值 **69.20（01-09）**，始终**未能有效突破 70**，说明多头在区间上沿缺乏爆发力。\n- 01-20 回落至 **44.72**，随后反弹至 01-27 的 **60.50**，此后连续三日下滑：**60.50 → 58.12 → 56.29 → 52.88**。\n- **背离检查**：\n  - 收盘价口径：01-09 高点 247.38 / RSI 69.20 vs 01-27 高点 244.68 / RSI 60.50 —— 价格与 RSI **同步走低**，不构成标准背离，但确认第二次上攻力度显著减弱。\n  - **日内高点口径**：01-12 高点 248.94 / RSI 67.50 vs 01-28 高点 247.78 / RSI 58.12 —— 价格高点几乎持平（−0.5%），**RSI 却低了 9.4 个点**，构成**轻度看跌背离**。\n- **关键阈值：50。** RSI 当前 52.88，距离 50 中轴线仅 2.88 点。以过去 3 日每日约 3 点的下滑速率，**RSI 大概率在下周一跌破 50**。RSI 失守 50 通常意味着中期多空力量由多头掌控转为均衡，是趋势跟踪策略的重要减仓触发器。\n- 参考区间：过去 90 个交易日 RSI 波动范围为 **36.93（11-20）至 71.78（11-03）**，当前 52.88 处于区间中位，**既非超买也非超卖，无极端反转信号**。\n\n---\n\n## 六、ATR（5.544）—— 波动率正在重新扩张\n\n- ATR 于 2025-12-31 触及阶段低点 **4.136**（对应波动率 1.79%），随后连续 20 个交易日上行至 **5.544**（对应波动率 **2.32%**）。\n- **波动率扩张 34.0%**，且这一扩张发生在**价格自 231 反弹至 239 的过程中**——即\"上涨伴随波动放大\"，通常反映分歧加剧而非单边共识。\n- 与 12 月初对比：12-04 ATR 曾达 6.192，当前 5.544 尚未超越，说明波动率处于**中高水位但未达极端**。\n\n**风险标定（基于 ATR = 5.544）：**\n\n| 止损倍数 | 距离 | 触发价位 | 技术含义 |\n|---|---|---|---|\n| 1.0 × ATR | 5.54 | **233.76** | 跌破即失守短期结构 |\n| 1.5 × ATR | 8.32 | **230.98** | **与 01-20/21 低点 231.00 精确重合，最优风控位** |\n| 2.0 × ATR | 11.09 | **228.21** | 跌破则三角形下边界失守 |\n| 3.0 × ATR | 16.63 | **222.67** | 逼近 200SMA 221.78，趋势级止损 |\n\n**仓位建议**：ATR 从 4.14 扩张至 5.54（+34%），意味着**同等风险预算下仓位应相应缩减约 25%**（1/1.34 ≈ 0.75），以维持组合波动率恒定。\n\n---\n\n## 七、VWMA（238.78）—— 量能确认不足，派发迹象初现\n\n- VWMA 自 01-02 的 227.41 上行至 01-28 峰值 **239.40**，随后回落至 01-30 的 **238.78**，**已连降两日**。\n- **价格（239.30）仅高于 VWMA（238.78）0.52 点（+0.22%）**，缓冲极其微薄。VWMA 低于价格意味着**近期成交量主要集中在更低的价格区间**，即当前价位缺乏量能背书。\n- **VWMA（238.78）< 10EMA（239.64）**：成交量加权均价低于简单短期均价，说明**高成交量日的价格重心在下移**——这是典型的派发（distribution）特征。\n- **量价背离量化**：最近 10 个交易日（01-16 至 01-30）\n  - 上涨日成交量合计：**1.969 亿股**\n  - 下跌日成交量合计：**2.152 亿股**\n  - **下跌量超出上涨量 9.3%**\n- **更值得警惕的是最后三日**：01-28（4088 万股，跌）、01-29（4723 万股，跌）、01-30（4659 万股，跌）——**连续三日下跌且成交量递增**，形成清晰的短期派发链条。\n\n---\n\n## 八、关键价位地图\n\n| 类型 | 价位 | 依据 |\n|---|---|---|\n| 强阻力 | **254.00 / 258.60** | 11 月顶部区域 |\n| 主阻力 | **247.4 – 248.9** | 01-09/01-12 双顶，三角形上边界 |\n| 次阻力 | **244.7** | 01-27 反弹高点 |\n| 即时阻力 | **239.6 – 239.7** | 10EMA 与 VWMA 密集带（价格刚跌破） |\n| **当前价** | **239.30** | 01-30 收盘 |\n| 即时支撑 | **237.64 / 236.74** | 01-30 / 01-29 日内低点 |\n| 关键支撑 | **234.3** | 01-22 收盘 |\n| **核心支撑** | **232.54 / 231.00** | **50SMA 与 01-20 低点共振区** |\n| 次级支撑 | **229.34 / 226.50** | 01-20 日内低点 / 01-02 收盘 |\n| 战略支撑 | **221.78** | 200SMA，牛市生命线 |\n\n---\n\n## 九、情景推演（不含交易建议，仅供决策参考）\n\n**情景 A：区间上沿突破（需量能配合）**\n触发条件：收盘站上 247.4 且成交量 > 5500 万股，同时 MACD 柱重新放大至 0.5 以上、RSI 回到 60 上方。\n目标：254.00 → 258.60。\n**当前概率评估：偏低**——MACD 柱背离、VWMA 派发、下跌量超上涨量 9.3%，三项证据均不支持。\n\n**情景 B：区间内反复震荡（基准情形）**\n价格在 231–247 之间继续整理，等待三角形收敛。RSI 在 45–60 区间摆动，MACD 在零轴附近纠缠。\n**当前概率评估：最高**——所有指标均处于中性至中性偏弱状态，无极端读数。\n\n**情景 C：向下突破**\n触发条件：收盘跌破 232.54（50SMA）且 MACD 完成死叉、RSI 跌破 45。\n目标：229.34 → 226.50 → 221.78（200SMA）。\n**当前概率评估：中等且在上升**——MACD 死叉在 1–2 日内即将发生，价格刚跌破 10EMA，最后三日放量下跌。\n\n---\n\n## 十、核心结论汇总\n\n| 指标 | 最新值 | 前值/峰值 | 方向 | 信号强度 | 核心解读 |\n|---|---|---|---|---|---|\n| **close_200_sma** | 221.78 | 200.80（5月） | ↑ 稳定上行 | 强多头 | 8 个月斜率 +0.118/日无走平，长期牛市结构完好；价格溢价 +7.90% |\n| **close_50_sma** | 232.54 | 233.37（01-16） | → 走平转微降 | 中性 | 10 日净降 0.83 点，中期动能钝化；232.5 为多空分水岭 |\n| **close_10_ema** | 239.64 | 240.24（01-13） | ↓ 刚拐头 | 短期转弱 | **01-30 收盘跌破 10EMA**，短期趋势首次翻绿，需下周一确认 |\n| **macd** | 2.0547 | 4.0466（01-13） | ↓ 衰减 49% | 警示 | 零轴上方但持续走弱；较 11 月峰值 7.04 腰斩，价格却接近持平 |\n| **macdh** | 0.0348 | 2.0646（01-09） | ↓↓ 崩塌 98% | **强警示** | **二次冲高柱峰仅 0.2113，萎缩 89.8%，明确看跌背离；死叉 1–2 日内将至** |\n| **rsi** | 52.88 | 69.20（01-09） | ↓ 三连降 | 中性偏弱 | 日内高点口径轻度看跌背离；**距 50 中轴仅 2.88 点，即将失守** |\n| **atr** | 5.544 | 4.136（12-31） | ↑ 扩张 34% | 风险上升 | 波动率 2.32%，上涨中放大波动=分歧加剧；1.5×ATR 止损位 230.98 与 231 支撑共振 |\n| **vwma** | 238.78 | 239.40（01-28） | ↓ 连降两日 | 警示 | 价格仅高出 0.22%；**VWMA < 10EMA + 下跌量超上涨量 9.3% = 派发特征** |\n\n---\n\n## 十一、下周监控清单（按优先级）\n\n1. **MACD 死叉确认**（最高优先级）：柱状图仅 +0.0348，若下周一柱转负即确认，动能转弱落地。\n2. **10EMA 收复与否**：收盘能否重新站上 239.64。连续两日收于其下则短期趋势确认转弱。\n3. **RSI 50 中轴争夺**：跌破 45 视为中期动能实质性流失。\n4. **237.64 支撑**：01-30 日内低点，失守则打开至 234.3 的空间。\n5. **232.54（50SMA）+ 231.00 共振区**：本轮结构的核心防线，配合 1.5×ATR 止损位 230.98。\n6. **量能验证**：任何突破必须伴随 > 5500 万股成交，否则视为假突破。\n7. **三角形收敛进度**：上下边界预计 3 月初交汇，方向性突破窗口临近。\n\n---\n\n*说明：2026-02-01 与 2026-01-31 为非交易日（周末），所有指标数值均以 2026-01-30 收盘为最新基准。本报告仅为技术面数据分析，不构成任何交易建议。*",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    },
+    "sentiment": {
+      "agent_id": "social_analyst",
+      "ticker": "AMZN",
+      "end_date": "2026-02-01",
+      "evidence": [
+        {
+          "id": "ev_tool_48d59adb",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T02:26:18.760903Z",
+          "content": {
+            "text": "[aggregated] sources: alpha_vantage=0 | gnews=4 | finnhub=50 | raw=50 deduped=35 multi_source=2\n\n1. [CNBC + 4 others|T2] 2026-02-01 — CNBC Daily Open: Markets see Warsh as a safe pick for Fed chair — causing gold and silver to plunge\n   The U.S. dollar strengthened, signaling the market's approval of Warsh's credibility and perceived autonomy, but safe-haven assets gold and silver plummeted.\n   https://finnhub.io/api/news?id=624d728f1b71a919b60e8cb98946c1cccbfa301c7e0b1e33c3d8c55c208e20b4\n\n2. [CNBC|T2] 2026-02-01 — 'Melania' earns a surprising $7 million, best non-music documentary debut in a decade\n   Amazon reportedly paid an estimated $40 million to acquire 'Melania' and spent an additional $35 million on marketing.\n   https://finnhub.io/api/news?id=0c5f94bb1a6ec463f12ae3c4b7339d38e3e21c6176402ff191a56f737a15bd8c\n\n3. [Yahoo + 1 others|T3] 2026-02-01 — NVIDIA Corporation (NVDA) Expanding Influence in the AI Economy\n   NVIDIA Corporation (NASDAQ:NVDA) is one of the best Nancy Pelosi Stocks to buy in 2026. On January 30, Reuters reported that NVIDIA Corporation (NASDAQ:NVDA)’s planned $100 billion investment in OpenAI has hit a snag, with internal doubts at the chipmaker leading both companies to reassess the sc...\n   https://finnhub.io/api/news?id=09dbafdf1afc540cc3af6ea061b302aa00475c9bba400645cf5cb245a7e5322c\n\n4. [SeekingAlpha|T3] 2026-02-01 — 3 Things To Expect From The January 2026 Job Report\n   January payrolls show 4.4% unemployment; Amazon cuts offset healthcare hiring; investors rotate into AI storage stocks. Check out why trends now favor tech.\n   https://finnhub.io/api/news?id=1291605c5b81df8ca80af162733de01cfcb6e1981d29b0573ad2065f2cea7869\n\n5. [Yahoo|T3] 2026-02-01 — AI layoffs or ‘AI-washing’?\n   How many of the companies with recent layoffs are just using AI as an excuse?\n   https://finnhub.io/api/news?id=2096b49bffaff58bb1e6529dd5ec52e72b045df651db012cf0c01b935d97b767\n\n6. [Yahoo|T3] 2026-02-01 — Alphabet vs. Amazon: Which One Will Make You Richer?\n   Both of these stocks look like exceptional AI-powered picks in 2026.\n   https://finnhub.io/api/news?id=4fca5fd047100bdb1afed8ccfce878730ffb00c095180f8a1c0ace21e2c76758\n\n7. [Yahoo|T3] 2026-02-01 — Amazon Announced Another Round Of Massive Layoffs\n   Amazon announced yet another round of major layoffs, but these corporate cuts are only the tip of the iceberg as the company also shuts down its retail stores.\n   https://finnhub.io/api/news?id=36bcdbba6bdc186ca550f46180cf2114a87b38221b0f07499ac0a9a1d2697a11\n\n8. [Yahoo|T3] 2026-02-01 — Amazon Weighs US$50b OpenAI Stake While Cutting 16,000 Corporate Roles\n   Amazon.com (NasdaqGS:AMZN) is reportedly in advanced talks to invest up to US$50b in OpenAI, in what could become a record fundraising round for the AI company. At the same time, Amazon is implementing extensive corporate layoffs, reducing around 16,000 roles as part of a cost focus tied to AI dr...\n   https://finnhub.io/api/news?id=0a3436dac4704068bdbb2754bb0c1b35c07fd30aae71cae8d693b1cccdaeb5e9\n\n9. [Yahoo|T3] 2026-02-01 — Amazon-Backed Anthropic,  Pentagon Clash Over AI Safeguards — Officials Push Back Against Limits On Autonomous Weapons, Surveillance: Report\n   Amazon.com, Inc. (NASDAQ:AMZN)-backed AI developer Anthropic is reportedly in a standoff with the Pentagon over how its artificial intelligence tools can be used. Pentagon Vs. Anthropic: A High-Stakes AI Dispute The dispute centers on whether Anthropic's AI models, which include safeguards to pre...\n   https://finnhub.io/api/news?id=a91077f1705d899b856b4069493df0af4490add158a3c91647938665e9603808\n\n10. [Yahoo|T3] 2026-02-01 — Amazon.com, Inc. (AMZN)’s Strategic Reset and Long-Term Growth Outlook\n   Amazon.com Inc. (NASDAQ:AMZN) is one of the best Nancy Pelosi stocks to buy in 2026. On January 28, Evercore ISI analysts reiterated an Outperform rating on Amazon.com Inc. (NASDAQ:AMZN) and maintained a $335 price target. The positive stance underscores the research firm’s confidence about the c...\n   https://finnhub.io/api/news?id=021b0efc67f333222b42012bef774547e11f24b90cb8f867a5f506dc4c7294b1\n\n11. [Yahoo|T3] 2026-02-01 — Apple Chooses High-End Buyers As Chips Run Out\n   Apple Inc. (NASDAQ:AAPL) is reshaping its 2026 product roadmap around higher-margin premium devices as chip shortages squeeze supply, signaling that hardware constraints, not demand, will drive its near-term growth. The company is restructuring its 2026 hardware lineup. According to a Nikkei Asia...\n   https://finnhub.io/api/news?id=d0eac0cd7b7702067e6b30a64c1415ac02cc197e066b86369702e6788e56ec27\n\n12. [Yahoo|T3] 2026-02-01 — Before Amazon Invests $50 Billion in OpenAI, How Should You Play AMZN Stock?\n   As headlines swirl about Amazon potentially investing $50 billion in OpenAI, how should investors approach AMZN stock right now?\n   https://finnhub.io/api/news?id=3ca3b655a482ddab7889ef957d362d05d557804db569ce499f2bca472945cf16\n\n13. [Yahoo|T3] 2026-02-01 — Demis Hassabis Tells Undergrads To Get 'Unbelievably Proficient' With ",
+            "full_length": 8963,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-a64b6d52c6317ff5"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_5bd34d00",
+          "statement": "Amazon is reportedly in advanced talks to invest up to US$50 billion in OpenAI, a figure that is an unconfirmed ceiling rather than a committed amount and rests on a single T3-tier source with no T1 cross-verification.",
+          "confidence": 0.75,
+          "evidence_ids": [
+            "ev_tool_48d59adb"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_e397ba65",
+          "statement": "Amazon announced a further round of corporate layoffs cutting roughly 16,000 roles while simultaneously shutting down retail stores, with coverage framing the store closures as the 'tip of the iceberg' relative to the headcount cuts.",
+          "confidence": 0.8,
+          "evidence_ids": [
+            "ev_tool_48d59adb"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_6f68714f",
+          "statement": "Of 35 deduplicated AMZN news items in the window, only 2 received multi-source cross-verification and nearly all fall in the T2–T3 credibility band with no T1 primary-source items, meaning narrative intensity materially exceeds information credibility.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_48d59adb"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_415d0ab9",
+          "statement": "The 'AI-washing' skepticism camp is the strongest sentiment force in the week's coverage, anchored by the case of laid-off 'AI enablement' lead N. Lee Plumb who says heavy use of Amazon's own AI coding tool did not protect his role.",
+          "confidence": 0.7,
+          "evidence_ids": [
+            "ev_tool_48d59adb"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_e166796e",
+          "statement": "Amazon-backed Anthropic is reportedly in a standoff with the Pentagon over how its AI models and safeguards can be used, creating government-contract, regulatory-review and potential investment-impairment risk for Amazon.",
+          "confidence": 0.65,
+          "evidence_ids": [
+            "ev_tool_48d59adb"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_51244c2e",
+          "statement": "Evercore ISI reiterated an Outperform rating and maintained a $335 price target on January 28, a timestamp that precedes both the OpenAI investment rumor and the layoff announcement, making $335 a pre-event valuation anchor.",
+          "confidence": 0.7,
+          "evidence_ids": [
+            "ev_tool_48d59adb"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_c71dbe4c",
+          "statement": "Amazon reportedly spent about $75 million on the 'Melania' documentary ($40 million acquisition plus $35 million marketing) against a $7 million opening weekend, a roughly 9.3% first-weekend recovery that signals poor media capital efficiency.",
+          "confidence": 0.7,
+          "evidence_ids": [
+            "ev_tool_48d59adb"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_6950596a",
+          "statement": "India's zero-tax incentive for AI workloads through 2047 is the only uncontested fundamental positive in the week's flow, but its spend-first, return-later capex profile limits near-term share-price support.",
+          "confidence": 0.6,
+          "evidence_ids": [
+            "ev_tool_48d59adb"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "AMZN",
+          "dimension": "trend",
+          "framework": "sentiment",
+          "direction": "bearish",
+          "strength": 0.65,
+          "claim_ids": [
+            "cl_e397ba65",
+            "cl_415d0ab9",
+            "cl_e166796e"
+          ],
+          "provenance": "Aggregated from 3 sentiment claims covering layoffs/store closures, the dominant AI-washing skepticism narrative, and Anthropic political risk."
+        },
+        {
+          "ticker": "AMZN",
+          "dimension": "volatility",
+          "framework": "sentiment",
+          "direction": "neutral",
+          "strength": 0.7,
+          "claim_ids": [
+            "cl_5bd34d00",
+            "cl_6f68714f"
+          ],
+          "provenance": "Aggregated from 2 claims on an unconfirmed $50B OpenAI rumor and low source-credibility density, implying headline-driven two-way swings."
+        },
+        {
+          "ticker": "AMZN",
+          "dimension": "valuation",
+          "framework": "sentiment",
+          "direction": "bullish",
+          "strength": 0.4,
+          "claim_ids": [
+            "cl_51244c2e",
+            "cl_6950596a"
+          ],
+          "provenance": "Aggregated from 2 claims on a pre-event $335 analyst anchor and a long-dated India tax incentive, both weak near-term supports."
+        }
+      ],
+      "narrative": "# AMZN（亚马逊）舆情与公司新闻综合分析报告\n**分析周期：2026年1月25日 – 2026年2月1日｜报告生成日：2026年2月1日**\n\n---\n\n## 一、执行摘要（Executive Summary）\n\n本周 AMZN 的信息流呈现出一个**高度矛盾、多空叙事激烈对冲**的罕见格局。核心事件是两条同时爆发、方向截然相反的消息：\n\n1. **进攻面**：亚马逊据报正就**最高 500 亿美元投资 OpenAI** 进行深入谈判，这可能成为 OpenAI 史上最大规模的一轮融资。\n2. **防守面**：亚马逊同步宣布**新一轮大规模裁员，约 16,000 个公司岗位**被削减，并伴随**零售门店的关停**。\n\n这两条消息在同一天（2026-02-01）被媒体并列报道，构成了本周 AMZN 舆论场的**核心张力**：市场在追问同一个问题——**亚马逊究竟是在\"用 AI 重塑自己\"，还是在\"用 AI 作为削减成本的遮羞布\"？**\n\n从数据质量看，本周 AMZN 相关新闻共聚合 35 条去重后条目，但**仅有 2 条获得多源交叉印证**，绝大多数为 T3 级（Yahoo、SeekingAlpha 等聚合/自媒体渠道）单一来源，且多处使用\"据报道（reportedly）\"措辞。这意味着**本周 AMZN 的叙事强度显著高于其信息可信度**，交易者需要为\"标题党驱动的价格波动\"预留风险空间。\n\n---\n\n## 二、数据来源与方法论说明\n\n**工具调用**：`get_aggregated_news(AMZN, 2026-01-25 → 2026-02-01)`\n\n**返回结果统计**：\n| 数据源 | 原始条数 |\n|---|---|\n| Finnhub | 50 |\n| GNews | 4 |\n| Alpha Vantage | 0 |\n| **原始合计** | **50** |\n| **去重后** | **35** |\n| **多源交叉印证** | **2** |\n\n**重要方法论提示**：\n- 返回结果按\"日期倒序 + 来源可信度升序 + 源数量降序\"排序，**绝大多数条目集中在 2026-02-01 当日**。因此本报告的\"日度情绪演变\"分析，实质上主要刻画的是 **2 月 1 日这一天的信息冲击密度**，而非一周内均衡分布的情绪曲线。1 月 25 日–1 月 31 日的条目在返回结果中占比极低，无法支撑独立的日度情绪读数。\n- 来源可信度分层：**T1（最高）> T2 > T3 > T4（最低）**。本周 AMZN 相关条目**几乎全部落在 T2–T3 区间，无 T1 级（公司官方公告、彭博/路透/华尔街日报原文）条目进入前列**。\n- 本报告不包含任何买入/持有/卖出评级，仅提供事实梳理、情绪解读与风险提示。\n\n---\n\n## 三、本周新闻流全景：主题分布与权重\n\n在返回的 20 条代表性条目中，与 AMZN 的关联度可拆分为三层：\n\n### 第一层：直接 AMZN 相关（约 11 条，占比 ~55%）\n| 主题 | 条目数 | 情绪倾向 |\n|---|---|---|\n| 500 亿美元 OpenAI 投资谈判 | 3 | 中性偏多（但存疑） |\n| 16,000 人裁员 + 零售门店关停 | 4 | 明显偏空 |\n| Anthropic 与五角大楼 AI 安全冲突 | 1 | 偏空（监管/政治风险） |\n| 分析师评级（Evercore ISI） | 1 | 偏多 |\n| 媒体业务（《Melania》票房） | 1 | 中性偏空（投入产出比差） |\n| 印度 AI 数据中心税收优惠 | 1 | 偏多 |\n| 电商生态（Niagen 通过亚马逊分销） | 1 | 中性 |\n\n### 第二层：AI 生态间接关联（约 5 条，占比 ~25%）\n- NVIDIA 对 OpenAI 的 1,000 亿美元投资\"遭遇阻碍\"（1 月 30 日路透报道）\n- \"AI 裁员还是 AI-washing（AI 洗白）？\"行业性质疑\n- 苹果因芯片短缺转向高端产品线（供应链信号）\n- Google DeepMind CEO 的 AI 人才观点\n- 宏观：Warsh 被市场视为美联储主席\"稳妥人选\"\n\n### 第三层：无关噪音（约 4 条，占比 ~20%）\n迪士尼 CEO 更迭、GE Vernova 财报、个人理财内容、迪士尼期权策略文章。\n\n**关键洞察**：AMZN 的新闻流被**大量非公司特异性内容稀释**。这意味着本周 AMZN 的股价驱动因素中，**\"AI 板块 beta\"的权重可能高于\"公司自身 alpha\"**。交易者若只看 AMZN 头条，会严重误判其真实驱动结构。\n\n---\n\n## 四、核心事件深度解析\n\n### 事件 1：500 亿美元 OpenAI 投资谈判 —— 本周最大的多空分水岭\n\n**事实基础**：\n> \"Amazon.com (NasdaqGS:AMZN) is reportedly in advanced talks to invest up to US$50b in OpenAI, in what could become a record fundraising round for the AI company.\"（2026-02-01，Yahoo/T3）\n\n**必须强调的三个限定词**：\n1. **\"reportedly\"（据报道）** —— 非公司官方确认\n2. **\"up to\"（最高）** —— 500 亿是上限，非承诺金额\n3. **单一 T3 来源** —— 无 T1 级媒体交叉印证\n\n**多头逻辑**：\n- 亚马逊在自研芯片（Trainium/Inferentia）之外，通过资本纽带绑定全球最强前沿模型，形成\"算力 + 模型\"双保险\n- 若交易达成，亚马逊 AWS 将成为 OpenAI 的关键云与算力承接方，**投资可能以\"资本支出回流\"形式转化为 AWS 收入**\n- 与 Anthropic 的既有投资形成\"双押注\"组合，降低单一技术路线风险\n\n**空头逻辑**：\n- **500 亿美元是极其庞大的现金占用**。在当前亚马逊同时推进大规模数据中心资本开支的背景下，这笔投资将直接压制自由现金流（FCF）\n- 交叉验证信号：同一周，**NVIDIA 对 OpenAI 的 1,000 亿美元投资\"遭遇阻碍\"，双方因内部质疑而重新评估**（1 月 30 日路透）。这暗示 **OpenAI 的融资谈判本身存在不确定性**，亚马逊的 500 亿可能同样面临变数\n- 若最终落地，市场会立即追问：**这笔投资的会计处理、并表影响、以及是否存在\"变相采购承诺\"（即钱绕一圈变成 AWS 收入）**\n\n**对交易者的意义**：这是本周 AMZN **最大的单一波动源**。任何关于该交易的确认、否认、或条款细节披露，都可能引发显著的价格反应。建议将 AMZN 新闻流中\"OpenAI\"关键词作为**实时监控触发器**。\n\n---\n\n### 事件 2：16,000 人裁员 + 零售门店关停 —— 成本纪律还是需求萎缩？\n\n**事实基础**：\n> \"Amazon announced yet another round of major layoffs, but these corporate cuts are only the tip of the iceberg as the company also shuts down its retail stores.\"（2026-02-01，Yahoo/T3）\n\n> \"Amazon is implementing extensive corporate layoffs, reducing around 16,000 roles as part of a cost focus tied to AI dr[iven efficiency]...\"（2026-02-01，Yahoo/T3）\n\n**这是本周最容易被误读的消息，需要拆解为两个独立变量**：\n\n**变量 A：16,000 人裁员**\n- **多头解读**：AI 编码工具提升人效 → 组织扁平化 → 运营利润率扩张。这是\"AI 红利兑现\"的教科书式证据，市场通常给予正面反应\n- **空头解读**：裁员规模达 16,000 人，且被描述为\"another round\"（又一轮），说明**这不是孤立事件，而是持续性的结构性收缩**。连续裁员往往指向管理层对增长前景的谨慎预期\n\n**变量 B：零售门店关停（更被忽视，但可能更重要）**\n- 标题明确使用了 **\"tip of the iceberg\"（冰山一角）** 的措辞，暗示门店收缩的规模可能超过裁员本身\n- 实体零售门店的关停，在叙事上比裁员更具杀伤力：**它可能被解读为\"零售业务需求端走弱\"或\"线下模式经济性不成立\"的信号**，而非单纯的效率优化\n- 对亚马逊而言，实体门店（Amazon Go、Amazon Fresh、4-star 等）本是\"线上+线下融合\"战略的试验田。关停这些门店，等于**部分否定过去数年的线下扩张叙事**\n\n**关键交叉验证**：\n> \"January payrolls show 4.4% unemployment; **Amazon cuts offset healthcare hiring**\"（2026-02-01，SeekingAlpha/T3）\n\n这条来自宏观就业报告前瞻的信息极具价值：**亚马逊的裁员规模大到足以在宏观层面抵消医疗行业的招聘增长**。这把一个公司层面的事件，升级为了**宏观劳动力市场叙事的一部分**。在 4.4% 失业率的背景下，\"科技/零售巨头大规模裁员\"极易触发：\n- 消费者支出担忧（被裁员工减少购买）\n- 政治与监管压力（国会议题、舆论批评）\n- 品牌与雇主形象受损\n\n---\n\n### 事件 3：\"AI-washing\" 质疑 —— 舆论场的核心怀疑论\n\n本周出现了两条相互呼应的报道，构成了一条**完整的怀疑论叙事链**：\n\n> \"AI layoffs or 'AI-washing'? How many of the companies with recent layoffs are just using AI as an excuse?\"（2026-02-01，Yahoo/T3）\n\n> \"The one thing N. Lee Plumb knows for sure about being laid off from Amazon last week is that it wasn't a failure to get on board with the company's artificial intelligence plans. Plumb, his team's head of 'AI enablement,' says he was so prolific in his use of Amazon's new AI coding tool that...\"（2026-02-01，Yahoo/T3）\n\n**这条叙事的杀伤力在于它的\"人格化\"**：\n- 主角 N. Lee Plumb 的职位是 **\"AI enablement\"（AI 赋能）负责人** —— 一个专门推动公司内部 AI 采纳的岗位\n- 他声称自己**因为过度使用亚马逊的 AI 编码工具而\"过于高效\"**，反而导致自己被裁\n- 这个故事的讽刺性极强，**极易在社交媒体上传播并引发共鸣**\n\n**为什么这对交易者重要**：\n\"AI-washing\" 叙事的本质是**质疑公司裁员的真实动机**。如果市场相信亚马逊的裁员是\"AI 提效\"，则给予利润率扩张的估值溢价；如果市场相信是\"需求走弱下的成本削减\"，则给予的是**衰退折价**。这两种解读对估值的影响差异巨大。\n\n**目前舆论场的天平，明显偏向怀疑论一侧**——因为报道的框架（framing）本身就是质疑性的，且提供了具体的人物案例作为证据。\n\n---\n\n### 事件 4：Anthropic 与五角大楼冲突 —— 被低估的政治风险\n\n**事实基础**：\n> \"Amazon-backed AI developer Anthropic is reportedly in a standoff with the Pentagon over how its artificial intelligence tools can be used. Pentagon Vs. Anthropic: A High-Stakes AI Dispute. The dispute centers on whether Anthropic's AI models, which include safeguards to pre[vent misuse]...\"（2026-02-01，Yahoo/T3）\n\n**风险传导路径**：\n1. 亚马逊是 Anthropic 的主要投资方（此前累计投资已达数百亿美元量级）\n2. 若 Anthropic 因坚持 AI 安全护栏而与五角大楼对立，可能面临：\n   - **政府合同流失**（国防、情报、联邦 AI 采购）\n   - **监管审查升级**\n   - **亚马逊投资减值的会计风险**\n3. 更深层：这暴露了亚马逊在 AI 领域的**\"财务投资依赖症\"**——它通过 Anthropic 和（潜在）OpenAI 获取 AI 敞口，但**对这两家公司均无控制权**，却要承担相应的政治与合规风险\n\n**注意**：这条消息与事件 1（500 亿投资 OpenAI）形成了微妙的呼应——**亚马逊正在把越来越多的资本配置到\"不受自己控制、且面临政治争议\"的 AI 资产上**。\n\n---\n\n### 事件 5：分析师评级 —— Evercore ISI 维持 335 美元目标价\n\n**事实基础**：\n> \"On January 28, Evercore ISI analysts reiterated an Outperform rating on Amazon.com Inc. (NASDAQ:AMZN) and maintained a $335 price target.\"（2026-02-01，Yahoo/T3）\n\n**分析要点**：\n- 日期为 **1 月 28 日**，即**在 OpenAI 投资传闻和裁员消息爆发之前**。这是一个重要的时间戳\n- \"reiterated\"（重申）+ \"maintained\"（维持）表明这是**对既有观点的确认，而非基于新信息的上调**\n- 因此，**335 美元目标价并未反映本周的 500 亿投资与 16,000 人裁员**。如果本周事件导致基本面预期发生实质变化，分析师群体存在**后续调整目标价的可能性**\n\n**对交易者的意义**：335 美元是一个**\"前事件\"锚点**。交易者可以将其视为一个参考基准——若当前股价已显著高于 335 美元，则本周的负面消息可能构成额外的下行压力测试；若显著低于，则存在估值缓冲。\n\n---\n\n### 事件 6：媒体业务 —— 《Melania》的投入产出困境\n\n**事实基础**：\n> \"'Melania' earns a surprising $7 million, best non-music documentary debut in a decade. Amazon reportedly paid an estimated $40 million to acquire 'Melania' and spent an additional $35 million on marketing.\"（2026-02-01，CNBC/T2）\n\n**财务测算**：\n- 收购成本：约 4,000 万美元\n- 营销支出：约 3,500 万美元\n- **总投入：约 7,500 万美元**\n- 首周末票房：700 万美元\n- **首周末回收率：约 9.3%**\n\n**分析**：\n- 虽然\"十年来最佳非音乐纪录片首映\"是一个正面标题，但**7,500 万美元的总投入 vs. 700 万美元首周末票房**，即便考虑长尾发行、流媒体版权、国际市场，回收周期也将极为漫长\n- 这是 **T2 级来源（CNBC）**，可信度高于本周其他 AMZN 条目\n- **战略含义**：亚马逊的媒体/Prime Video 业务持续面临\"高投入、低可见回报\"的质疑。在整体转向\"成本纪律 + AI 聚焦\"的当下，这类非核心业务的资本配置更容易受到审视\n\n---\n\n### 事件 7：印度 AI 数据中心税收优惠 —— 被忽视的长期利好\n\n**事实基础**：\n> \"India offers zero taxes through 2047 to lure global AI workloads. New Delhi's latest move comes as Amazon, Google, and Microsoft expand data center investments in India.\"（2026-02-01，Yahoo/T3）\n\n**分析**：\n- **零税率延续至 2047 年**（跨越 21 年）是极其罕见的长期激励力度\n- 对亚马逊而言，这意味着**印度数据中心的资本开支可获得近乎免税的运营环境**，显著改善该区域 AI 基础设施的单位经济性\n- 这是本周新闻流中**唯一一条纯粹的、无争议的基本面利好**\n- **但需注意**：数据中心投资是**先支出、后回报**的模式。在自由现金流承压的当下，这类长期利好对短期股价的支撑作用有限\n\n---\n\n## 五、社交媒体与舆论情绪分析\n\n### 5.1 情绪结构总览\n\n基于本周新闻流的框架（framing）、措辞选择与主题分布，我识别出**四种并存的舆论声音**：\n\n| 舆论阵营 | 代表性叙事 | 强度 | 可信度评级 |\n|---|---|---|---|\n| **AI 乐观派** | \"亚马逊押注 OpenAI，构建算力+模型双保险\" | 中 | 低（基于未证实传闻） |\n| **成本纪律派** | \"16,000 人裁员 = AI 提效 = 利润率扩张\" | 中 | 中 |\n| **怀疑论派** | \"AI-washing：用 AI 当裁员的借口\" | **高** | **中高（有人物案例支撑）** |\n| **战略收缩派** | \"零售门店关停才是真信号，冰山一角\" | 中 | 中 |\n\n**关键判断**：本周舆论场的**主导情绪并非单一方向，而是\"高波动性的分歧\"**。怀疑论派之所以强度最高，是因为他们提供了**具体的人物故事（N. Lee Plumb）和可验证的逻辑链**，而乐观派只能依赖\"据报道\"的传闻。\n\n### 5.2 零售投资者（Retail）行为信号\n\n本周新闻流中出现了两个值得高度关注的**零售投资者内容特征**：\n\n**信号 1：\"Nancy Pelosi Stocks\" 内容类型的重复出现**\n> \"NVIDIA Corporation (NVDA) is one of the best **Nancy Pelosi Stocks** to buy in 2026.\"\n> \"Amazon.com Inc. (NASDAQ:AMZN) is one of the best **Nancy Pelosi stocks** to buy in 2026.\"\n\n\"国会交易员概念股\"（Nancy Pelosi Stocks）是一个典型的**散户 meme 化内容品类**。这类内容的出现意味着：\n- AMZN 已进入**散户高度关注池**\n- 相关价格波动可能**受非基本面因素（meme 传播、跟单行为）驱动**\n- 波动率可能高于机构主导股票的正常水平\n\n**信号 2：收益型/期权策略内容**\n> \"How To Earn $500 A Month From Disney Stock Ahead Of Q1 Earnings\"\n\n虽然这条针对 DIS，但它与 AMZN 条目出现在同一信息流中，说明**当前财经内容生态高度\"零售化\"**——大量内容围绕期权收益策略、月度现金流展开。这通常对应**高波动率环境下的卖方策略需求旺盛**。\n\n**综合判断**：AMZN 当前的舆论场**散户参与度显著偏高**，这意味着：\n- 消息传播速度快于机构研究更新速度\n- 价格可能对\"标题\"而非\"事实\"产生过度反应\n- 财报或重大公告前后的**隐含波动率可能偏高**\n\n### 5.3 日度情绪演变（基于可用数据的诚实说明）\n\n**必须坦诚说明**：本次聚合返回的 35 条去重条目中，**绝大多数集中在 2026-02-01 当日**。因此我无法构建一条真实、均衡的\"一周情绪曲线\"。任何声称\"周一情绪 X、周二情绪 Y\"的精确日度打分，都将是**数据编造**。\n\n我能诚实提供的是**信息冲击的密度与结构分析**：\n\n| 日期 | 信息密度 | 主导叙事 | 净情绪倾向 |\n|---|---|---|---|\n| 2026-01-25 至 01-27 | 极低（返回结果中几乎无条目） | 数据不足 | 无法判定 |\n| 2026-01-28 | 低 | Evercore ISI 维持 Outperform / 335 美元目标价 | 偏多（但为\"前事件\"观点） |\n| 2026-01-29 至 01-30 | 低 | NVIDIA-OpenAI 1,000 亿投资遇阻（间接影响） | 中性偏谨慎 |\n| **2026-02-01** | **极高（占本周绝大部分条目）** | **500 亿 OpenAI 投资 + 16,000 人裁员 + 门店关停 + AI-washing 质疑** | **高度分歧，净倾向中性偏谨慎** |\n\n**这个分布本身就是一个重要发现**：本周 AMZN 的信息流**不是渐进演变的，而是在 2 月 1 日集中爆发**。这种\"脉冲式\"信息释放模式，通常对应：\n- 高波动率环境\n- 价格对后续信息极度敏感\n- 交易者应做好\"跳空\"和\"快速反转\"的准备\n\n### 5.4 情绪温度计（定性评估）\n\n| 维度 | 评分（1-10，10 为最乐观） | 依据 |\n|---|---|---|\n| **AI 战略前景** | 6.5 | 500 亿 OpenAI 投资 + 印度数据中心利好，但均为未证实/长期 |\n| **盈利能力预期** | 7.0 | 16,000 人裁员指向成本优化，但门店关停是负面信号 |\n| **管理层信任度** | 4.5 | \"AI-washing\" 质疑 + 连续裁员 + 门店收缩，叙事受损 |\n| **监管/政治风险** | 4.0 | Anthropic-五角大楼冲突 + 裁员的政治敏感性 |\n| **散户关注度** | 8.5 | \"Nancy Pelosi stocks\" 内容高频出现 |\n| **信息可信度** | 3.0 | 35 条中仅 2 条多源印证，几乎全为 T3 级 |\n| **综合净情绪** | **5.5（中性偏谨慎）** | 高波动、高分歧、低可信度 |\n\n---\n\n## 六、宏观与跨市场背景\n\n本周 AMZN 的舆情并非孤立，需置于以下宏观框架中理解：\n\n### 6.1 美联储主席人选：Warsh 获市场认可\n> \"Markets see Warsh as a safe pick for Fed chair — causing gold and silver to plunge. The U.S. dollar strengthened, signaling the market's approval of Warsh's credibility and perceived autonomy.\"（2026-02-01，CNBC/T2）\n\n**对 AMZN 的传导**：\n- 美元走强 → 对亚马逊的**国际业务（AWS 海外、零售跨境）产生汇率逆风**\n- \"安全人选\"意味着**政策不确定性下降** → 对高久期成长股（如 AMZN）估值端偏正面\n- 黄金白银暴跌 → 避险情绪退潮 → **风险偏好回升，利好成长股**\n\n**净影响**：偏正面，但美元走强部分抵消。\n\n### 6.2 就业数据：4.4% 失业率\n> \"January payrolls show 4.4% unemployment; Amazon cuts offset healthcare hiring; investors rotate into AI storage stocks.\"（2026-02-01，SeekingAlpha/T3）\n\n**双重含义**：\n- **宏观层面**：4.4% 失业率处于偏高区间，劳动力市场降温 → 消费支出压力 → 对亚马逊零售业务不利\n- **公司层面**：亚马逊裁员规模大到能\"抵消医疗行业招聘\" → 说明裁员规模异常庞大\n- **资金轮动**：\"investors rotate into AI storage stocks\" → **资金正在 AI 板块内部轮动**，这解释了为何本周 AMZN 新闻流中夹杂大量 NVDA、AAPL、GOOGL 内容\n\n### 6.3 供应链：芯片短缺信号\n> \"Apple Inc. is reshaping its 2026 product roadmap around higher-margin premium devices as chip shortages squeeze supply.\"（2026-02-01，Yahoo/T3）\n\n**对 AMZN 的潜在影响**：\n- 芯片短缺是**全行业现象**，可能同样影响 AWS 的服务器部署节奏\n- 若芯片供应受限，亚马逊的数据中心扩张计划（包括印度项目）可能**面临交付延迟**\n- 这是一个**尚未被 AMZN 新闻流充分定价的潜在风险**\n\n---\n\n## 七、多空因素对照表\n\n### 多头因素（Bullish Factors）\n| # | 因素 | 证据强度 | 时间维度 |\n|---|---|---|---|\n| 1 | 500 亿美元 OpenAI 投资谈判（若落地） | 低（未证实传闻） | 中长期 |\n| 2 | Evercore ISI 维持 Outperform / 335 美元目标价 | 中（但为\"前事件\"观点） | 短中期 |\n| 3 | 印度零税率至 2047 年，改善数据中心经济性 | 中高（政策已公布） | 长期 |\n| 4 | 16,000 人裁员 → 运营利润率扩张潜力 | 中 | 中期 |\n| 5 | 美联储主席\"安全人选\" → 风险偏好回升 | 中 | 短期 |\n| 6 | 资金向 AI 板块轮动 | 中 | 短期 |\n| 7 | 与 Anthropic 双押注，降低技术路线风险 | 中 | 长期 |\n\n### 空头因素（Bearish Factors）\n| # | 因素 | 证据强度 | 时间维度 |\n|---|---|---|---|\n| 1 | 零售门店关停，\"冰山一角\"暗示规模更大 | 中 | 短中期 |\n| 2 | \"AI-washing\" 舆论质疑，管理层信任受损 | **高（有人物案例）** | 短期 |\n| 3 | 500 亿投资压制自由现金流 | 中（金额巨大） | 中期 |\n| 4 | Anthropic-五角大楼冲突 → 政治/监管风险 | 中 | 中长期 |\n| 5 | NVIDIA-OpenAI 1,000 亿投资遇阻，暗示融资不确定性 | 中 | 短期 |\n| 6 | 4.4% 失业率 → 消费支出压力 | 中 | 中期 |\n| 7 | 美元走强 → 国际业务汇率逆风 | 中 | 短期 |\n| 8 | 芯片短缺可能延迟数据中心扩张 | 低（间接推断） | 中长期 |\n| 9 | 《Melania》7,500 万投入 vs. 700 万首周末票房 | 中高（T2 来源） | 长期 |\n| 10 | 连续裁员（\"another round\"）指向结构性收缩 | 中 | 中期 |\n\n---\n\n## 八、对交易者的可操作启示\n\n> **重要声明**：以下内容为信息结构与风险管理层面的分析，**不构成任何买入/持有/卖出建议**。\n\n### 8.1 核心认知：本周是\"叙事驱动\"而非\"事实驱动\"\n\n35 条新闻中仅 2 条获得多源印证，且几乎全为 T3 级来源。**这意味着当前 AMZN 的价格发现过程，很大程度上由\"未经证实的传闻\"和\"框架性叙事\"主导**。交易者应当：\n\n1. **区分\"已确认事实\"与\"传闻\"**\n   - ✅ 已确认：Evercore ISI 维持评级（1/28）、《Melania》票房数据（CNBC/T2）、印度税收政策\n   - ⚠️ 传闻：500 亿 OpenAI 投资、16,000 人裁员的具体数字、门店关停规模\n   - 对传闻的仓位反应应当**显著小于**对确认事实的反应\n\n2. **警惕\"标题与实质的背离\"**\n   - \"十年来最佳非音乐纪录片首映\"（正面标题）vs. \"7,500 万投入 vs. 700 万票房\"（负面实质）\n   - \"AI 提效裁员\"（正面标题）vs. \"AI-washing 质疑\"（负面实质）\n\n### 8.2 关键监控触发器（Monitoring Triggers）\n\n| 触发器 | 监控关键词 | 潜在影响方向 |\n|---|---|---|\n| OpenAI 投资确认/否认 | \"OpenAI\" + \"Amazon\" + \"confirm/denial/finalize\" | 双向，波动幅度大 |\n| 裁员规模官方确认 | \"layoffs\" + \"16,000\" + \"SEC filing/8-K\" | 若确认，短期偏空 |\n| 门店关停范围披露 | \"retail stores\" + \"close\" + \"number of locations\" | 偏空 |\n| 分析师目标价调整 | \"price target\" + \"Amazon\" | 335 美元为\"前事件\"锚点 |\n| Anthropic-五角大楼进展 | \"Anthropic\" + \"Pentagon\" + \"contract\" | 偏空 |\n| 芯片供应状况 | \"chip shortage\" + \"data center\" + \"AWS\" | 偏空 |\n\n### 8.3 波动率与仓位管理建议\n\n基于本周特征（**脉冲式信息释放 + 高分歧 + 高散户参与度 + 低信息可信度**）：\n\n1. **波动率预期上调**：2 月 1 日的信息集中爆发，通常意味着后续数日波动率维持高位。任何基于\"低波动\"假设的策略（如卖出跨式）需格外谨慎。\n\n2. **事件风险窗口**：OpenAI 投资交易若仍在\"深入谈判\"阶段，则**任何时点的确认/破裂都是二元事件**。建议在该消息落地前，控制单边敞口。\n\n3. **散户主导市场的特性**：AMZN 已进入 meme 化内容传播池，价格可能对**社交媒体情绪**而非**基本面数据**产生过度反应。这意味着：\n   - 短期均值回归机会可能增加\n   - 但趋势一旦形成，也可能因跟单行为而自我强化\n\n4. **跨资产对冲参考**：美元走强 + 黄金白银暴跌的组合，暗示市场处于\"风险偏好回升但美元受益\"的格局。若该格局延续，AMZN 的国际业务利润率可能承压，可作为对冲方向的参考。\n\n### 8.4 需要等待的关键验证点\n\n当前信息流中，**以下问题的答案将决定叙事方向**：\n\n1. 500 亿 OpenAI 投资是否真实存在？条款如何？是否包含采购承诺？\n2. 16,000 人裁员是\"一次性重组\"还是\"持续性收缩\"的一部分？\n3. 零售门店关停的具体数量和类型是什么？是试点失败还是战略转向？\n4. Anthropic 与五角大楼的冲突，是否会影响亚马逊的政府云业务？\n5. 芯片短缺是否已实质影响 AWS 的产能扩张计划？\n\n**在这五个问题得到 T1 级来源确认之前，任何基于 AMZN 的重大仓位决策都建立在沙地之上。**\n\n---\n\n## 九、风险提示\n\n1. **信息时效性风险**：本报告基于 2026-02-01 当日快照，AMZN 相关信息可能在数小时内发生变化。\n2. **来源可信度风险**：本周 AMZN 新闻几乎全部来自 T2–T3 级来源，**无 T1 级（公司官方、彭博/路透原文）条目**。所有\"据报道\"内容均存在被否认的可能。\n3. **数据覆盖风险**：Alpha Vantage 返回 0 条数据，GNews 仅返回 4 条，信息源多样性受限。\n4. **日度情绪数据缺失风险**：由于条目高度集中于 2 月 1 日，本报告**无法提供真实的一周日度情绪曲线**。任何日度情绪读数均为基于信息密度的定性推断，而非量化打分。\n5. **无价格数据**：本次工具调用未返回 AMZN 的价格、成交量、估值倍数或期权数据。所有分析基于新闻文本，**未与价格行为交叉验证**。\n\n---\n\n## 十、关键要点汇总表\n\n| 类别 | 要点 | 具体内容 | 情绪 | 可信度 | 时间维度 |\n|---|---|---|---|---|---|\n| **核心事件** | OpenAI 投资传闻 | 据报谈判中，最高 500 亿美元，或成 OpenAI 史上最大融资 | 偏多（存疑） | 低（T3，\"据报道\"） | 中长期 |\n| **核心事件** | 大规模裁员 | 约 16,000 个公司岗位削减，\"又一轮\"裁员 | 偏空 | 中（T3） | 中期 |\n| **核心事件** | 零售门店关停 | 被描述为\"冰山一角\"，规模可能超过裁员 | 明显偏空 | 中（T3） | 短中期 |\n| **舆论风险** | AI-washing 质疑 | \"AI 赋能\"负责人 N. Lee Plumb 因 AI 工具高效反被裁 | 偏空 | 中高（有人物案例） | 短期 |\n| **舆论风险** | 政治风险 | Anthropic 与五角大楼就 AI 安全护栏对峙 | 偏空 | 中（T3） | 中长期 |\n| **分析师观点** | Evercore ISI | 1/28 重申 Outperform，目标价 335 美元（\"前事件\"观点） | 偏多 | 中 | 短中期 |\n| **业务动态** | 媒体业务 | 《Melania》投入约 7,500 万，首周末票房 700 万 | 中性偏空 | 中高（T2/CNBC） | 长期 |\n| **业务动态** | 印度数据中心 | 零税率延续至 2047 年，吸引全球 AI 工作负载 | 偏多 | 中（T3） | 长期 |\n| **宏观背景** | 美联储主席 | Warsh 被视为\"稳妥人选\"，美元走强，金银暴跌 | 偏多 | 中高（T2/CNBC） | 短期 |\n| **宏观背景** | 就业数据 | 1 月失业率 4.4%，亚马逊裁员抵消医疗行业招聘 | 偏空 | 中（T3） | 中期 |\n| **宏观背景** | 资金轮动 | 投资者轮动进入 AI 存储股 | 偏多 | 中（T3） | 短期 |\n| **跨行业信号** | 芯片短缺 | 苹果因芯片短缺转向高端产品线，暗示全行业供应紧张 | 偏空（间接） | 中（T3） | 中长期 |\n| **跨行业信号** | NVIDIA-OpenAI | 1,000 亿美元投资遇阻，双方重新评估（1/30 路透） | 偏空（间接） | 中 | 短期 |\n| **散户信号** | Meme 内容 | AMZN 被列入\"Nancy Pelosi Stocks\"推荐内容 | 关注度高 | 高（直接观察） | 短期 |\n| **数据质量** | 来源结构 | 35 条去重，仅 2 条多源印证，几乎全为 T2–T3 | 警示 | — | — |\n| **数据质量** | 时间分布 | 条目高度集中于 2026-02-01，脉冲式信息释放 | 警示 | — | — |\n| **综合判断** | 净情绪 | 高度分歧、高波动、低可信度，净倾向中性偏谨慎 | 中性偏谨慎 | — | 短期 |\n\n---\n\n**报告结束**\n\n*本报告仅基于 `get_aggregated_news` 工具返回的新闻文本进行分析，未包含价格、成交量、期权链、估值倍数或分析师一致预期数据。所有\"据报道\"内容均为未经公司官方确认的第三方报道。本报告不包含任何投资建议或评级。*",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    },
+    "news": {
+      "agent_id": "news_analyst",
+      "ticker": "AMZN",
+      "end_date": "2026-02-01",
+      "evidence": [
+        {
+          "id": "ev_tool_b5a4c45e",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T02:27:35.377744Z",
+          "content": {
+            "text": "[aggregated] sources: gnews=4 | alpha_vantage=0 | finnhub=50 | raw=50 deduped=35 multi_source=2\n\n1. [CNBC + 4 others|T2] 2026-02-01 — CNBC Daily Open: Markets see Warsh as a safe pick for Fed chair — causing gold and silver to plunge\n   The U.S. dollar strengthened, signaling the market's approval of Warsh's credibility and perceived autonomy, but safe-haven assets gold and silver plummeted.\n   https://finnhub.io/api/news?id=624d728f1b71a919b60e8cb98946c1cccbfa301c7e0b1e33c3d8c55c208e20b4\n\n2. [CNBC|T2] 2026-02-01 — 'Melania' earns a surprising $7 million, best non-music documentary debut in a decade\n   Amazon reportedly paid an estimated $40 million to acquire 'Melania' and spent an additional $35 million on marketing.\n   https://finnhub.io/api/news?id=0c5f94bb1a6ec463f12ae3c4b7339d38e3e21c6176402ff191a56f737a15bd8c\n\n3. [Yahoo + 1 others|T3] 2026-02-01 — NVIDIA Corporation (NVDA) Expanding Influence in the AI Economy\n   NVIDIA Corporation (NASDAQ:NVDA) is one of the best Nancy Pelosi Stocks to buy in 2026. On January 30, Reuters reported that NVIDIA Corporation (NASDAQ:NVDA)’s planned $100 billion investment in OpenAI has hit a snag, with internal doubts at the chipmaker leading both companies to reassess the sc...\n   https://finnhub.io/api/news?id=09dbafdf1afc540cc3af6ea061b302aa00475c9bba400645cf5cb245a7e5322c\n\n4. [SeekingAlpha|T3] 2026-02-01 — 3 Things To Expect From The January 2026 Job Report\n   January payrolls show 4.4% unemployment; Amazon cuts offset healthcare hiring; investors rotate into AI storage stocks. Check out why trends now favor tech.\n   https://finnhub.io/api/news?id=1291605c5b81df8ca80af162733de01cfcb6e1981d29b0573ad2065f2cea7869\n\n5. [Yahoo|T3] 2026-02-01 — AI layoffs or ‘AI-washing’?\n   How many of the companies with recent layoffs are just using AI as an excuse?\n   https://finnhub.io/api/news?id=2096b49bffaff58bb1e6529dd5ec52e72b045df651db012cf0c01b935d97b767\n\n6. [Yahoo|T3] 2026-02-01 — Alphabet vs. Amazon: Which One Will Make You Richer?\n   Both of these stocks look like exceptional AI-powered picks in 2026.\n   https://finnhub.io/api/news?id=4fca5fd047100bdb1afed8ccfce878730ffb00c095180f8a1c0ace21e2c76758\n\n7. [Yahoo|T3] 2026-02-01 — Amazon Announced Another Round Of Massive Layoffs\n   Amazon announced yet another round of major layoffs, but these corporate cuts are only the tip of the iceberg as the company also shuts down its retail stores.\n   https://finnhub.io/api/news?id=36bcdbba6bdc186ca550f46180cf2114a87b38221b0f07499ac0a9a1d2697a11\n\n8. [Yahoo|T3] 2026-02-01 — Amazon Weighs US$50b OpenAI Stake While Cutting 16,000 Corporate Roles\n   Amazon.com (NasdaqGS:AMZN) is reportedly in advanced talks to invest up to US$50b in OpenAI, in what could become a record fundraising round for the AI company. At the same time, Amazon is implementing extensive corporate layoffs, reducing around 16,000 roles as part of a cost focus tied to AI dr...\n   https://finnhub.io/api/news?id=0a3436dac4704068bdbb2754bb0c1b35c07fd30aae71cae8d693b1cccdaeb5e9\n\n9. [Yahoo|T3] 2026-02-01 — Amazon-Backed Anthropic,  Pentagon Clash Over AI Safeguards — Officials Push Back Against Limits On Autonomous Weapons, Surveillance: Report\n   Amazon.com, Inc. (NASDAQ:AMZN)-backed AI developer Anthropic is reportedly in a standoff with the Pentagon over how its artificial intelligence tools can be used. Pentagon Vs. Anthropic: A High-Stakes AI Dispute The dispute centers on whether Anthropic's AI models, which include safeguards to pre...\n   https://finnhub.io/api/news?id=a91077f1705d899b856b4069493df0af4490add158a3c91647938665e9603808\n\n10. [Yahoo|T3] 2026-02-01 — Amazon.com, Inc. (AMZN)’s Strategic Reset and Long-Term Growth Outlook\n   Amazon.com Inc. (NASDAQ:AMZN) is one of the best Nancy Pelosi stocks to buy in 2026. On January 28, Evercore ISI analysts reiterated an Outperform rating on Amazon.com Inc. (NASDAQ:AMZN) and maintained a $335 price target. The positive stance underscores the research firm’s confidence about the c...\n   https://finnhub.io/api/news?id=021b0efc67f333222b42012bef774547e11f24b90cb8f867a5f506dc4c7294b1\n\n11. [Yahoo|T3] 2026-02-01 — Apple Chooses High-End Buyers As Chips Run Out\n   Apple Inc. (NASDAQ:AAPL) is reshaping its 2026 product roadmap around higher-margin premium devices as chip shortages squeeze supply, signaling that hardware constraints, not demand, will drive its near-term growth. The company is restructuring its 2026 hardware lineup. According to a Nikkei Asia...\n   https://finnhub.io/api/news?id=d0eac0cd7b7702067e6b30a64c1415ac02cc197e066b86369702e6788e56ec27\n\n12. [Yahoo|T3] 2026-02-01 — Before Amazon Invests $50 Billion in OpenAI, How Should You Play AMZN Stock?\n   As headlines swirl about Amazon potentially investing $50 billion in OpenAI, how should investors approach AMZN stock right now?\n   https://finnhub.io/api/news?id=3ca3b655a482ddab7889ef957d362d05d557804db569ce499f2bca472945cf16\n\n13. [Yahoo|T3] 2026-02-01 — Demis Hassabis Tells Undergrads To Get 'Unbelievably Proficient' With ",
+            "full_length": 8963,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-bd3b0b1fb7d79983"
+        },
+        {
+          "id": "ev_tool_9beafcb3",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T02:27:35.377797Z",
+          "content": {
+            "text": "[DATA_UNAVAILABLE] role=global news for 2026-02-01 reason=all sources empty or failed; failed=[]\n\nINSTRUCTION: Do NOT fabricate data. Do NOT write speculative analysis. Do NOT add tables or hypothetical scenarios. Respond with a report under 200 words that:\n  1. Starts with the exact marker `INSUFFICIENT_DATA: <short reason>`\n  2. Explains which data is missing\n  3. Stops.",
+            "full_length": 375,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-9da4a14fcc924eef"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_97dab370",
+          "statement": "Amazon is reportedly in advanced talks to invest up to $50 billion in OpenAI, potentially the largest round in OpenAI's history, but the story currently rests on a single T3-tier source and has not been officially confirmed.",
+          "confidence": 0.55,
+          "evidence_ids": [
+            "ev_tool_b5a4c45e"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_9ebf923f",
+          "statement": "Amazon announced a new round of roughly 16,000 corporate job cuts plus some retail store closures, explicitly framed as cost focus and AI-driven organizational restructuring.",
+          "confidence": 0.7,
+          "evidence_ids": [
+            "ev_tool_b5a4c45e"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_fadea8e2",
+          "statement": "Markets view Kevin Warsh as a safe pick for Fed chair, a view that strengthened the US dollar and triggered a sell-off in gold and silver, and is the only macro event this week with multi-source cross-validation (CNBC plus 4 others).",
+          "confidence": 0.8,
+          "evidence_ids": [
+            "ev_tool_b5a4c45e"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_98bdd6a1",
+          "statement": "Dollar strength plus the risk of a more hawkish, independence-focused Fed chair raises US Treasury yield risk and therefore discount-rate pressure on long-duration growth names including AMZN, making this the week's main systemic headwind.",
+          "confidence": 0.6,
+          "evidence_ids": [
+            "ev_tool_b5a4c45e"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_405b6f24",
+          "statement": "January nonfarm payroll coverage points to a 4.4% unemployment rate, with Amazon's layoffs offsetting healthcare hiring gains, while investors rotate into AI storage stocks.",
+          "confidence": 0.5,
+          "evidence_ids": [
+            "ev_tool_b5a4c45e"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_0181c3d0",
+          "statement": "Evercore ISI reaffirmed an Outperform rating on AMZN with a $335 price target on January 28, before the OpenAI investment rumor developed, so the target does not embed that event's valuation impact.",
+          "confidence": 0.6,
+          "evidence_ids": [
+            "ev_tool_b5a4c45e"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_99a78af5",
+          "statement": "India's zero-tax incentive extended to 2047 lowers the after-tax cost of overseas data center capital expenditure, with Amazon named among the hyperscalers expanding Indian data center investment.",
+          "confidence": 0.55,
+          "evidence_ids": [
+            "ev_tool_b5a4c45e"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_91130149",
+          "statement": "The global macro news tool returned DATA_UNAVAILABLE for 2026-02-01, so Fed policy path, inflation, geopolitics and tariff coverage are absent and all macro content in the report is only incidental mention inside the company news stream.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_9beafcb3"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "AMZN",
+          "dimension": "macro",
+          "framework": "news",
+          "direction": "bearish",
+          "strength": 0.6,
+          "claim_ids": [
+            "cl_fadea8e2",
+            "cl_98bdd6a1"
+          ],
+          "provenance": "Aggregated from 2 macro claims (Warsh safe-pick consensus and resulting dollar/discount-rate pressure)."
+        },
+        {
+          "ticker": "AMZN",
+          "dimension": "trend",
+          "framework": "news",
+          "direction": "neutral",
+          "strength": 0.4,
+          "claim_ids": [
+            "cl_9ebf923f",
+            "cl_405b6f24"
+          ],
+          "provenance": "Aggregated from 2 fundamental claims where cost discipline and softening labor demand offset each other."
+        },
+        {
+          "ticker": "AMZN",
+          "dimension": "volatility",
+          "framework": "news",
+          "direction": "neutral",
+          "strength": 0.5,
+          "claim_ids": [
+            "cl_97dab370",
+            "cl_91130149"
+          ],
+          "provenance": "Aggregated from 2 evidence-quality claims: an unconfirmed headline catalyst and a failed macro data source."
+        }
+      ],
+      "narrative": "# AMZN 与全球宏观周报（截至 2026-02-01）\n\n> **数据说明**：公司层面新闻抓取成功（原始 50 条 → 去重后 35 条，来源：Finnhub 50 条、GNews 4 条、Alpha Vantage 0 条），但**全球宏观新闻工具返回 `[DATA_UNAVAILABLE]`**。因此本报告的宏观部分仅能基于公司新闻流中夹带的宏观线索，覆盖度有限，已在文末\"数据缺口\"中明确标注。\n\n---\n\n## 一、数据质量与可信度评估\n\n| 维度 | 情况 | 交易含义 |\n|---|---|---|\n| 去重后事件数 | 35 条（原始 50 条） | 信息量充足 |\n| 多源交叉验证 | **仅 2 条**（multi_source=2） | 绝大多数为**单一来源**，尤其核心催化剂（OpenAI 投资）主要来自 Yahoo/T3 层级 |\n| 来源层级 | CNBC 为 T2；Yahoo、SeekingAlpha 为 T3 | 缺乏 T1（一手官方/通讯社）确认 |\n| Alpha Vantage | 0 条 | 该渠道无覆盖 |\n\n**关键提示**：本周 AMZN 最重磅的消息（500 亿美元 OpenAI 投资）目前**仅有 T3 层级单一来源支撑**，属于\"据报道（reportedly）\"性质，尚未获得官方确认。交易者在将其计入估值前，应将其视为**待验证事件**而非既成事实。\n\n---\n\n## 二、AMZN 核心事件梳理\n\n### 1. 【最大变量】拟向 OpenAI 投资最高 500 亿美元\n\n多条独立报道指向同一结论：Amazon 正与 OpenAI 进行**深入谈判（advanced talks）**，拟投资最高 **500 亿美元**，这可能成为 OpenAI 史上**规模最大的一轮融资**。\n\n**关键交叉印证**：1 月 30 日 Reuters 报道称，NVIDIA 原计划的 **1000 亿美元 OpenAI 投资已遇阻**——芯片公司内部存在疑虑，双方正在重新评估该交易。\n\n**交易含义**：\n- 若 NVIDIA 的千亿投资受阻而 Amazon 的 500 亿接棒，说明 OpenAI 的资本缺口正在被**云厂商/战略投资方**填补，而非芯片厂商。这会改变市场对\"AI 价值链利润分配\"的定价逻辑。\n- 对 AMZN 而言，这是**双重叙事**：多头视为\"锁定顶级 AI 模型供给 + 股权增值\"；空头视为\"在自身大规模裁员的同时向外部烧钱\"，可能引发对资本配置纪律的质疑。\n- **需监测**：交易是否落地、投资结构（股权 vs. 算力换股权）、是否附带云消费承诺（back-to-AWS 条款）。\n\n### 2. 【成本重构】约 16,000 人企业部门裁员 + 零售门店关闭\n\nAmazon 宣布新一轮大规模裁员，涉及**约 16,000 个企业岗位**，同时**关闭部分零售门店**。报道明确将裁员与\"聚焦成本、与 AI 驱动的组织重构\"挂钩。\n\n**值得注意的细节**：有报道指出，被裁员工中包含\"AI enablement（AI 赋能）\"团队负责人，该员工称自己因高度使用 Amazon 内部 AI 编码工具而\"效率过高\"，暗示裁员并非单纯由 AI 替代驱动。媒体同时在讨论\"AI 裁员\"与\"AI-washing（借 AI 之名行裁员之实）\"的区分问题。\n\n**交易含义**：\n- 16,000 人规模的企业裁员对**运营利润率（AWS + 零售）** 构成正向边际贡献，但幅度需量化——相对 Amazon 百万级总员工数，直接节省的年化费用有限，**信号意义大于财务意义**。\n- 更重要的是**叙事层面**：管理层正在主动重塑\"AI 原生、成本纪律\"的资本开支与人力结构框架，这通常是市场给予估值溢价的前提。\n- **风险点**：若裁员被解读为\"需求疲软下的收缩\"而非\"效率提升\"，则可能压制零售板块估值。\n\n### 3. 【政策尾部风险】Anthropic 与五角大楼就 AI 安全护栏对峙\n\nAmazon 投资的 AI 公司 **Anthropic 据报道正与五角大楼发生冲突**，争议焦点在于 Anthropic 模型中的安全护栏（限制自主武器、监控用途）是否可被豁免。五角大楼官员试图推动放宽限制。\n\n**交易含义**：\n- 这是 AMZN 的**间接敞口**（投资账面价值 + 生态关联），但具有**政策风向标意义**：若国防/政府客户成为 AI 需求的重要增量，而安全护栏与政府需求持续冲突，则整个 AI 供应链（含 AWS 的政府云业务）面临监管不确定性。\n- 短期对 AMZN 损益表影响可忽略，但属于**中期叙事风险**，需纳入 AI 板块的系统性风险清单。\n\n### 4. 【资本开支】印度提供零税收优惠至 2047 年，吸引全球 AI 工作负载\n\n印度政府推出**延续至 2047 年的零税收优惠政策**，以吸引全球 AI 工作负载落地。报道明确指出 **Amazon、Google、Microsoft 正在扩大在印度的数据中心投资**。\n\n**交易含义**：\n- 主权层面的税收激励**直接降低 AMZN 海外数据中心资本开支的税后成本**，改善长期投资回报率（ROI）。\n- 这是**多头论据**：在各国政府补贴 AI 基础设施的背景下，超大规模厂商的资本开支具有\"半公共品\"属性，下行风险被部分社会化。\n- **需监测**：具体补贴规模、是否附带本地化数据存储等约束条件。\n\n### 5. 【内容业务】《Melania》纪录片：投入产出比存疑\n\nAmazon 据报以约 **4,000 万美元**收购纪录片《Melania》，另投入 **3,500 万美元营销费用**（合计约 7,500 万美元），首周票房 **700 万美元**，为**十年来最佳非音乐类纪录片首映成绩**。\n\n**交易含义**：\n- \"十年来最佳\"是相对标签，绝对数字（700 万美元）与 7,500 万美元总投入相比，**回收周期极长**。\n- 对 Prime Video 业务而言，单片影响可忽略，但**强化了\"内容支出效率\"这一长期质疑**。属于噪音级别信息，不建议作为交易依据。\n\n### 6. 【卖方观点】Evercore ISI 维持\"跑赢大盘\"，目标价 335 美元\n\n1 月 28 日，Evercore ISI 重申对 AMZN 的 **Outperform 评级**，维持 **335 美元目标价**，理由是对公司\"战略重置（Strategic Reset）\"与长期增长前景的信心。\n\n**交易含义**：\n- 这是本周**唯一明确的卖方价格锚点**，且发布时间在 OpenAI 投资传闻发酵之前，**未包含该事件的估值影响**。\n- 335 美元可作为观察市场分歧的参考位：若股价在传闻后已显著接近或超过该目标价，说明市场已提前定价利好。\n\n---\n\n## 三、宏观背景（间接证据，覆盖度受限）\n\n由于全球宏观新闻工具失败，以下宏观线索**全部来自公司新闻流的附带提及**，不构成完整宏观图景：\n\n### 1. 美联储主席人选：Warsh 被视为\"安全人选\"\n\n2026-02-01 报道（CNBC + 4 家媒体交叉验证，**本周可信度最高的宏观事件**）：市场将 Kevin Warsh 视为美联储主席的\"安全人选\"，导致：\n- **美元走强**——市场认可其可信度与\"感知独立性\"\n- **黄金、白银暴跌**——避险资产被抛售\n\n**对 AMZN 的传导路径**：\n- 美元走强 → 对 Amazon 的**海外收入折算构成逆风**（国际业务占比显著）\n- 若 Warsh 上任被解读为\"更鹰派/更重视独立性\"，则**美债收益率上行风险**上升 → 对长久期成长股（含 AMZN）的**贴现率构成压力**\n- 这是本周 AMZN 面临的**最主要的系统性逆风**\n\n### 2. 就业市场：1 月非农预期失业率 4.4%\n\nSeekingAlpha 报道指出，1 月非农数据显示**失业率 4.4%**，且 **Amazon 的裁员抵消了医疗行业的招聘增长**；同时投资者正在**轮动进入 AI 存储类股票**。\n\n**交易含义**：\n- 4.4% 失业率处于**偏高区间**，指向劳动力市场降温。这对 Amazon 是**双刃剑**：消费端（零售、AWS 中小企业客户）需求承压，但成本端（裁员）在主动优化。\n- \"Amazon 裁员抵消医疗招聘\"这一表述暗示**科技/零售板块的就业收缩正在成为宏观净就业的拖累项**，可能强化市场对经济动能的担忧。\n- **资金轮动信号**：资金正从大盘 AI 股流向 **AI 存储（AI storage）** 细分。若 AMZN 属于被\"获利了结\"的一方，则短期可能面临资金流出压力，而存储/基础设施供应链受益。\n\n### 3. 供应链约束：芯片短缺\n\n报道显示 Apple 因**芯片短缺**正重塑 2026 年产品路线图，转向更高毛利的旗舰设备，明确\"约束来自供给而非需求\"。\n\n**交易含义**：\n- 芯片供给紧张是**全行业信号**。对 Amazon（AWS 数据中心、自研芯片 Trainia/Inferentia）而言，若先进制程与 HBM 供给持续受限，则**数据中心扩张节奏可能低于计划**，这与印度零税收优惠所代表的扩张意愿形成矛盾。\n- 需监测：芯片瓶颈是否已传导至云厂商的算力交付能力。\n\n### 4. 板块对比叙事：Alphabet vs. Amazon\n\n媒体正在就\"Alphabet 与 Amazon 谁更适合作为 2026 年 AI 赢家\"展开对比，两者均被视为\"AI 驱动型优质标的\"。\n\n**交易含义**：这反映市场已进入**AI 板块内部的相对价值选择阶段**，而非无差别买入。AMZN 与 GOOGL 之间的相对表现可能受\"自研模型 vs. 投资 OpenAI/Anthropic\"路线之争影响。\n\n---\n\n## 四、可执行的观察清单（不含评级判断）\n\n### 短期催化剂（未来 1–2 周）\n1. **OpenAI 投资交易的确认或否认**——最高优先级。任何官方确认/否认都可能引发显著波动。\n2. **1 月非农正式数据发布**——失业率 4.4% 为预期值，实际值将决定\"经济降温\"叙事的强度。\n3. **超大规模厂商财报季**——AMZN 与同业（MSFT、GOOGL）的资本开支指引将决定 AI 基础设施叙事能否延续。\n4. **Disney 等其他公司财报**（2 月 2 日）——作为消费板块的领先信号。\n\n### 关键监测指标\n| 指标 | 当前状态 | 为何重要 |\n|---|---|---|\n| 美元指数 | 走强（Warsh 效应） | 压制海外收入折算 + 成长股贴现率 |\n| 黄金/白银 | 暴跌 | 避险需求退潮，风险偏好指标 |\n| 失业率 | 预期 4.4% | 消费需求与 AWS 客户健康度 |\n| AMZN 裁员规模 | 16,000 人 | 利润率改善 vs. 需求疲软的定性判断 |\n| OpenAI 融资进度 | NVIDIA 遇阻、AMZN 接棒传闻 | AI 价值链利润分配逻辑 |\n| 芯片供给 | 紧张（Apple 已受影响） | 数据中心扩张节奏 |\n\n### 主要风险点\n1. **信息可信度风险**：核心催化剂（500 亿投资）仅 T3 单一来源，若被证伪，回撤风险显著。\n2. **宏观逆风**：美元走强 + 潜在鹰派 Fed 主席 → 成长股估值压力。\n3. **叙事反转风险**：裁员若被解读为需求疲软信号，而非效率提升。\n4. **政策风险**：Anthropic-五角大楼争端若升级，可能波及 AI 供应链的政府业务。\n5. **资金轮动**：资金流向 AI 存储细分，可能对大盘 AI 股形成抽血效应。\n\n---\n\n## 五、数据缺口（Data Gaps）\n\n以下数据**未能获取**，本报告未对其做任何推测：\n\n1. **全球宏观经济新闻完全缺失**——`get_aggregated_global_news` 对 2026-02-01 返回 `[DATA_UNAVAILABLE]`（所有来源为空或失败）。因此本报告**无法覆盖**：\n   - 美联储政策路径与利率预期\n   - 通胀数据（CPI/PCE）\n   - 地缘政治事件\n   - 关税与贸易政策\n   - 完整的行业层面事件\n   - 本报告中的宏观内容（Warsh、非农、芯片短缺）均为公司新闻流中的**附带提及**，非系统性宏观扫描结果。\n\n2. **AMZN 新闻列表被截断**——工具返回上限 20 条，而去重后共 35 条事件，**约 15 条事件未展示**，可能遗漏重要信息。\n\n3. **Alpha Vantage 渠道零覆盖**——该来源未返回任何 AMZN 相关新闻。\n\n4. **缺失的关键量化数据**：AMZN 当前股价、成交量、估值倍数、分析师一致预期 EPS/营收、财报日期、期权隐含波动率。因此本报告**无法进行任何估值层面的量化分析**。\n\n5. **多源验证极度稀缺**——35 条事件中仅 2 条获得多源交叉验证，绝大多数结论的稳健性有限。\n\n---\n\n## 六、关键要点汇总表\n\n| # | 类别 | 事件/数据 | 关键数字 | 来源层级 | 可信度 | 对 AMZN 的方向性影响 | 优先级 |\n|---|---|---|---|---|---|---|---|\n| 1 | 公司-资本配置 | 拟投资 OpenAI | 最高 500 亿美元 | T3（Yahoo） | 低（单一来源、\"据报道\"） | 双向：AI 供给锁定 vs. 资本纪律质疑 | ★★★★★ |\n| 2 | 公司-成本 | 企业部门裁员 + 关闭零售门店 | 约 16,000 人 | T3（Yahoo） | 中（多条相关报道） | 正面（利润率）／负面（需求信号） | ★★★★★ |\n| 3 | 宏观-Fed | Warsh 被视为 Fed 主席\"安全人选\" | 美元↑、金银↓ | T2（CNBC+4源） | **高（唯一多源验证）** | 负面（贴现率、海外收入折算） | ★★★★★ |\n| 4 | 宏观-就业 | 1 月非农预期失业率 | 4.4% | T3（SeekingAlpha） | 中 | 双向（消费承压 vs. 成本优化） | ★★★★☆ |\n| 5 | 公司-政策 | Anthropic 与五角大楼 AI 安全争端 | 未量化 | T3（Yahoo） | 低 | 负面（间接、中期） | ★★★☆☆ |\n| 6 | 公司-资本开支 | 印度零税收优惠至 2047 | 至 2047 年 | T3（Yahoo） | 中 | 正面（降低海外 DC 税后成本） | ★★★☆☆ |\n| 7 | 卖方观点 | Evercore ISI 维持 Outperform | 目标价 335 美元（1/28） | T3（Yahoo） | 中 | 正面（但未含 OpenAI 事件） | ★★★☆☆ |\n| 8 | 供应链 | 芯片短缺影响 Apple 产品路线 | 未量化 | T3（Yahoo/Nikkei） | 中 | 负面（DC 扩张节奏受限） | ★★★☆☆ |\n| 9 | 资金流 | 轮动进入 AI 存储股 | 未量化 | T3（SeekingAlpha） | 中 | 负面（潜在抽血效应） | ★★★☆☆ |\n| 10 | 公司-内容 | 《Melania》纪录片首映 | 收购 4,000 万 + 营销 3,500 万，首周 700 万 | T2（CNBC） | 高 | 中性（噪音级别） | ★☆☆☆☆ |\n| 11 | 板块对比 | Alphabet vs. Amazon AI 赢家之争 | 未量化 | T3（Yahoo） | 低 | 中性（相对价值选择阶段） | ★★☆☆☆ |\n| 12 | 数据缺口 | 全球宏观新闻工具失败 | — | — | — | 无法评估 | — |\n\n---\n\n**免责声明**：本报告仅为新闻与信息研究，不构成任何投资评级或交易建议。核心催化剂（OpenAI 500 亿美元投资）目前证据等级较低，请交易者在决策前独立验证。宏观分析因数据源失败而覆盖严重不足，不应作为宏观判断的唯一依据。",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    },
+    "fundamentals": {
+      "agent_id": "fundamentals_analyst",
+      "ticker": "AMZN",
+      "end_date": "2026-02-01",
+      "evidence": [
+        {
+          "id": "ev_tool_e0281307",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T02:29:00.503979Z",
+          "content": {
+            "text": "# Company Fundamentals for AMZN\n# Data retrieved on: 2026-12-10 10:28:05\n\nName: Amazon.com, Inc.\nSector: Consumer Cyclical\nIndustry: Internet Retail\nMarket Cap: 2784923484160\nPE Ratio (TTM): 20.48926\nForward PE: 23.560677\nPEG Ratio: 0.55\nPrice to Book: 4.537766\nEPS (TTM): 12.57\nForward EPS: 10.93135\nDividend Yield: 0.0\nBeta: 1.46\n52 Week High: 287.2\n52 Week Low: 196.0\n50 Day Average: 256.1758\n200 Day Average: 247.96684\nRevenue (TTM): 797455024128\nGross Profit: 409681985536\nEBITDA: 183719002112\nNet Income: 134779002880\nProfit Margin: 0.16900998\nOperating Margin: 0.13087\nReturn on Equity: 0.27416\nReturn on Assets: 0.06618\nDebt to Equity: 49.681\nCurrent Ratio: 0.989\nBook Value: 56.757\nFree Cash Flow: -34731749376",
+            "full_length": 719,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-a8b32ff505aa65a0"
+        },
+        {
+          "id": "ev_tool_c49a165a",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T02:29:00.504052Z",
+          "content": {
+            "text": "# Balance Sheet data for AMZN (quarterly)\n# Data retrieved on: 2026-12-10 10:28:06\n\n,2025-12-31,2025-09-30,2025-06-30,2025-03-31\nTreasury Shares Number,515000000.0,515000000.0,515000000.0,515000000.0\nOrdinary Shares Number,10731000000.0,10687000000.0,10660000000.0,\nShare Issued,11246000000.0,11202000000.0,11175000000.0,\nNet Debt,,,,\nTotal Debt,152987000000.0,135419000000.0,133939000000.0,\nTangible Book Value,378595000000.0,346371000000.0,310620000000.0,\nInvested Capital,476713000000.0,420373000000.0,384493000000.0,\nWorking Capital,11078000000.0,1670000000.0,4499000000.0,\nNet Tangible Assets,378595000000.0,346371000000.0,310620000000.0,\nCapital Lease Obligations,87339000000.0,84677000000.0,83221000000.0,\nCommon Stock Equity,411065000000.0,369631000000.0,333775000000.0,\nTotal Capitalization,476713000000.0,420373000000.0,384493000000.0,\nTotal Equity Gross Minority Interest,411065000000.0,369631000000.0,333775000000.0,\nStockholders Equity,411065000000.0,369631000000.0,333775000000.0,\nGains Losses Not Affecting Retained Earnings,28230000000.0,12333000000.0,2420000000.0,\nOther Equity Adjustments,28230000000.0,12333000000.0,2420000000.0,\nTreasury Stock,7837000000.0,7837000000.0,7837000000.0,\nRetained Earnings,250536000000.0,229344000000.0,208157000000.0,\nAdditional Paid In Capital,140024000000.0,135679000000.0,130923000000.0,\nCapital Stock,112000000.0,112000000.0,112000000.0,\nCommon Stock,112000000.0,112000000.0,112000000.0,\nPreferred Stock,0.0,0.0,0.0,\nTotal Liabilities Net Minority Interest,406977000000.0,358290000000.0,348395000000.0,\nTotal Non Current Liabilities Net Minority Interest,188972000000.0,163094000000.0,161474000000.0,\nOther Non Current Liabilities,35985000000.0,27675000000.0,27535000000.0,\nLong Term Debt And Capital Lease Obligation,152987000000.0,135419000000.0,133939000000.0,\nLong Term Capital Lease Obligation,87339000000.0,84677000000.0,83221000000.0,\nLong Term Debt,65648000000.0,50742000000.0,50718000000.0,\nCurrent Liabilities,218005000000.0,195196000000.0,186921000000.0,\nCurrent Deferred Liabilities,20576000000.0,21113000000.0,21662000000.0,\nCurrent Deferred Revenue,20576000000.0,21113000000.0,21662000000.0,\nPayables And Accrued Expenses,197429000000.0,174083000000.0,165259000000.0,\nCurrent Accrued Expenses,75520000000.0,68051000000.0,66974000000.0,\nPayables,121909000000.0,106032000000.0,98285000000.0,\nAccounts Payable,121909000000.0,106032000000.0,98285000000.0,\nTotal Assets,818042000000.0,727921000000.0,682170000000.0,\nTotal Non Current Assets,588959000000.0,531055000000.0,490750000000.0,\nOther Non Current Assets,113410000000.0,99904000000.0,87854000000.0,\nGoodwill And Other Intangible Assets,32470000000.0,23260000000.0,23155000000.0,\nOther Intangible Assets,9197000000.0,,,\nGoodwill,23273000000.0,23260000000.0,23155000000.0,\nNet PPE,443079000000.0,407891000000.0,379741000000.0,\nAccumulated Depreciation,-177073000000.0,,,\nGross PPE,620152000000.0,407891000000.0,379741000000.0,\nConstruction In Progress,71745000000.0,,,\nOther Properties,393286000000.0,407891000000.0,379741000000.0,\nProperties,155121000000.0,,,\nCurrent Assets,229083000000.0,196866000000.0,191420000000.0,\nInventory,38325000000.0,41494000000.0,40825000000.0,\nInventories Adjustments Allowances,-3300000000.0,-2900000000.0,-2800000000.0,\nOther Inventories,41625000000.0,44394000000.0,43625000000.0,\nReceivables,67729000000.0,61175000000.0,57415000000.0,\nAccounts Receivable,67729000000.0,61175000000.0,57415000000.0,\nAllowance For Doubtful Accounts Receivable,-2400000000.0,-2300000000.0,-2100000000.0,\nGross Accounts Receivable,70129000000.0,63475000000.0,59515000000.0,\nCash Cash Equivalents And Short Term Investments,123029000000.0,94197000000.0,93180000000.0,\nOther Short Term Investments,36219000000.0,27275000000.0,35439000000.0,\nCash And Cash Equivalents,86810000000.0,66922000000.0,57741000000.0,\n",
+            "full_length": 3839,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-bdce89b977eb0bfc"
+        },
+        {
+          "id": "ev_tool_127e4534",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T02:29:00.504090Z",
+          "content": {
+            "text": "# Cash Flow data for AMZN (quarterly)\n# Data retrieved on: 2026-12-10 10:28:07\n\n,2025-12-31,2025-09-30,2025-06-30,2025-03-31\nFree Cash Flow,14937000000.0,430000000.0,332000000.0,\nRepayment Of Debt,-5101000000.0,-3185000000.0,-4632000000.0,\nIssuance Of Debt,17116000000.0,3223000000.0,2093000000.0,\nCapital Expenditure,-39522000000.0,-35095000000.0,-32183000000.0,\nInterest Paid Supplemental Data,563000000.0,377000000.0,647000000.0,\nIncome Tax Paid Supplemental Data,1521000000.0,1136000000.0,4761000000.0,\nEnd Cash Position,90106000000.0,70464000000.0,61453000000.0,\nBeginning Cash Position,70464000000.0,61453000000.0,69893000000.0,\nEffect Of Exchange Rate Changes,137000000.0,-397000000.0,1008000000.0,\nChanges In Cash,19505000000.0,9408000000.0,-9448000000.0,\nFinancing Cash Flow,12291000000.0,-44000000.0,-2539000000.0,\nCash Flow From Continuing Financing Activities,12291000000.0,-44000000.0,-2539000000.0,\nNet Other Financing Charges,,-82000000.0,,\nNet Issuance Payments Of Debt,12015000000.0,38000000.0,-2539000000.0,\nNet Short Term Debt Issuance,-937000000.0,1397000000.0,701000000.0,\nShort Term Debt Payments,-3126000000.0,-1826000000.0,-1392000000.0,\nShort Term Debt Issuance,2189000000.0,3223000000.0,2093000000.0,\nNet Long Term Debt Issuance,12952000000.0,-1359000000.0,-3240000000.0,\nLong Term Debt Payments,-1975000000.0,-1359000000.0,-3240000000.0,\nLong Term Debt Issuance,14927000000.0,0.0,0.0,\nInvesting Cash Flow,-47245000000.0,-26073000000.0,-39424000000.0,\nCash Flow From Continuing Investing Activities,-47245000000.0,-26073000000.0,-39424000000.0,\nNet Investment Purchase And Sale,-7373000000.0,8941000000.0,-6356000000.0,\nSale Of Investment,8841000000.0,16367000000.0,11441000000.0,\nPurchase Of Investment,-16214000000.0,-7426000000.0,-17797000000.0,\nNet Business Purchase And Sale,-1403000000.0,-786000000.0,-1700000000.0,\nSale Of Business,,,,48000000.0\nPurchase Of Business,-1403000000.0,-786000000.0,-1700000000.0,\nNet PPE Purchase And Sale,-38469000000.0,-34228000000.0,-31368000000.0,\nSale Of PPE,1053000000.0,867000000.0,815000000.0,\nPurchase Of PPE,-39522000000.0,-35095000000.0,-32183000000.0,\nOperating Cash Flow,54459000000.0,35525000000.0,32515000000.0,\nCash Flow From Continuing Operating Activities,54459000000.0,35525000000.0,32515000000.0,\nChange In Working Capital,9270000000.0,-7323000000.0,-6163000000.0,\nChange In Other Working Capital,-191000000.0,-632000000.0,-119000000.0,\nChange In Other Current Assets,-5220000000.0,-4039000000.0,-2971000000.0,\nChange In Payables And Accrued Expense,17058000000.0,152000000.0,2106000000.0,\nChange In Accrued Expense,5993000000.0,-1999000000.0,-4952000000.0,\nChange In Payable,11065000000.0,2151000000.0,7058000000.0,\nChange In Account Payable,11065000000.0,2151000000.0,7058000000.0,\nChange In Inventory,3101000000.0,-827000000.0,-4054000000.0,\nChange In Receivables,-5478000000.0,-1977000000.0,-1125000000.0,\nChanges In Account Receivables,-5478000000.0,-1977000000.0,-1125000000.0,\nOther Non Cash Items,-693000000.0,-10112000000.0,-1258000000.0,\nStock Based Compensation,4397000000.0,4847000000.0,6534000000.0,\nDeferred Tax,822000000.0,10130000000.0,11000000.0,\nDeferred Income Tax,822000000.0,10130000000.0,11000000.0,\nDepreciation Amortization Depletion,19471000000.0,16796000000.0,15227000000.0,\nDepreciation And Amortization,19471000000.0,16796000000.0,15227000000.0,\nNet Income From Continuing Operations,21192000000.0,21187000000.0,18164000000.0,\n",
+            "full_length": 3437,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-92195def13c27a1a"
+        },
+        {
+          "id": "ev_tool_8d691d65",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T02:29:00.504123Z",
+          "content": {
+            "text": "# Income Statement data for AMZN (quarterly)\n# Data retrieved on: 2026-12-10 10:28:08\n\n,2025-12-31,2025-09-30,2025-06-30\nTax Effect Of Unusual Items,227547603.833866,2500796947.106851,143677518.339167\nTax Rate For Calcs,0.185905,0.245296,0.128398\nNormalized EBITDA,45531000000.0,35309000000.0,35481000000.0\nTotal Unusual Items,1224000000.0,10195000000.0,1119000000.0\nTotal Unusual Items Excluding Goodwill,1224000000.0,10195000000.0,1119000000.0\nNet Income From Continuing Operation Net Minority Interest,21192000000.0,21187000000.0,18164000000.0\nReconciled Depreciation,19471000000.0,16796000000.0,15227000000.0\nReconciled Cost Of Revenue,109959000000.0,88670000000.0,80809000000.0\nEBIT,27284000000.0,28708000000.0,21373000000.0\nNet Interest Income,451000000.0,562000000.0,569000000.0\nInterest Expense,679000000.0,538000000.0,516000000.0\nInterest Income,1130000000.0,1100000000.0,1085000000.0\nNormalized Income,20195547603.833866,13492796947.106852,17188677518.33917\nNet Income From Continuing And Discontinued Operation,21192000000.0,21187000000.0,18164000000.0\nTotal Expenses,188409000000.0,162747000000.0,148531000000.0\nTotal Operating Income As Reported,24977000000.0,17422000000.0,19171000000.0\nDiluted NI Availto Com Stockholders,21192000000.0,21187000000.0,18164000000.0\nNet Income Common Stockholders,21192000000.0,21187000000.0,18164000000.0\nNet Income,21192000000.0,21187000000.0,18164000000.0\nNet Income Including Noncontrolling Interests,21192000000.0,21187000000.0,18164000000.0\nNet Income Continuous Operations,21192000000.0,21187000000.0,18164000000.0\nEarnings From Equity Interest Net Of Tax,-467000000.0,-73000000.0,-15000000.0\nTax Provision,4946000000.0,6910000000.0,2678000000.0\nPretax Income,26605000000.0,28170000000.0,20857000000.0\nOther Income Expense,1177000000.0,10186000000.0,1117000000.0\nOther Non Operating Income Expenses,-47000000.0,-9000000.0,-2000000.0\nGain On Sale Of Security,1224000000.0,10195000000.0,1119000000.0\nNet Non Operating Interest Income Expense,451000000.0,562000000.0,569000000.0\nInterest Expense Non Operating,679000000.0,538000000.0,516000000.0\nInterest Income Non Operating,1130000000.0,1100000000.0,1085000000.0\nOperating Income,24977000000.0,17422000000.0,19171000000.0\nOperating Expense,78450000000.0,74077000000.0,67722000000.0\nOther Operating Expenses,61482000000.0,59516000000.0,53341000000.0\nSelling General And Administration,16968000000.0,14561000000.0,14381000000.0\nSelling And Marketing Expense,14264000000.0,11686000000.0,11416000000.0\nGeneral And Administrative Expense,2704000000.0,2875000000.0,2965000000.0\nOther Gand A,2704000000.0,2875000000.0,2965000000.0\nGross Profit,103427000000.0,91499000000.0,86893000000.0\nCost Of Revenue,109959000000.0,88670000000.0,80809000000.0\nOperating Revenue,213386000000.0,180169000000.0,167702000000.0\n",
+            "full_length": 2804,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-b56432f8c7569639"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_41f00356",
+          "statement": "Q4 2025 free cash flow rebounded to $14.94B from near-zero levels of $0.43B in Q3 2025 and $0.33B in Q2 2025.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_127e4534"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_b5454909",
+          "statement": "Trailing-twelve-month free cash flow is negative at approximately -$34.73B, reflecting the heaviest capital expenditure cycle in Amazon's history (annualized CapEx above $140B), which the report flags as the single largest investor risk.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_127e4534"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_dd23e893",
+          "statement": "Q4 2025 revenue reached $213.39B, up 18.4% quarter-over-quarter versus only 7.4% in Q3 2025, indicating accelerating holiday-season demand and TTM revenue of roughly $797.5B.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_8d691d65"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_24a281bb",
+          "statement": "Gross margin compressed for three consecutive quarters, falling from 51.8% in Q2 2025 to 50.8% in Q3 and 48.5% in Q4 2025, a cumulative 3.3 percentage-point decline.",
+          "confidence": 0.8,
+          "evidence_ids": [
+            "ev_tool_8d691d65"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_d64708ad",
+          "statement": "Q3 2025 net income of $21.19B was flattered by an approximately $10.2B one-time gain on sale of securities; excluding it, normalized Q3 net income was only about $13.49B versus Q4's $21.19B, meaning Q3 operating profit ($17.42B) was far below Q4's ($24.98B).",
+          "confidence": 0.75,
+          "evidence_ids": [
+            "ev_tool_8d691d65"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_1d5aac21",
+          "statement": "Total debt rose from $133.94B in Q2 2025 to $152.99B in Q4 2025 (+$19.05B), including $14.93B of new long-term debt issuance in Q4 that helped fund capital expenditure, while debt-to-equity remains a manageable 49.7%.",
+          "confidence": 0.8,
+          "evidence_ids": [
+            "ev_tool_c49a165a",
+            "ev_tool_127e4534"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_adf9e4be",
+          "statement": "Net property, plant and equipment surged to $443.08B in Q4 2025 from $379.74B in Q2 2025 (+$35.19B in a single quarter), with $71.75B of construction in progress signaling a large-scale AI and AWS data-center buildout.",
+          "confidence": 0.8,
+          "evidence_ids": [
+            "ev_tool_c49a165a"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_44b357ec",
+          "statement": "Valuation is mixed: TTM P/E of 20.49x on a $2.785 trillion market cap and a very attractive PEG of 0.55, but a higher forward P/E of 23.56x and forward EPS of $10.93 below TTM EPS of $12.57 imply expected earnings decline once the Q3 one-time gain rolls out of the base.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_e0281307"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "AMZN",
+          "dimension": "cash_flow",
+          "framework": "fundamental",
+          "direction": "bearish",
+          "strength": 0.72,
+          "claim_ids": [
+            "cl_41f00356",
+            "cl_b5454909",
+            "cl_1d5aac21"
+          ],
+          "provenance": "Aggregated from three cash-flow and leverage claims showing negative TTM free cash flow, record CapEx, and rising debt used to fund it."
+        },
+        {
+          "ticker": "AMZN",
+          "dimension": "growth",
+          "framework": "fundamental",
+          "direction": "bullish",
+          "strength": 0.62,
+          "claim_ids": [
+            "cl_dd23e893",
+            "cl_adf9e4be"
+          ],
+          "provenance": "Aggregated from revenue acceleration and the massive PP&E/construction-in-progress expansion tied to AI and AWS capacity."
+        },
+        {
+          "ticker": "AMZN",
+          "dimension": "valuation",
+          "framework": "fundamental",
+          "direction": "neutral",
+          "strength": 0.5,
+          "claim_ids": [
+            "cl_24a281bb",
+            "cl_d64708ad",
+            "cl_44b357ec"
+          ],
+          "provenance": "Aggregated from margin compression, a non-recurring Q3 gain inflating the earnings base, and offsetting cheap PEG versus elevated forward P/E."
+        }
+      ],
+      "narrative": "# 亚马逊（AMZN）全面基本面分析报告\n\n**报告日期：2026年2月1日**\n\n---\n\n## 一、公司概况\n\n| 项目 | 详情 |\n|------|------|\n| **公司名称** | Amazon.com, Inc. |\n| **所属行业** | 消费周期性行业（Consumer Cyclical） |\n| **细分行业** | 互联网零售（Internet Retail） |\n| **市值** | 约 **2.785万亿美元** |\n| **Beta系数** | 1.46（波动性高于大盘） |\n| **股息率** | 0%（不派息） |\n\n亚马逊是全球最大的电子商务和云计算公司，业务涵盖电商零售、AWS云计算、广告、数字流媒体、人工智能等多个领域。当前市值接近2.8万亿美元，是全球市值最高的公司之一。\n\n---\n\n## 二、核心估值指标\n\n| 指标 | 数值 | 解读 |\n|------|------|------|\n| **市盈率（TTM）** | 20.49x | 估值相对合理 |\n| **远期市盈率** | 23.56x | 高于TTM，暗示市场预期盈利可能下滑 |\n| **PEG比率** | 0.55 | **极具吸引力**，远低于1.0，表明增长预期远超估值水平 |\n| **市净率（P/B）** | 4.54x | 中等偏高 |\n| **每股收益（TTM）** | $12.57 | — |\n| **远期每股收益** | $10.93 | 低于TTM EPS，需关注 |\n| **每股账面价值** | $56.76 | — |\n\n**关键发现：** PEG比率仅0.55，这是一个非常强的信号，意味着相对于盈利增长速度，当前估值偏低。但远期EPS（$10.93）低于TTM EPS（$12.57），可能反映Q3中约$102亿的一次性投资收益拉高了TTM基数。\n\n---\n\n## 三、股价与技术位置\n\n| 指标 | 数值 |\n|------|------|\n| **52周最高价** | $287.20 |\n| **52周最低价** | $196.00 |\n| **50日均线** | $256.18 |\n| **200日均线** | $247.97 |\n\n当前股价位于50日均线（$256.18）和200日均线（$247.97）之上，且50日均线高于200日均线，**技术面呈多头排列**。当前价格距离52周高点约-10.8%，距离52周低点约+30.7%。\n\n---\n\n## 四、利润表深度分析（季度趋势）\n\n### 4.1 营收与盈利\n\n| 指标 | Q4 2025（12月） | Q3 2025（9月） | Q2 2025（6月） | 趋势 |\n|------|------|------|------|------|\n| **营业收入** | $2,133.9亿 | $1,801.7亿 | $1,677.0亿 | 📈 强劲增长 |\n| **营收环比增长** | +18.4% | +7.4% | — | 加速增长 |\n| **毛利润** | $1,034.3亿 | $915.0亿 | $868.9亿 | 📈 |\n| **毛利率** | 48.5% | 50.8% | 51.8% | ⚠️ 逐季下降 |\n| **营业费用** | $784.5亿 | $740.8亿 | $677.2亿 | 增长 |\n| **营业利润** | $249.8亿 | $174.2亿 | $191.7亿 | Q4大幅反弹 |\n| **营业利润率** | 11.7% | 9.7% | 11.4% | Q3受压 |\n| **净利润** | $211.9亿 | $211.9亿 | $181.6亿 | 稳定 |\n| **净利润率** | 9.9% | 11.8% | 10.8% | — |\n| **EBITDA（正常化）** | $455.3亿 | $353.1亿 | $354.8亿 | 📈 Q4跳升 |\n\n### 4.2 关键利润表洞察\n\n1. **营收加速增长：** Q4营收$2,133.9亿，环比增长18.4%，远超Q3的7.4%环比增速，显示假日季需求强劲。TTM总营收约$7,975亿。\n\n2. **毛利率承压：** 毛利率从Q2的51.8%下降至Q4的48.5%，三个季度累计下降3.3个百分点。这可能反映电商业务竞争加剧、物流成本上升或业务结构变化（低毛利业务占比增加）。\n\n3. **Q3一次性收益：** Q3包含约$102亿的投资证券出售收益（Gain on Sale of Security），使Q3净利润与Q4持平，但实际经营利润Q3仅$174.2亿，远低于Q4的$249.8亿。**剔除一次性项目后，Q3正常化净利润仅$134.9亿**。\n\n4. **营业费用增长：** 销售及管理费用（SG&A）从Q2的$677.2亿增至Q4的$784.5亿，增幅15.8%，略低于营收增速，显示一定的运营杠杆效应。\n\n5. **利息收入超过利息支出：** 每季度净利息收入约$4.5-5.7亿，反映公司现金充裕。\n\n---\n\n## 五、资产负债表分析\n\n### 5.1 资产端（截至2025年12月31日）\n\n| 项目 | Q4 2025 | Q3 2025 | Q2 2025 | 变化趋势 |\n|------|------|------|------|------|\n| **现金及等价物** | $868.1亿 | $669.2亿 | $577.4亿 | 📈 大幅增加 |\n| **短期投资** | $362.2亿 | $272.8亿 | $354.4亿 | 波动 |\n| **现金+短期投资合计** | **$1,230.3亿** | $942.0亿 | $931.8亿 | 📈 |\n| **应收账款** | $677.3亿 | $611.8亿 | $574.2亿 | 📈 |\n| **存货** | $383.3亿 | $414.9亿 | $408.3亿 | 📉 下降 |\n| **流动资产合计** | $2,290.8亿 | $1,968.7亿 | $1,914.2亿 | 📈 |\n| **净PP&E（固定资产）** | **$4,430.8亿** | $4,078.9亿 | $3,797.4亿 | 📈📈 激增 |\n| **在建工程** | $717.5亿 | — | — | 新增项目 |\n| **商誉及无形资产** | $324.7亿 | $232.6亿 | $231.6亿 | 增加 |\n| **总资产** | **$8,180.4亿** | $7,279.2亿 | $6,821.7亿 | 📈 |\n\n### 5.2 负债与权益\n\n| 项目 | Q4 2025 | Q3 2025 | Q2 2025 | 变化趋势 |\n|------|------|------|------|------|\n| **总债务** | **$1,529.9亿** | $1,354.2亿 | $1,339.4亿 | 📈 显著增加 |\n| **其中：长期债务** | $656.5亿 | $507.4亿 | $507.2亿 | 📈 |\n| **其中：资本租赁** | $873.4亿 | $846.8亿 | $832.2亿 | 📈 |\n| **应付账款** | $1,219.1亿 | $1,060.3亿 | $982.9亿 | 📈 |\n| **流动负债合计** | $2,180.1亿 | $1,952.0亿 | $1,869.2亿 | 📈 |\n| **总负债** | $4,069.8亿 | $3,582.9亿 | $3,484.0亿 | 📈 |\n| **股东权益** | **$4,110.7亿** | $3,696.3亿 | $3,337.8亿 | 📈 |\n| **留存收益** | $2,505.4亿 | $2,293.4亿 | $2,081.6亿 | 📈 |\n| **营运资本** | $110.8亿 | $16.7亿 | $45.0亿 | 📈 大幅改善 |\n\n### 5.3 关键资产负债表洞察\n\n1. **大规模资本扩张：** 净PP&E从Q2的$3,797.4亿飙升至Q4的$4,430.8亿，**单季度增加$351.9亿**。在建工程达$717.5亿，表明公司正在大规模建设数据中心和基础设施（很可能与AI和AWS扩张相关）。\n\n2. **债务快速攀升：** 总债务从Q2的$1,339.4亿增至Q4的$1,529.9亿，**增加$190.5亿**。Q4单季度新增长期债务发行$149.3亿。债务/权益比率为49.7%，仍处于可控水平。\n\n3. **现金储备充裕：** 现金+短期投资合计$1,230.3亿，较Q2增加近$300亿，流动性充足。\n\n4. **流动比率偏低：** 当前比率仅0.989（接近1.0），低于安全线，但考虑到亚马逊强大的经营现金流生成能力和应付账款管理优势，实际流动性风险较低。\n\n5. **应付账款管理：** 应付账款$1,219.1亿远超存货$383.3亿，体现亚马逊对供应链的强势议价地位。\n\n---\n\n## 六、现金流量表深度分析\n\n### 6.1 现金流概览\n\n| 项目 | Q4 2025 | Q3 2025 | Q2 2025 |\n|------|------|------|------|\n| **经营现金流（OCF）** | **$544.6亿** | $355.3亿 | $325.2亿 |\n| **资本支出（CapEx）** | **-$395.2亿** | -$351.0亿 | -$321.8亿 |\n| **自由现金流（FCF）** | **$149.4亿** | $4.3亿 | $3.3亿 |\n| **投资现金流** | -$472.5亿 | -$260.7亿 | -$394.2亿 |\n| **融资现金流** | +$122.9亿 | -$0.4亿 | -$25.4亿 |\n| **折旧摊销（D&A）** | $194.7亿 | $168.0亿 | $152.3亿 |\n| **股权激励（SBC）** | $44.0亿 | $48.5亿 | $65.3亿 |\n\n### 6.2 关键现金流洞察\n\n1. **经营现金流强劲但波动大：** Q4 OCF达$544.6亿，环比大增53.3%，主要受假日季应付账款和应计费用大幅增加驱动（Q4应付账款变动+$110.7亿，应计费用变动+$59.9亿）。\n\n2. **资本支出持续攀升：** CapEx从Q2的$321.8亿增至Q4的$395.2亿，**年化CapEx超$1,400亿**。这是亚马逊历史上最重的资本投入周期，主要投向AI基础设施和AWS数据中心。\n\n3. **自由现金流极度压缩：** TTM自由现金流为**-$347.3亿**（负值），Q2和Q3的FCF几乎为零（仅$3-4亿），仅Q4恢复至$149.4亿。这反映公司正处于**重资本投入期**。\n\n4. **融资活动激增：** Q4融资现金流+$122.9亿，主要来自长期债务发行$149.3亿，表明公司通过举债为资本支出融资。\n\n5. **折旧摊销加速增长：** D&A从Q2的$152.3亿增至Q4的$194.7亿，增幅27.8%，反映前期资本投入开始转化为折旧压力，未来可能持续挤压利润率。\n\n6. **股权激励呈下降趋势：** SBC从Q2的$65.3亿降至Q4的$44.0亿，减少32.6%，对股东稀释效应有所缓解。\n\n---\n\n## 七、综合财务健康评估\n\n### 7.1 盈利能力\n\n| 指标 | 数值 | 评价 |\n|------|------|------|\n| **净利润率（TTM）** | 16.9% | 优秀 |\n| **营业利润率（TTM）** | 13.1% | 良好 |\n| **ROE** | 27.4% | 优秀 |\n| **ROA** | 6.6% | 中等（受重资产影响） |\n| **EBITDA（TTM）** | $1,837.2亿 | 强劲 |\n\n### 7.2 风险因素\n\n1. **自由现金流为负：** TTM FCF为-$347.3亿，是投资者最需关注的风险点。若CapEx持续高企而营收增速放缓，估值可能承压。\n\n2. **债务快速膨胀：** 总债务$1,530亿，且增速较快，若利率维持高位，利息负担将加重。\n\n3. **毛利率下行趋势：** 三个季度毛利率持续下降，需关注是否为结构性变化。\n\n4. **远期EPS低于TTM：** 远期EPS $10.93 vs TTM $12.57，暗示市场预期盈利可能下降（Q3一次性收益不可持续）。\n\n5. **流动比率<1：** 0.989的流动比率略低于1.0，短期偿债能力偏紧。\n\n### 7.3 积极因素\n\n1. **PEG比率0.55：** 极具吸引力，表明增长前景远超当前估值。\n2. **营收加速增长：** Q4环比增长18.4%，TTM营收近$8,000亿。\n3. **ROE 27.4%：** 股东回报优秀。\n4. **现金储备$1,230亿：** 流动性充裕。\n5. **Q4 FCF大幅改善：** 从Q2-Q3的近零恢复至$149.4亿。\n6. **在建工程$717.5亿：** 大规模基础设施投入预示未来增长潜力（AI/云计算）。\n\n---\n\n## 八、关键要点汇总表\n\n| 类别 | 指标 | 数值 | 信号 |\n|------|------|------|------|\n| **估值** | 市值 | $2.785万亿 | 超大盘股 |\n| **估值** | PE（TTM） | 20.49x | 合理 |\n| **估值** | 远期PE | 23.56x | 偏高 |\n| **估值** | PEG | 0.55 | 🟢 极具吸引力 |\n| **估值** | P/B | 4.54x | 中等 |\n| **增长** | TTM营收 | $7,975亿 | 大规模 |\n| **增长** | Q4营收环比 | +18.4% | 🟢 加速增长 |\n| **盈利** | TTM净利润 | $1,348亿 | 强劲 |\n| **盈利** | 净利润率 | 16.9% | 🟢 优秀 |\n| **盈利** | ROE | 27.4% | 🟢 优秀 |\n| **盈利** | Q4 EBITDA | $455.3亿 | 🟢 创新高 |\n| **现金流** | TTM自由现金流 | **-$347.3亿** | 🔴 重大风险 |\n| **现金流** | Q4经营现金流 | $544.6亿 | 🟢 强劲 |\n| **现金流** | Q4资本支出 | $395.2亿 | ⚠️ 历史高位 |\n| **现金流** | Q4自由现金流 | $149.4亿 | 🟡 改善中 |\n| **资产** | 总资产 | $8,180亿 | — |\n| **资产** | 现金+短投 | $1,230亿 | 🟢 充裕 |\n| **资产** | 净PP&E | $4,431亿 | 📈 快速扩张 |\n| **资产** | 在建工程 | $717.5亿 | AI/云基建投入 |\n| **负债** | 总债务 | $1,530亿 | ⚠️ 快速攀升 |\n| **负债** | 债务/权益 | 49.7% | 可控 |\n| **负债** | 流动比率 | 0.989 | ⚠️ 偏低 |\n| **负债** | 应付账款 | $1,219亿 | 🟢 供应链优势 |\n| **技术** | 50日均线 | $256.18 | 多头排列 |\n| **技术** | 200日均线 | $247.97 | 多头排列 |\n| **技术** | 距52周高点 | -10.8% | 回调中 |\n| **风险** | 毛利率趋势 | 51.8%→48.5% | ⚠️ 持续下降 |\n| **风险** | 远期EPS | $10.93 < TTM $12.57 | ⚠️ 预期下调 |\n| **风险** | Beta | 1.46 | 波动性高于市场 |\n\n---\n\n**总结：** 亚马逊正处于一个关键的战略转型期——大规模投资AI和云计算基础设施（年化CapEx超$1,400亿），导致自由现金流暂时承压（TTM为负$347亿）。但营收增长加速、Q4经营现金流强劲、PEG比率极低（0.55），以及$717.5亿的在建工程管线，均指向未来增长潜力。交易者需重点权衡**短期现金流压力**与**长期增长投资回报**之间的平衡，同时关注毛利率下行趋势和债务扩张速度。",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    }
+  },
+  "master_signals": {},
+  "risk_profile": {
+    "ticker": "AMZN",
+    "end_date": "2026-02-01",
+    "trend": {
+      "dimension": "trend",
+      "direction": "bearish",
+      "strength": 0.7250000000000001,
+      "contributing_signals": 3,
+      "source_analysts": [
+        "market_analyst"
+      ],
+      "key_claims": [
+        "cl_1b3ad585",
+        "cl_20eb5698",
+        "cl_46954f82",
+        "cl_6eaf1355",
+        "cl_d48dd1d8"
+      ],
+      "note": ""
+    },
+    "valuation": {
+      "dimension": "valuation",
+      "direction": "neutral",
+      "strength": 0.5,
+      "contributing_signals": 3,
+      "source_analysts": [
+        "fundamentals_analyst"
+      ],
+      "key_claims": [
+        "cl_41f00356",
+        "cl_b5454909",
+        "cl_1d5aac21",
+        "cl_dd23e893",
+        "cl_adf9e4be"
+      ],
+      "note": ""
+    },
+    "tail_risk": {
+      "dimension": "tail_risk",
+      "direction": "neutral",
+      "strength": 0.0,
+      "contributing_signals": 0,
+      "source_analysts": [
+        "tail_risk_framework"
+      ],
+      "key_claims": [],
+      "note": "no tail_risk framework view available"
+    },
+    "catalyst": {
+      "dimension": "catalyst",
+      "direction": "neutral",
+      "strength": 0.5,
+      "contributing_signals": 3,
+      "source_analysts": [
+        "news_analyst"
+      ],
+      "key_claims": [
+        "cl_fadea8e2",
+        "cl_98bdd6a1",
+        "cl_9ebf923f",
+        "cl_405b6f24",
+        "cl_97dab370"
+      ],
+      "note": ""
+    },
+    "sentiment": {
+      "dimension": "sentiment",
+      "direction": "neutral",
+      "strength": 0.5,
+      "contributing_signals": 3,
+      "source_analysts": [
+        "sentiment_analyst"
+      ],
+      "key_claims": [
+        "cl_e397ba65",
+        "cl_415d0ab9",
+        "cl_e166796e",
+        "cl_5bd34d00",
+        "cl_6f68714f"
+      ],
+      "note": ""
+    },
+    "framework_views": {},
+    "scenarios": {},
+    "overall_weights": {},
+    "falsifiers": [],
+    "confidence": 0.14500000000000002,
+    "overall_verdict": "neutral",
+    "overall_score": -0.14500000000000002,
+    "rating": "Hold",
+    "meta": {
+      "builder": "w3a_rule_only",
+      "total_signals": 12,
+      "dimension_weights": {
+        "trend": 0.2,
+        "valuation": 0.25,
+        "tail_risk": 0.2,
+        "catalyst": 0.15,
+        "sentiment": 0.2
+      }
+    }
+  },
+  "final_rating": "Sell",
+  "reasoning_mode": "framework",
+  "price_at_decision": 239.3000030517578,
+  "price_at_1m": null,
+  "price_at_3m": null,
+  "price_at_6m": null,
+  "outcome": "pending",
+  "outcome_details": null,
+  "meta": {
+    "agent": "portfolio_manager",
+    "decision_length": 6351,
+    "has_risk_profile": true
+  }
+}

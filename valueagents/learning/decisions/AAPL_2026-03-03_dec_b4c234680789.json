@@ -1,0 +1,1014 @@
+{
+  "decision_id": "dec_b4c234680789",
+  "ticker": "AAPL",
+  "end_date": "2026-03-03",
+  "timestamp": "2026-12-01T08:56:44.592755Z",
+  "evidence_graph": {
+    "market": {
+      "agent_id": "market_analyst",
+      "ticker": "AAPL",
+      "end_date": "2026-03-03",
+      "evidence": [
+        {
+          "id": "ev_tool_455b72fb",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-01T05:46:00.578297Z",
+          "content": {
+            "text": "# Stock data for AAPL from 2025-01-01 to 2026-03-03\n# Total records: 290\n# Data retrieved on: 2026-12-01 13:43:09\n\nDate,Open,High,Low,Close,Volume,Dividends,Stock Splits\n2025-01-02,246.95,247.12,239.9,241.91,55740700,0.0,0.0\n2025-01-03,241.42,242.24,239.96,241.42,40244100,0.0,0.0\n2025-01-06,242.37,245.36,241.26,243.05,45045600,0.0,0.0\n2025-01-07,241.05,243.6,239.43,240.28,40856000,0.0,0.0\n2025-01-08,239.99,241.77,238.14,240.77,37628900,0.0,0.0\n2025-01-10,238.1,238.25,231.15,234.97,61710900,0.0,0.0\n2025-01-13,231.67,232.8,227.89,232.53,49630700,0.0,0.0\n2025-01-14,232.88,234.24,230.62,231.42,39435300,0.0,0.0\n2025-01-15,232.77,237.06,232.56,235.98,39832000,0.0,0.0\n2025-01-16,235.46,236.12,226.22,226.44,71759100,0.0,0.0\n2025-01-17,230.27,230.44,226.66,228.15,68488300,0.0,0.0\n2025-01-21,222.22,222.63,217.63,220.87,98070400,0.0,0.0\n2025-01-22,218.04,222.34,218.04,222.05,64126500,0.0,0.0\n2025-01-23,222.95,225.22,220.53,221.88,60234800,0.0,0.0\n2025-01-24,222.99,223.83,219.65,221.01,54697900,0.0,0.0\n2025-01-27,222.24,230.3,222.2,228.03,94863400,0.0,0.0\n2025-01-28,229.01,238.28,228.97,236.36,75707600,0.0,0.0\n2025-01-29,232.26,237.95,232.15,237.46,45486100,0.0,0.0\n2025-01-30,236.77,238.87,235.32,235.7,55658300,0.0,0.0\n2025-01-31,245.22,245.22,231.58,234.12,100959800,0.0,0.0\n2025-02-03,228.16,229.98,223.9,226.2,73063300,0.0,0.0\n2025-02-04,225.44,231.27,224.85,230.95,45067300,0.0,0.0\n2025-02-05,226.71,230.82,226.45,230.62,39620300,0.0,0.0\n2025-02-06,229.45,231.94,228.6,231.36,29925300,0.0,0.0\n2025-02-07,230.75,232.14,225.45,225.82,39707200,0.0,0.0\n2025-02-10,227.99,229.01,225.64,226.09,33115600,0.25,0.0\n2025-02-11,226.63,233.61,226.56,231.02,53718400,0.0,0.0\n2025-02-12,229.61,235.33,229.1,235.24,45243300,0.0,0.0\n2025-02-13,235.28,240.68,233.95,239.87,53614100,0.0,0.0\n2025-02-14,239.59,243.86,239.33,242.92,40896200,0.0,0.0\n2025-02-18,242.47,243.5,240.18,242.79,48822500,0.0,0.0\n2025-02-19,242.98,244.32,241.49,243.19,32204200,0.0,0.0\n2025-02-20,243.26,245.09,242.61,244.14,32316900,",
+            "full_length": 16323,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-af8463ce9e7cb405"
+        },
+        {
+          "id": "ev_tool_961de1df",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-01T05:46:00.578361Z",
+          "content": {
+            "text": "## close_50_sma values from 2026-01-02 to 2026-03-03:\n\n2026-03-03: N/A: Not a trading day (weekend or holiday)\n2026-03-02: 264.33492889404295\n2026-03-01: N/A: Not a trading day (weekend or holiday)\n2026-02-28: N/A: Not a trading day (weekend or holiday)\n2026-02-27: 264.5271054077148\n2026-02-26: 264.72008819580077\n2026-02-25: 264.821227722168\n2026-02-24: 264.891848449707\n2026-02-23: 265.0191116333008\n2026-02-22: N/A: Not a trading day (weekend or holiday)\n2026-02-21: N/A: Not a trading day (weekend or holiday)\n2026-02-20: 265.23338409423826\n2026-02-19: 265.4937258911133\n2026-02-18: 265.8516030883789\n2026-02-17: 266.1725375366211\n2026-02-16: N/A: Not a trading day (weekend or holiday)\n2026-02-15: N/A: Not a trading day (weekend or holiday)\n2026-02-14: N/A: Not a trading day (weekend or holiday)\n2026-02-13: 266.571608581543\n2026-02-12: 267.1729266357422\n2026-02-11: 267.5939611816406\n2026-02-10: 267.65559020996096\n2026-02-09: 267.7276184082031\n2026-02-08: N/A: Not a trading day (weekend or holiday)\n2026-02-07: N/A: Not a trading day (weekend or holiday)\n2026-02-06: 267.76933349609374\n2026-02-05: 267.72548706054687\n2026-02-04: 267.6373944091797\n2026-02-03: 267.4333056640625\n2026-02-02: 267.4149688720703\n2026-02-01: N/A: Not a trading day (weekend or holiday)\n2026-01-31: N/A: Not a trading day (weekend or holiday)\n2026-01-30: 267.36374633789063\n2026-01-29: 267.52279174804687\n2026-01-28: 267.8044104003906\n2026-01-27: 268.13346435546873\n2026-01-26: 268.4364093017578\n2026-01-25: N/A: Not a trading day (weekend or holiday)\n2026-01-24: N/A: Not a trading day (weekend or holiday)\n2026-01-23: 268.83183227539064\n2026-01-22: 269.25814666748045\n2026-01-21: 269.65396759033206\n2026-01-20: 270.0896240234375\n2026-01-19: N/A: Not a trading day (weekend or holiday)\n2026-01-18: N/A: Not a trading day (weekend or holiday)\n2026-01-17: N/A: Not a trading day (weekend or holiday)\n2026-01-16: 270.55158294677733\n2026-01-15: 270.8355633544922\n2026-01-14: 271.0464172363281\n2026-01-13: 271.2486755",
+            "full_length": 2630,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-836ca81152117944"
+        },
+        {
+          "id": "ev_tool_fe2c1820",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-01T05:46:00.578395Z",
+          "content": {
+            "text": "## close_200_sma values from 2026-01-02 to 2026-03-03:\n\n2026-03-03: N/A: Not a trading day (weekend or holiday)\n2026-03-02: 242.14369361877442\n2026-03-01: N/A: Not a trading day (weekend or holiday)\n2026-02-28: N/A: Not a trading day (weekend or holiday)\n2026-02-27: 241.8821794128418\n2026-02-26: 241.61271766662597\n2026-02-25: 241.23726577758788\n2026-02-24: 240.85026565551757\n2026-02-23: 240.4675316619873\n2026-02-22: N/A: Not a trading day (weekend or holiday)\n2026-02-21: N/A: Not a trading day (weekend or holiday)\n2026-02-20: 240.12574462890626\n2026-02-19: 239.79382423400878\n2026-02-18: 239.51393127441406\n2026-02-17: 239.25481239318847\n2026-02-16: N/A: Not a trading day (weekend or holiday)\n2026-02-15: N/A: Not a trading day (weekend or holiday)\n2026-02-14: N/A: Not a trading day (weekend or holiday)\n2026-02-13: 238.9939656829834\n2026-02-12: 238.76711044311523\n2026-02-11: 238.50526741027832\n2026-02-10: 238.17047882080078\n2026-02-09: 237.8402484893799\n2026-02-08: N/A: Not a trading day (weekend or holiday)\n2026-02-07: N/A: Not a trading day (weekend or holiday)\n2026-02-06: 237.48660942077638\n2026-02-05: 237.09267852783202\n2026-02-04: 236.6770852661133\n2026-02-03: 236.27757080078126\n2026-02-02: 235.89952758789062\n2026-02-01: N/A: Not a trading day (weekend or holiday)\n2026-01-31: N/A: Not a trading day (weekend or holiday)\n2026-01-30: 235.55792312622071\n2026-01-29: 235.2706729888916\n2026-01-28: 234.96770210266112\n2026-01-27: 234.63551475524903\n2026-01-26: 234.33606986999513\n2026-01-25: N/A: Not a trading day (weekend or holiday)\n2026-01-24: N/A: Not a trading day (weekend or holiday)\n2026-01-23: 233.91963272094728\n2026-01-22: 233.5848072052002\n2026-01-21: 233.2827995300293\n2026-01-20: 233.05782112121582\n2026-01-19: N/A: Not a trading day (weekend or holiday)\n2026-01-18: N/A: Not a trading day (weekend or holiday)\n2026-01-17: N/A: Not a trading day (weekend or holiday)\n2026-01-16: 232.94036529541015\n2026-01-15: 232.77543685913085\n2026-01-14: 232.59189155578613\n2026-01-",
+            "full_length": 2677,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-be4f1b12a6a0989a"
+        },
+        {
+          "id": "ev_tool_f5a37da7",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-01T05:46:00.578425Z",
+          "content": {
+            "text": "## macd values from 2026-01-02 to 2026-03-03:\n\n2026-03-03: N/A: Not a trading day (weekend or holiday)\n2026-03-02: 0.8968993595165671\n2026-03-01: N/A: Not a trading day (weekend or holiday)\n2026-02-28: N/A: Not a trading day (weekend or holiday)\n2026-02-27: 1.2233248288927143\n2026-02-26: 1.6770083672659553\n2026-02-25: 1.341004641498671\n2026-02-24: 0.7626352944043902\n2026-02-23: 0.22559178099567134\n2026-02-22: N/A: Not a trading day (weekend or holiday)\n2026-02-21: N/A: Not a trading day (weekend or holiday)\n2026-02-20: 0.14214814925429664\n2026-02-19: 0.19607257143343304\n2026-02-18: 0.6682857932541992\n2026-02-17: 0.8783970909478285\n2026-02-16: N/A: Not a trading day (weekend or holiday)\n2026-02-15: N/A: Not a trading day (weekend or holiday)\n2026-02-14: N/A: Not a trading day (weekend or holiday)\n2026-02-13: 1.1815323131698392\n2026-02-12: 2.3738923282876385\n2026-02-11: 3.2569681649248423\n2026-02-10: 2.93824562552129\n2026-02-09: 2.673542290703381\n2026-02-08: N/A: Not a trading day (weekend or holiday)\n2026-02-07: N/A: Not a trading day (weekend or holiday)\n2026-02-06: 2.20132661017675\n2026-02-05: 1.2375374320769197\n2026-02-04: 0.2136288210288626\n2026-02-03: -1.155209432764707\n2026-02-02: -2.174277997022159\n2026-02-01: N/A: Not a trading day (weekend or holiday)\n2026-01-31: N/A: Not a trading day (weekend or holiday)\n2026-01-30: -3.49713127104161\n2026-01-29: -4.066279763495345\n2026-01-28: -4.611816946877525\n2026-01-27: -5.054344128644317\n2026-01-26: -5.731328490250917\n2026-01-25: N/A: Not a trading day (weekend or holiday)\n2026-01-24: N/A: Not a trading day (weekend or holiday)\n2026-01-23: -6.221856386877448\n2026-01-22: -6.009654549009724\n2026-01-21: -5.682847763120094\n2026-01-20: -5.112040024663713\n2026-01-19: N/A: Not a trading day (weekend or holiday)\n2026-01-18: N/A: Not a trading day (weekend or holiday)\n2026-01-17: N/A: Not a trading day (weekend or holiday)\n2026-01-16: -4.2127319048910294\n2026-01-15: -3.8995451274634547\n2026-01-14: -3.7150069753603816\n2026-01-13",
+            "full_length": 2663,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-a4684ecc117807d6"
+        },
+        {
+          "id": "ev_tool_422ac770",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-01T05:46:00.578453Z",
+          "content": {
+            "text": "## macdh values from 2026-01-02 to 2026-03-03:\n\n2026-03-03: N/A: Not a trading day (weekend or holiday)\n2026-03-02: -0.09729075671702547\n2026-03-01: N/A: Not a trading day (weekend or holiday)\n2026-02-28: N/A: Not a trading day (weekend or holiday)\n2026-02-27: 0.20481202347986538\n2026-02-26: 0.7096985677230728\n2026-02-25: 0.551119483886557\n2026-02-24: 0.11053000776391553\n2026-02-23: -0.3988810037038243\n2026-02-22: N/A: Not a trading day (weekend or holiday)\n2026-02-21: N/A: Not a trading day (weekend or holiday)\n2026-02-20: -0.582044886371155\n2026-02-19: -0.6736316857848074\n2026-02-18: -0.36982638541024304\n2026-02-17: -0.25217168406917456\n2026-02-16: N/A: Not a trading day (weekend or holiday)\n2026-02-15: N/A: Not a trading day (weekend or holiday)\n2026-02-14: N/A: Not a trading day (weekend or holiday)\n2026-02-13: -0.012079382864457422\n2026-02-12: 1.1772607865372275\n2026-02-11: 2.3546518198087383\n2026-02-10: 2.6245922353573707\n2026-02-09: 3.0160369593788046\n2026-02-08: N/A: Not a trading day (weekend or holiday)\n2026-02-07: N/A: Not a trading day (weekend or holiday)\n2026-02-06: 3.297830518696875\n2026-02-05: 3.158498970271264\n2026-02-04: 2.924215101791023\n2026-02-03: 2.2864306234452094\n2026-02-02: 1.8389697150490596\n2026-02-01: N/A: Not a trading day (weekend or holiday)\n2026-01-31: N/A: Not a trading day (weekend or holiday)\n2026-01-30: 0.9758588697918738\n2026-01-29: 0.6506750947861066\n2026-01-28: 0.267806685100453\n2026-01-27: -0.10776882539122568\n2026-01-26: -0.8116953933456319\n2026-01-25: N/A: Not a trading day (weekend or holiday)\n2026-01-24: N/A: Not a trading day (weekend or holiday)\n2026-01-23: -1.5051471383085717\n2026-01-22: -1.669232085017991\n2026-01-21: -1.7597333203828596\n2026-01-20: -1.6288589120221943\n2026-01-19: N/A: Not a trading day (weekend or holiday)\n2026-01-18: N/A: Not a trading day (weekend or holiday)\n2026-01-17: N/A: Not a trading day (weekend or holiday)\n2026-01-16: -1.1367655202550604\n2026-01-15: -1.1077701228912513\n2026-01-14: -1.20017450",
+            "full_length": 2701,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-81d6ed102ccd5b2d"
+        },
+        {
+          "id": "ev_tool_9991d11e",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-01T05:46:00.578480Z",
+          "content": {
+            "text": "## rsi values from 2026-01-02 to 2026-03-03:\n\n2026-03-03: N/A: Not a trading day (weekend or holiday)\n2026-03-02: 48.30292808869812\n2026-03-01: N/A: Not a trading day (weekend or holiday)\n2026-02-28: N/A: Not a trading day (weekend or holiday)\n2026-02-27: 47.737436633976785\n2026-02-26: 57.16839128486861\n2026-02-25: 58.741219835684355\n2026-02-24: 56.945325558949065\n2026-02-23: 51.336264902121506\n2026-02-22: N/A: Not a trading day (weekend or holiday)\n2026-02-21: N/A: Not a trading day (weekend or holiday)\n2026-02-20: 49.70283119144422\n2026-02-19: 45.4524983318008\n2026-02-18: 49.08251073577093\n2026-02-17: 48.60736975022144\n2026-02-16: N/A: Not a trading day (weekend or holiday)\n2026-02-15: N/A: Not a trading day (weekend or holiday)\n2026-02-14: N/A: Not a trading day (weekend or holiday)\n2026-02-13: 39.58551050067424\n2026-02-12: 44.970277022328006\n2026-02-11: 63.54629456450234\n2026-02-10: 61.59949014287762\n2026-02-09: 63.21873140218008\n2026-02-08: N/A: Not a trading day (weekend or holiday)\n2026-02-07: N/A: Not a trading day (weekend or holiday)\n2026-02-06: 69.02580174383853\n2026-02-05: 67.1142818000985\n2026-02-04: 68.13907839174756\n2026-02-03: 61.55027434449166\n2026-02-02: 62.45707479845056\n2026-02-01: N/A: Not a trading day (weekend or holiday)\n2026-01-31: N/A: Not a trading day (weekend or holiday)\n2026-01-30: 48.444440328526454\n2026-01-29: 46.324447724644266\n2026-01-28: 42.98640762649162\n2026-01-27: 45.60562432517864\n2026-01-26: 40.32924533785082\n2026-01-25: N/A: Not a trading day (weekend or holiday)\n2026-01-24: N/A: Not a trading day (weekend or holiday)\n2026-01-23: 22.292050557731258\n2026-01-22: 22.558375455010385\n2026-01-21: 20.56857106900905\n2026-01-20: 17.910415667024328\n2026-01-19: N/A: Not a trading day (weekend or holiday)\n2026-01-18: N/A: Not a trading day (weekend or holiday)\n2026-01-17: N/A: Not a trading day (weekend or holiday)\n2026-01-16: 25.184238388062784\n2026-01-15: 28.43931496395353\n2026-01-14: 30.857709404940394\n2026-01-13: 32.4537918608766\n202",
+            "full_length": 2665,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-ad63b1a5912c67fb"
+        },
+        {
+          "id": "ev_tool_e9c26a88",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-01T05:46:00.578506Z",
+          "content": {
+            "text": "## boll_ub values from 2026-01-02 to 2026-03-03:\n\n2026-03-03: N/A: Not a trading day (weekend or holiday)\n2026-03-02: 280.65333196734105\n2026-03-01: N/A: Not a trading day (weekend or holiday)\n2026-02-28: N/A: Not a trading day (weekend or holiday)\n2026-02-27: 280.9901829819241\n2026-02-26: 281.38950432096703\n2026-02-25: 281.3751923931658\n2026-02-24: 280.78396826625436\n2026-02-23: 280.5455429119987\n2026-02-22: N/A: Not a trading day (weekend or holiday)\n2026-02-21: N/A: Not a trading day (weekend or holiday)\n2026-02-20: 281.592558519593\n2026-02-19: 282.3176981392635\n2026-02-18: 283.03178547763537\n2026-02-17: 283.4904015586542\n2026-02-16: N/A: Not a trading day (weekend or holiday)\n2026-02-15: N/A: Not a trading day (weekend or holiday)\n2026-02-14: N/A: Not a trading day (weekend or holiday)\n2026-02-13: 283.28705066940273\n2026-02-12: 283.2853839330795\n2026-02-11: 283.2126265330056\n2026-02-10: 281.5526866730441\n2026-02-09: 280.05541421111263\n2026-02-08: N/A: Not a trading day (weekend or holiday)\n2026-02-07: N/A: Not a trading day (weekend or holiday)\n2026-02-06: 278.1871587866529\n2026-02-05: 275.2571645039822\n2026-02-04: 272.58647825052606\n2026-02-03: 269.46010470903235\n2026-02-02: 268.94985933818197\n2026-02-01: N/A: Not a trading day (weekend or holiday)\n2026-01-31: N/A: Not a trading day (weekend or holiday)\n2026-01-30: 269.2177427311619\n2026-01-29: 271.3445360958534\n2026-01-28: 273.5628053312692\n2026-01-27: 275.6992276267907\n2026-01-26: 277.4773802978141\n2026-01-25: N/A: Not a trading day (weekend or holiday)\n2026-01-24: N/A: Not a trading day (weekend or holiday)\n2026-01-23: 279.1410704151277\n2026-01-22: 279.80631167434467\n2026-01-21: 279.9383429873069\n2026-01-20: 279.9377281313609\n2026-01-19: N/A: Not a trading day (weekend or holiday)\n2026-01-18: N/A: Not a trading day (weekend or holiday)\n2026-01-17: N/A: Not a trading day (weekend or holiday)\n2026-01-16: 278.85620106045457\n2026-01-15: 278.82300448135993\n2026-01-14: 279.2803119288434\n2026-01-13: 279.63116285650",
+            "full_length": 2668,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-92363767c1558908"
+        },
+        {
+          "id": "ev_tool_b9b09198",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-01T05:46:00.578532Z",
+          "content": {
+            "text": "## boll_lb values from 2026-01-02 to 2026-03-03:\n\n2026-03-03: N/A: Not a trading day (weekend or holiday)\n2026-03-02: 255.7640218534598\n2026-03-01: N/A: Not a trading day (weekend or holiday)\n2026-02-28: N/A: Not a trading day (weekend or holiday)\n2026-02-27: 254.88030804590795\n2026-02-26: 253.86840125764627\n2026-02-25: 252.21199480165845\n2026-02-24: 251.18718194126512\n2026-02-23: 249.73303527403644\n2026-02-22: N/A: Not a trading day (weekend or holiday)\n2026-02-21: N/A: Not a trading day (weekend or holiday)\n2026-02-20: 246.8534986093132\n2026-02-19: 244.48632407753337\n2026-02-18: 242.4594300375013\n2026-02-17: 240.21728887103336\n2026-02-16: N/A: Not a trading day (weekend or holiday)\n2026-02-15: N/A: Not a trading day (weekend or holiday)\n2026-02-14: N/A: Not a trading day (weekend or holiday)\n2026-02-13: 239.56393047073396\n2026-02-12: 239.78390012453767\n2026-02-11: 239.65586711933815\n2026-02-10: 239.85013315117467\n2026-02-09: 239.9835506326374\n2026-02-08: N/A: Not a trading day (weekend or holiday)\n2026-02-07: N/A: Not a trading day (weekend or holiday)\n2026-02-06: 240.3064935570971\n2026-02-05: 241.33511760050993\n2026-02-04: 242.45321291158336\n2026-02-03: 244.17149013960054\n2026-02-02: 244.4605044313493\n2026-02-01: N/A: Not a trading day (weekend or holiday)\n2026-01-31: N/A: Not a trading day (weekend or holiday)\n2026-01-30: 244.29227008622098\n2026-01-29: 243.39917728305284\n2026-01-28: 242.65576766677762\n2026-01-27: 242.2453341407874\n2026-01-26: 241.97492988285\n2026-01-25: N/A: Not a trading day (weekend or holiday)\n2026-01-24: N/A: Not a trading day (weekend or holiday)\n2026-01-23: 242.1448518260833\n2026-01-22: 243.903165559542\n2026-01-21: 246.0252846372048\n2026-01-20: 248.6188667172719\n2026-01-19: N/A: Not a trading day (weekend or holiday)\n2026-01-18: N/A: Not a trading day (weekend or holiday)\n2026-01-17: N/A: Not a trading day (weekend or holiday)\n2026-01-16: 252.24054423983836\n2026-01-15: 253.89907498641352\n2026-01-14: 255.0760754002582\n2026-01-13: 256.135307",
+            "full_length": 2634,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-926b2715d333897c"
+        },
+        {
+          "id": "ev_tool_540e0462",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-01T05:46:00.578559Z",
+          "content": {
+            "text": "## atr values from 2026-01-02 to 2026-03-03:\n\n2026-03-03: N/A: Not a trading day (weekend or holiday)\n2026-03-02: 6.584333675779288\n2026-03-01: N/A: Not a trading day (weekend or holiday)\n2026-02-28: N/A: Not a trading day (weekend or holiday)\n2026-02-27: 6.605135291967427\n2026-02-26: 6.341344645836988\n2026-02-25: 6.4217162629268465\n2026-02-24: 6.617222344851165\n2026-02-23: 6.457936905500898\n2026-02-22: N/A: Not a trading day (weekend or holiday)\n2026-02-21: N/A: Not a trading day (weekend or holiday)\n2026-02-20: 6.490499342060154\n2026-02-19: 6.48413294938749\n2026-02-18: 6.6430067007098526\n2026-02-17: 6.818707302159199\n2026-02-16: N/A: Not a trading day (weekend or holiday)\n2026-02-15: N/A: Not a trading day (weekend or holiday)\n2026-02-14: N/A: Not a trading day (weekend or holiday)\n2026-02-13: 6.518398723349312\n2026-02-12: 6.499598789677946\n2026-02-11: 5.807218100133665\n2026-02-10: 5.755195814942792\n2026-02-09: 6.011455338620335\n2026-02-08: N/A: Not a trading day (weekend or holiday)\n2026-02-07: N/A: Not a trading day (weekend or holiday)\n2026-02-06: 5.975144601115512\n2026-02-05: 6.051490051622679\n2026-02-04: 6.036356932887204\n2026-02-03: 5.774760723906707\n2026-02-02: 5.8916503631729045\n2026-02-01: N/A: Not a trading day (weekend or holiday)\n2026-01-31: N/A: Not a trading day (weekend or holiday)\n2026-01-30: 5.480174339687326\n2026-01-29: 5.156629607613961\n2026-01-28: 5.151616606274777\n2026-01-27: 5.214441816726641\n2026-01-26: 5.114223231225001\n2026-01-25: N/A: Not a trading day (weekend or holiday)\n2026-01-24: N/A: Not a trading day (weekend or holiday)\n2026-01-23: 4.8545167461429015\n2026-01-22: 4.865357271191423\n2026-01-21: 4.982819424400502\n2026-01-20: 4.877047404904731\n2026-01-19: N/A: Not a trading day (weekend or holiday)\n2026-01-18: N/A: Not a trading day (weekend or holiday)\n2026-01-17: N/A: Not a trading day (weekend or holiday)\n2026-01-16: 4.323900402797211\n2026-01-15: 4.352183629552869\n2026-01-14: 4.381107894011933\n2026-01-13: 4.3264026889347\n2026-01-12:",
+            "full_length": 2650,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-8bbeb549a6e6a241"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_c7730295",
+          "statement": "AAPL closed at $264.05 on 2026-03-02, essentially at its 50-day SMA of $264.33.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_455b72fb",
+            "ev_tool_961de1df"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_a9ff12bd",
+          "statement": "AAPL was trading about 9.0% above its 200-day SMA of $242.14 on 2026-03-02, indicating the long-term uptrend remained intact.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_455b72fb",
+            "ev_tool_fe2c1820"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_f41ed18a",
+          "statement": "The MACD histogram turned negative at -0.097 on 2026-03-02 while the MACD line remained positive at 0.897, signaling fading short-term momentum.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_422ac770",
+            "ev_tool_f5a37da7"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_c2aa6da6",
+          "statement": "RSI was 48.30 on 2026-03-02, placing momentum in neutral territory without an overbought or oversold contrarian signal.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_9991d11e"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_76a0a5d8",
+          "statement": "Bollinger Bands were $280.65 on the upper band and $255.76 on the lower band on 2026-03-02, defining a compressed trading range around price.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_e9c26a88",
+            "ev_tool_b9b09198"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_de9e0de5",
+          "statement": "ATR was $6.58 on 2026-03-02, indicating elevated volatility and supporting the use of wider technical stop levels.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_540e0462"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "AAPL",
+          "dimension": "trend",
+          "framework": "technical",
+          "direction": "bullish",
+          "strength": 0.7,
+          "claim_ids": [
+            "cl_c7730295",
+            "cl_a9ff12bd"
+          ],
+          "provenance": "aggregated from 2 trend claims"
+        },
+        {
+          "ticker": "AAPL",
+          "dimension": "momentum",
+          "framework": "technical",
+          "direction": "bearish",
+          "strength": 0.5,
+          "claim_ids": [
+            "cl_f41ed18a",
+            "cl_c2aa6da6"
+          ],
+          "provenance": "aggregated from 2 momentum claims"
+        },
+        {
+          "ticker": "AAPL",
+          "dimension": "volatility",
+          "framework": "technical",
+          "direction": "neutral",
+          "strength": 0.6,
+          "claim_ids": [
+            "cl_76a0a5d8",
+            "cl_de9e0de5"
+          ],
+          "provenance": "aggregated from 2 volatility claims"
+        }
+      ],
+      "narrative": "\n\nAll 8 indicators returned successfully. Here is my detailed analysis:\n\n---\n\n# AAPL Technical Analysis Report\n**As of: 2026-03-02 (last trading day) | Current Close: $264.05**\n\n## Executive Summary\n\nAAPL is in a **long-term uptrend** that has entered a **medium-term consolidation/pullback phase**. The stock is trading essentially at its 50-day SMA ($264.33), with short-term momentum fading (MACD histogram just turned negative) while the broader trend structure remains intact well above the rising 200-day SMA ($242.14). Volatility is elevated, and Bollinger Bands are narrowing — a classic setup that often precedes a directional breakout.\n\n---\n\n## 1. Long-Term Trend: Intact Uptrend (200 SMA)\n\nThe 200-day SMA has risen steadily from **$230.90** (Jan 2) to **$242.14** (Mar 2), confirming a healthy, accelerating long-term uptrend. AAPL's current price of **$264.05** sits approximately **$21.91 (9.0%) above** the 200 SMA. This is a significant cushion — the stock has not come close to testing its long-term trend benchmark since the April 2025 crash low (~$168). The 200 SMA's consistent upward slope (roughly $1.14 per week) signals that institutional trend-following capital remains positioned long. **Strategic implication: The long-term trend is bullish, and any pullback toward the $242 zone would represent a high-conviction trend-support opportunity.**\n\n## 2. Medium-Term Trend: At the Pivot (50 SMA)\n\nThe 50-day SMA has been **declining** from **$271.81** (Jan 2) to **$264.33** (Mar 2), reflecting the January–February pullback from the December 2025 high of ~$287.62. Critically, AAPL's close of **$264.05** is sitting **$0.28 below** the 50 SMA — essentially at the line. This is a **critical pivot point**:\n\n- **Bullish scenario:** A decisive close above $264.50 (50 SMA) would signal that the pullback is complete and the medium-term trend is resuming its upward trajectory.\n- **Bearish scenario:** A sustained break below $264 would open the door to a deeper correction toward the 200 SMA at ~$242.\n\nThe 50 SMA's downward slope means it is currently acting as **resistance** rather than support. Price has been rejected from this level multiple times in February (e.g., Feb 12 close $261.07, Feb 13 close $255.13, then a bounce to $273.53 on Feb 25, followed by another drop to $263.51 on Feb 27). This choppy behavior around the 50 SMA is characteristic of a **trend decision zone**.\n\n## 3. Momentum: Fading but Still Positive (MACD & MACD Histogram)\n\n**MACD Line:** The MACD crossed above zero on **February 4–5, 2026**, after being deeply negative in late January (trough of **-5.73** on Jan 26). It peaked at **+3.26** on Feb 11, coinciding with the price high of ~$277. Since then, it has been declining to **+0.90** on Mar 2. The MACD is still positive, meaning the 12-EMA is still above the 26-EMA, but the rate of momentum expansion has clearly stalled.\n\n**MACD Histogram:** This is the most actionable signal right now. The histogram:\n- Peaked at **+3.30** on Feb 6\n- Declined through February\n- **Turned negative at -0.10 on Mar 2** (from +0.20 on Feb 27)\n\nThis **bearish histogram cross** (MACD line crossing below its signal line) is an early warning that short-term momentum is shifting from bullish to bearish. It does not necessarily mean a major reversal, but it suggests the February bounce is losing steam. In the context of the 50 SMA acting as resistance, this histogram flip increases the probability of another leg down before a sustained recovery.\n\n**Key nuance:** The MACD histogram's negative reading is modest (-0.10), not a deep negative. This is more consistent with a **momentary pause** than a full momentum reversal. Watch for the histogram to either (a) turn back positive within 3–5 sessions (confirming the bounce resumes) or (b) extend to -1.0 or below (confirming a deeper correction).\n\n## 4. Overbought/Oversold: Neutral (RSI)\n\nRSI at **48.30** (Mar 2) is squarely in **neutral territory**. Key context:\n- **January 20:** RSI hit **17.91** — deeply oversold, coinciding with the $245.84 low. This was a strong reversal signal, and price did indeed bounce.\n- **February 6:** RSI reached **69.03** — approaching overbought, coinciding with the $277.15 high. Price failed to sustain above this level.\n- **Current:** RSI has been oscillating between ~45 and ~59 for the past two weeks, indicating a **balance of buying and selling pressure** with no dominant edge.\n\nThe RSI's neutral reading means there is **no contrarian signal** in either direction. Traders should not use RSI extremes as a trigger here; instead, wait for RSI to break above 55 (bullish momentum resuming) or below 40 (bearish momentum accelerating) for directional confirmation.\n\n## 5. Volatility & Range: Narrowing Bands, Elevated ATR\n\n**Bollinger Bands:**\n- **Upper Band:** $280.65 (Mar 2), down from $283.49 (Feb 17)\n- **Lower Band:** $255.76 (Mar 2), up from $239.66 (Feb 11)\n- **Band Width:** ~$24.89, narrowing from a peak of ~$43.8 in early February\n\nThe **convergence of the Bollinger Bands** (upper band declining, lower band rising) is a textbook **volatility squeeze** setup. Price is being compressed into a tighter range between ~$256 and ~$281. Historically, such squeezes resolve with a **directional move of 1.5–2x the compressed band width**, implying a potential $35–$50 move in either direction once the squeeze breaks.\n\n**ATR:** At **$6.58** (Mar 2), ATR is elevated compared to the ~$4.30 level in early January, representing roughly **2.5% of price**. This elevated ATR reflects the choppy, high-volume trading in January–February (note the 80M+ volume days on Jan 20, Feb 4, Feb 12, and Feb 27). For position sizing:\n- A **1× ATR stop** (~$6.60) would be too tight given the noise.\n- A **2× ATR stop** (~$13.20) from a $264 entry would place a stop around **$251**, just below the Bollinger lower band and the Feb 13 low of $255.13.\n- A **2.5× ATR stop** (~$16.50) would place a stop around **$247.50**, providing more room but closer to the 200 SMA.\n\n## 6. Volume Context\n\nVolume has been elevated during key turning points:\n- **Jan 20:** 80.3M shares (oversold reversal day)\n- **Feb 4:** 90.5M shares (breakout attempt)\n- **Feb 12:** 81.1M shares (sharp reversal down)\n- **Feb 27:** 72.4M shares (another rejection)\n- **Mar 2:** 41.8M shares (moderate, declining)\n\nThe **declining volume** in the most recent sessions (Mar 2: 41.8M vs. Feb 27: 72.4M) suggests that the selling pressure is **exhausting**, which is mildly constructive. However, the lack of a volume surge on the upside also means there is no aggressive accumulation yet.\n\n---\n\n## Actionable Insights & Key Levels\n\n| Scenario | Trigger | Target | Stop |\n|---|---|---|---|\n| **Bullish Breakout** | Close above $264.50 (50 SMA) with volume > 55M | $280 (Bollinger UB) → $287 (Dec high) | $255 (Bollinger LB / Feb 13 low) |\n| **Bearish Breakdown** | Close below $255 (Bollinger LB) with volume > 55M | $245 (Jan 20 low) → $242 (200 SMA) | $248 (below Jan 20 low) |\n| **Range Trade** | Bounce off $256–258 zone | $273–275 (Feb 25 high) | $252 (below Bollinger LB) |\n\n### Key Levels Summary\n- **Resistance 1:** $264.50 (50 SMA) — current pivot\n- **Resistance 2:** $273.50 (Feb 25 high)\n- **Resistance 3:** $280.65 (Bollinger Upper Band)\n- **Resistance 4:** $287.62 (Dec 2025 all-time high in this dataset)\n- **Support 1:** $255.76 (Bollinger Lower Band)\n- **Support 2:** $245.84 (Jan 20, 2026 low)\n- **Support 3:** $242.14 (200 SMA — major trend support)\n\n### Risk Management\n- **Position sizing:** With ATR at $6.58, risk no more than 1–2% of portfolio per trade. A 2× ATR stop (~$13.20) from $264 implies a stop at ~$251.\n- **Avoid trading the middle of the range:** The $260–$270 zone is a no-man's-land where signals are most likely to be false. Wait for a break of the 50 SMA ($264.50) or the Bollinger lower band ($255.76) for a higher-conviction entry.\n- **Timeframe awareness:** The MACD histogram's negative flip is a short-term (1–2 week) signal. The 200 SMA's bullish slope is a long-term (months) signal. Do not let the short-term noise override the long-term trend structure.\n\n---\n\n## Key Indicators Snapshot (2026-03-02)\n\n| Indicator | Value | Signal | Interpretation |\n|---|---|---|---|\n| Close | $264.05 | — | At 50 SMA pivot |\n| 50 SMA | $264.33 | Neutral/Resistance | Price testing from below; declining slope |\n| 200 SMA | $242.14 | Bullish | Price 9% above; rising steadily |\n| MACD | +0.90 | Mildly Bullish | Above zero but declining from +3.26 peak |\n| MACD Histogram | -0.10 | Bearish (short-term) | Just crossed below zero; momentum fading |\n| RSI | 48.30 | Neutral | No overbought/oversold extreme |\n| Bollinger UB | $280.65 | — | Upper resistance; declining |\n| Bollinger LB | $255.76 | — | Lower support; rising |\n| ATR | $6.58 | Elevated | ~2.5% of price; use 2× ATR for stops |\n\n---\n\n*This report is for informational purposes only and does not constitute investment advice. All data is as of the 2026-03-02 close.*",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    },
+    "sentiment": {
+      "agent_id": "social_analyst",
+      "ticker": "AAPL",
+      "end_date": "2026-03-03",
+      "evidence": [
+        {
+          "id": "ev_tool_5693a909",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-01T05:47:29.473496Z",
+          "content": {
+            "text": "[DATA_UNAVAILABLE] role=company news for AAPL reason=all sources empty or failed in [2026-02-24, 2026-03-03]; failed=['finnhub']\n\nINSTRUCTION: Do NOT fabricate data. Do NOT write speculative analysis. Do NOT add tables or hypothetical scenarios. Respond with a report under 200 words that:\n  1. Starts with the exact marker `INSUFFICIENT_DATA: <short reason>`\n  2. Explains which data is missing\n  3. Stops.",
+            "full_length": 407,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-80b907121eba775d"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_ca1b3e34",
+          "statement": "All news sources returned empty or failed for AAPL in the 2026-02-24 to 2026-03-03 window.",
+          "confidence": 0.98,
+          "evidence_ids": [
+            "ev_tool_5693a909"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_aaa8c556",
+          "statement": "No deduplicated company-specific news events were returned for AAPL over the past week.",
+          "confidence": 0.97,
+          "evidence_ids": [
+            "ev_tool_5693a909"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_ccb84a3a",
+          "statement": "No social media or public sentiment data, including sentiment readings, daily trends, or discussion volume, were available for AAPL.",
+          "confidence": 0.97,
+          "evidence_ids": [
+            "ev_tool_5693a909"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_71d15b5e",
+          "statement": "No source corroboration data, including source counts, credibility tiers, or publication dates, were available for AAPL.",
+          "confidence": 0.96,
+          "evidence_ids": [
+            "ev_tool_5693a909"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_0d8dcd29",
+          "statement": "The report cannot identify recent catalysts or daily shifts in public perception for AAPL because news and sentiment data are missing.",
+          "confidence": 0.94,
+          "evidence_ids": [
+            "ev_tool_5693a909"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_762257f3",
+          "statement": "Any sentiment analysis for AAPL produced now would be speculative and unsupported by data.",
+          "confidence": 0.93,
+          "evidence_ids": [
+            "ev_tool_5693a909"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "AAPL",
+          "dimension": "data_availability",
+          "framework": "sentiment",
+          "direction": "neutral",
+          "strength": 0.95,
+          "claim_ids": [
+            "cl_ca1b3e34",
+            "cl_aaa8c556",
+            "cl_ccb84a3a"
+          ],
+          "provenance": "Aggregated from 3 claims about missing news and sentiment data."
+        },
+        {
+          "ticker": "AAPL",
+          "dimension": "sentiment",
+          "framework": "sentiment",
+          "direction": "neutral",
+          "strength": 0.9,
+          "claim_ids": [
+            "cl_71d15b5e",
+            "cl_0d8dcd29",
+            "cl_762257f3"
+          ],
+          "provenance": "Aggregated from 3 claims about missing corroboration and unsupported sentiment analysis."
+        }
+      ],
+      "narrative": "\n\nINSUFFICIENT_DATA: All news sources returned empty or failed for AAPL in the 2026-02-24 to 2026-03-03 window (Finnhub failed; no usable data from any provider).\n\n## What Is Missing\n\n- **Company-specific news headlines**: No deduplicated news events were returned for AAPL over the past week.\n- **Social media / public sentiment data**: No sentiment readings, daily sentiment trends, or social discussion volume were available.\n- **Source corroboration data**: No source counts, credibility tiers, or publication dates to support any event-level analysis.\n\n## Why It Matters\n\nWithout news events or sentiment data, I cannot identify recent catalysts, gauge daily shifts in public perception, or provide evidence-based, actionable insights for traders and investors on AAPL's current state. Any analysis produced now would be speculative and unsupported by data.\n\nPer protocol, I am stopping here rather than fabricating headlines, sentiment figures, or scenarios. A retry with working data sources is required before a full report can be produced.",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    },
+    "news": {
+      "agent_id": "news_analyst",
+      "ticker": "AAPL",
+      "end_date": "2026-03-03",
+      "evidence": [
+        {
+          "id": "ev_tool_8c23cd1f",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-01T05:51:09.894649Z",
+          "content": {
+            "text": "[aggregated] sources: gnews=8 | alpha_vantage=0 | finnhub=50 | raw=50 deduped=34 multi_source=2\n\n1. [CNBC + 2 others|T2] 2026-03-03 — Apple raises MacBook prices across the board as M5 chips, new displays signal AI-first strategy\n   Apple’s Mac refresh moves the lineup further upmarket, pairing higher prices with faster performance in a push to give customers a reason to upgrade.\n   https://finnhub.io/api/news?id=4c7e35b861c17ff4b9375354188be940ca61aa1847f87518185a13012d660425\n\n2. [Yahoo + 1 others|T3] 2026-03-03 — Roku Adds Apple TV to Premium Subscriptions\n   SAN JOSE, Calif., March 03, 2026--Today, Roku (NASDAQ: ROKU), the #1 TV streaming platform in the U.S.*, announced the launch of Apple TV on The Roku Channel in the U.S. Using their Roku account, customers can now subscribe to Apple TV through Premium Subscriptions on The Roku Channel to access A...\n   https://finnhub.io/api/news?id=4abdc0ec5ff419eef4701bc2b57eed019f4625224c42179c6d8330258e080788\n\n3. [Benzinga|T3] 2026-03-03 — 10 Information Technology Stocks With Whale Alerts In Today's Session\n   \n   https://finnhub.io/api/news?id=abb9c38fc3cf1d617e9813e2e7194efedc86b2e00c9aa98c879f1611571cf858\n\n4. [Yahoo|T3] 2026-03-03 — 5-star analyst resets Broadcom price target before earnings\n   Broadcom (AVGO) stock has gained almost 60% in the past year, at the time of writing, Tuesday morning, March 3, according to Yahoo Finance. Meanwhile, the SPDR S&P 500 index (SPY) is up about 15.52% in the same period. A semiconductor giant with a vast product portfolio spanning wired ...\n   https://finnhub.io/api/news?id=aff31c0074e5c2c254fc12a984496198b7cef905d5be485b34dfe2a769b909a2\n\n5. [Yahoo|T3] 2026-03-03 — Alphabet’s Cloud And AI Buildout Puts Long Term Investment Case In Focus\n   Alphabet (NasdaqGS:GOOGL) is expanding Google Cloud infrastructure and AI partnerships, including talks with Apple to host parts of the next-generation Siri assistant powered by Google's Gemini AI. Google Cloud plans to include Rakuten's Cloud-Native Storage as a standard component in its storage...\n   https://finnhub.io/api/news?id=f9492352f83c8b92290e0956908ffeac518126eed2308bb32f2db371d50e9e5f\n\n6. [Yahoo|T3] 2026-03-03 — Apple May Expand Google AI Partnership to Cloud Services\n   Report says Siri update deal could extend beyond AI models.\n   https://finnhub.io/api/news?id=83b329eecfae1af73f941522e776433d76b7c76d79b4e07cbcd04233c8b11f4e\n\n7. [Yahoo|T3] 2026-03-03 — Apple, Google wallets get personal\n   Beyond payments, the digital wallet is a platform for commerce with software startup Badge trying to help brands expand their wallet presence.\n   https://finnhub.io/api/news?id=9502308db62793bafe23b6209f48d55d71e2ed724a0031fc726bd2dc43d1c496\n\n8. [Benzinga|T3] 2026-03-03 — Barclays Maintains Underweight on Apple, Raises Price Target to $248\n   Barclays  analyst Tim Long   maintains Apple (NASDAQ:AAPL) with a Underweight and raises the price target from $239 to $248.\n   https://finnhub.io/api/news?id=4424769effb14b3ec76caa780df10139116e9de537787ebd78178ff79ccf353b\n\n9. [Yahoo|T3] 2026-03-03 — Berkshire Hathaway's New CEO Omits Bank of America And Chevron In Letter To Shareholders After Warren Buffett's Exit\n   In his inaugural letter to shareholders as CEO, Greg Abel signaled a potential shift in Berkshire Hathaway Inc.'s equity strategy by not mentioning two of the firm's largest holdings from his list of “core” investments. The ‘Core Four’ Vs. The Missing Giants Abel's letter emphasized a “concentrat...\n   https://finnhub.io/api/news?id=407e652626548941cf8b516da58cad965c6937c17fd4d09692fdb837d9c69b02\n\n10. [Benzinga|T3] 2026-03-03 — Berkshire Is Sitting On $819 Million Or More in Google Gains — So Why Won't The New Boss Talk About It?\n   Berkshire Hathaway bought shares of Alphabet in the third quarter of 2025. The stock has posted impressive gains, but new CEO Greg Abel is silent on GOOGL.\n   https://finnhub.io/api/news?id=6eb82f3bd11ba55e417cdba71ed319799f7281e26ed96c6bd705cb645eb1668f\n\n11. [Yahoo|T3] 2026-03-03 — Can Investing in Apple Stock Double Your Money?\n   Apple is a tech giant with a vast ecosystem of products and services that can enable its business to grow for years to come.\n   https://finnhub.io/api/news?id=f49c35f56fc98577dec83f313755237de88b81e39868cb22eb715281ccac7512\n\n12. [Yahoo|T3] 2026-03-03 — Dow and Nasdaq plunge 2% as Amazon data centres hit in Iran war\n   10.32am: Iran is 'not just oil any more' as AWS damage moves dial US stocks have extended their slide, with selling accelerating asthe first hour of trading ticks past. The Dow is now down 1,244 points or 2.5% at 47,650, while its descent has been overtaken by the Nasdaq, which has plunged...\n   https://finnhub.io/api/news?id=a4ff030959104844c29ca44e312e00558cfe0d33ad4ca4045e85b7d55afc4c03\n\n13. [Benzinga|T3] 2026-03-03 — EXCLUSIVE: Top 12 Most-Searched Tickers On Benzinga Pro In February — Where Do Tesla, Nvidia, Palantir Stocks Rank?\n   The 12 most-searched tickers on Benzinga Pro for the month of February and h",
+            "full_length": 8029,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-9ed65c138a02f487"
+        },
+        {
+          "id": "ev_tool_1af2ec3f",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-01T05:51:09.894694Z",
+          "content": {
+            "text": "[DATA_UNAVAILABLE] role=global news for 2026-03-03 reason=all sources empty or failed; failed=[]\n\nINSTRUCTION: Do NOT fabricate data. Do NOT write speculative analysis. Do NOT add tables or hypothetical scenarios. Respond with a report under 200 words that:\n  1. Starts with the exact marker `INSUFFICIENT_DATA: <short reason>`\n  2. Explains which data is missing\n  3. Stops.",
+            "full_length": 375,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-b7616da5649e1b2d"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_72c44c96",
+          "statement": "Apple raised MacBook prices across the lineup, pairing M5 chips and new displays with an AI-first, upmarket upgrade push.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_8c23cd1f"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_6d4daee9",
+          "statement": "Reports indicate Apple may expand its Google AI partnership from Siri/Gemini to cloud services.",
+          "confidence": 0.75,
+          "evidence_ids": [
+            "ev_tool_8c23cd1f"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_bfbfe96c",
+          "statement": "Roku launched Apple TV on The Roku Channel in the U.S. via Premium Subscriptions.",
+          "confidence": 0.8,
+          "evidence_ids": [
+            "ev_tool_8c23cd1f"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_02293e8d",
+          "statement": "Barclays maintained an Underweight rating on AAPL while raising its price target from $239 to $248.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_8c23cd1f"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_1c913e90",
+          "statement": "The Dow and Nasdaq plunged on March 3 amid the Iran war/Middle East crisis, with reports of Amazon data-centre damage.",
+          "confidence": 0.8,
+          "evidence_ids": [
+            "ev_tool_8c23cd1f"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_d8ff088e",
+          "statement": "SpaceX is preparing a confidential IPO targeting a valuation above $1.75 trillion, with a possible June 2026 listing.",
+          "confidence": 0.7,
+          "evidence_ids": [
+            "ev_tool_8c23cd1f"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_65b2391b",
+          "statement": "Broadcom is up about 60% over the past year versus SPY's 15.52% gain, highlighting AI-hardware rotation.",
+          "confidence": 0.75,
+          "evidence_ids": [
+            "ev_tool_8c23cd1f"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "AAPL",
+          "dimension": "trend",
+          "framework": "news",
+          "direction": "bullish",
+          "strength": 0.65,
+          "claim_ids": [
+            "cl_72c44c96",
+            "cl_6d4daee9",
+            "cl_bfbfe96c"
+          ],
+          "provenance": "Aggregated from product pricing, AI partnership, and services distribution claims."
+        },
+        {
+          "ticker": "AAPL",
+          "dimension": "volatility",
+          "framework": "news",
+          "direction": "bearish",
+          "strength": 0.6,
+          "claim_ids": [
+            "cl_02293e8d",
+            "cl_1c913e90"
+          ],
+          "provenance": "Aggregated from analyst underweight and macro risk-off claims."
+        },
+        {
+          "ticker": "AAPL",
+          "dimension": "liquidity",
+          "framework": "news",
+          "direction": "neutral",
+          "strength": 0.5,
+          "claim_ids": [
+            "cl_d8ff088e",
+            "cl_65b2391b"
+          ],
+          "provenance": "Aggregated from SpaceX IPO and AI-hardware rotation claims."
+        }
+      ],
+      "narrative": "\n\n# AAPL — Weekly News & Macro Report\n**Coverage window:** 2026-02-24 → 2026-03-03 | **Report date:** 2026-03-03\n**Data basis:** 34 deduplicated AAPL-related events (Finnhub 50 raw + GNews 8; 2 multi-source corroborated). The dedicated global/macro news feed returned no data (see Data Gaps), so macro context below is drawn from items that surfaced in the AAPL company news feed.\n\n## 1. Executive Summary\nThe week's AAPL story is a mix of **product/pricing strength** (MacBook price hikes on M5 hardware, framed as an AI-first, upmarket push), a **deepening Google AI partnership** (Siri/Gemini, with reports it may extend to cloud services), and **services distribution expansion** (Apple TV on Roku). On the Street side, Barclays kept an Underweight but raised its price target to $248, while at least one prominent analyst argues for Apple over memory stocks. The dominant macro driver is the **Middle East crisis / Iran war**, which triggered a ~2% Dow/Nasdaq plunge on March 3 after reports of Amazon data-centre damage — a risk-off backdrop that matters for consumer mega-caps. A potential **SpaceX IPO at a $1.75T+ valuation** (targeting June 2026) is a liquidity watch item for mega-cap tech.\n\n## 2. AAPL Company Developments\n\n### 2.1 MacBook price increases — AI-first, upmarket push\n- **CNBC + 2 corroborating sources (T2, 2026-03-03):** Apple raised MacBook prices across the board, pairing M5 chips and new displays with higher prices — \"a push to give customers a reason to upgrade.\"\n- **Trading relevance:** Pricing power and gross-margin support, plus an upmarket mix shift. The offsetting risk is demand elasticity at the top of the price range, especially in a risk-off tape.\n\n### 2.2 Google AI partnership — Siri, and possibly cloud\n- **Yahoo (T3, 2026-03-03):** \"Apple May Expand Google AI Partnership to Cloud Services\" — the Siri update deal could extend beyond AI models.\n- **Corroboration (Yahoo, T3, 2026-03-03):** Alphabet is in talks with Apple to host parts of the next-generation Siri assistant powered by Google's Gemini AI.\n- **Trading relevance:** A Siri-revival narrative with potential upside to engagement, but also raises questions about opex/royalty costs and strategic dependency on GOOGL. Watch for formal disclosure.\n\n### 2.3 Services distribution: Apple TV on Roku\n- **Yahoo + 1 source (T3, 2026-03-03):** Roku launched Apple TV on The Roku Channel in the U.S. via Premium Subscriptions.\n- **Trading relevance:** Incremental subscription reach outside Apple hardware — a small but directionally positive data point for the services growth thesis.\n\n### 2.4 Analyst & positioning signals\n- **Barclays (Benzinga, T3, 2026-03-03):** Maintains **Underweight**, raises price target from **$239 → $248**.\n- **Yahoo (T3, 2026-03-03):** A Wall Street expert argues investors should buy Apple instead of chasing memory stocks.\n- **Benzinga (T3, 2026-03-03):** AAPL appears among 10 IT stocks with whale alerts in the session.\n- **Trading relevance:** The Street is split — even bears are raising fair-value targets (higher floor, negative near-term stance), while elevated whale/retail interest suggests active two-sided positioning.\n\n### 2.5 Other\n- **Digital wallet commerce (Yahoo, T3):** Apple/Google wallets are evolving into commerce platforms (e.g., startup Badge) — long-dated services optionality.\n- **Gold input cost (Yahoo, T3):** Rising gold prices are being discussed in the context of consumer electronics (iPhone) — a minor cost-input note.\n\n## 3. Macro & Market Context (from the AAPL news feed)\n- **Iran war / Middle East crisis is the dominant market driver.** Yahoo (T3, 2026-03-03): Dow and Nasdaq plunged ~2% — Dow **-1,244 pts (-2.5%) at 47,650** — after reports that Amazon data centres were hit in the Iran war; commentary noted \"Iran is 'not just oil any more'.\" Separately, the FTSE 100 sat at a two-week low as the crisis pressured oil and gas prices, with an IRGC adviser warning ships \"should not come to this region.\"\n  - **Relevance:** Risk-off pressure on consumer-discretionary mega-caps; energy-inflation risk; and a cloud-infrastructure-damage narrative (AWS) that could affect AI-capex sentiment.\n- **SpaceX IPO preparation.** Yahoo (T3, 2026-03-03): SpaceX is preparing to file confidentially with the SEC as early as this month, targeting a valuation **exceeding $1.75 trillion**, with a potential June 2026 listing.\n  - **Relevance:** A listing of that size would be a potential liquidity siphon from mega-cap tech and a sentiment gauge for AI/space themes.\n- **Berkshire transition.** Yahoo (T3): New CEO Greg Abel's inaugural shareholder letter omits Bank of America and Chevron from his \"core\" list after Buffett's exit; Benzinga (T3) notes Berkshire is sitting on **$819M+ in Google gains** that Abel does not discuss.\n- **Semiconductor outperformance.** Yahoo (T3): Broadcom is up **~60% over the past year** vs. SPY +15.52%; Intel's surge is continuing.\n  - **Relevance:** Rotation into AI hardware is the sector's main theme — the backdrop for the \"buy Apple instead of memory stocks\" debate.\n\n## 4. Key Considerations for Traders (no verdict)\n- **Catalysts to watch:** Formalization of the Siri/Gemini partnership (and any cloud extension), Mac refresh demand response to higher prices, services distribution milestones, and the next earnings report.\n- **Risks:** Iran-war risk-off (Dow -2.5% on 3/3), demand elasticity on MacBook price hikes, Google dependency/opex, potential SpaceX IPO liquidity overhang, and the persistent Underweight stance from at least one major bank.\n- **Positioning signals:** Whale alerts in AAPL; bears raising price targets (higher fair-value floor, weaker near-term conviction); active rotation debate between AAPL and AI-hardware names.\n\n## 5. Data Gaps\n- `get_aggregated_global_news` (curr_date 2026-03-03, 7-day lookback) returned **[DATA_UNAVAILABLE]** — all sources empty or failed. No dedicated Fed policy, inflation, or global macro data was available; macro context above is limited to items that appeared in the AAPL company news feed.\n- Alpha Vantage contributed 0 items to the AAPL feed (Finnhub and GNews supplied all data).\n\n## Key Points Table\n\n| # | Category | Item | Date | Source (Credibility) | Trading Relevance |\n|---|----------|------|------|----------------------|-------------------|\n| 1 | AAPL Product | MacBook prices raised across lineup; M5 chips, new displays; AI-first, upmarket push | 2026-03-03 | CNBC +2 (T2) | Gross-margin support; demand-elasticity risk |\n| 2 | AAPL AI | Google partnership may expand from Siri (Gemini) to cloud services | 2026-03-03 | Yahoo (T3), 2 items | Siri-revival narrative; opex/dependency question |\n| 3 | AAPL Services | Apple TV added to Roku Channel Premium Subscriptions (US) | 2026-03-03 | Yahoo +1 (T3) | Incremental subscription distribution |\n| 4 | AAPL Street | Barclays maintains Underweight, raises PT $239 → $248 | 2026-03-03 | Benzinga (T3) | Higher fair value, negative near-term stance |\n| 5 | AAPL Street | Analyst favors AAPL over memory stocks; whale alerts in AAPL | 2026-03-03 | Yahoo / Benzinga (T3) | Rotation debate; elevated two-sided interest |\n| 6 | Macro | Dow -2.5% (-1,244 pts) at 47,650; Nasdaq plunges on Iran war / AWS data-centre damage | 2026-03-03 | Yahoo (T3) | Risk-off pressure on consumer mega-caps |\n| 7 | Macro | FTSE 100 at two-week low; Middle East crisis hits oil & gas; IRGC warns ships | 2026-03-03 | Yahoo (T3) | Energy-inflation risk; geopolitical premium |\n| 8 | Macro | SpaceX prepping confidential IPO; $1.75T+ target; possible June 2026 listing | 2026-03-03 | Yahoo (T3) | Mega-cap tech liquidity overhang |\n| 9 | Macro | Berkshire's new CEO Abel omits BAC/CVX from core list; silent on $819M+ GOOGL gains | 2026-03-03 | Yahoo / Benzinga (T3) | Fund-flow signal for mega-caps |\n| 10 | Sector | Broadcom +~60% YoY vs. SPY +15.52%; Intel surge continues | 2026-03-03 | Yahoo (T3) | AI-hardware rotation vs. AAPL |",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    },
+    "fundamentals": {
+      "agent_id": "fundamentals_analyst",
+      "ticker": "AAPL",
+      "end_date": "2026-03-03",
+      "evidence": [
+        {
+          "id": "ev_tool_aa61b172",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-01T05:54:46.301498Z",
+          "content": {
+            "text": "# Company Fundamentals for AAPL\n# Data retrieved on: 2026-12-01 13:52:41\n\nName: Apple Inc.\nSector: Technology\nIndustry: Consumer Electronics\nMarket Cap: 5144392499200\nPE Ratio (TTM): 38.901096\nForward PE: 33.482365\nPEG Ratio: 4.01\nPrice to Book: 45.896538\nEPS (TTM): 9.1\nForward EPS: 10.57273\nDividend Yield: 0.31\nBeta: 1.089\n52 Week High: 360.83\n52 Week Low: 243.42\n50 Day Average: 343.8334\n200 Day Average: 305.2787\nRevenue (TTM): 478833999872\nGross Profit: 233602007040\nEBITDA: 171486003200\nNet Income: 132175003648\nProfit Margin: 0.27604\nOperating Margin: 0.33009997\nReturn on Equity: 1.42257\nReturn on Assets: 0.25868\nDebt to Equity: 84.286\nCurrent Ratio: 1.023\nBook Value: 7.713\nFree Cash Flow: 105658376192",
+            "full_length": 713,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-857be9b99ee7e239"
+        },
+        {
+          "id": "ev_tool_8003a6b5",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-01T05:54:46.301558Z",
+          "content": {
+            "text": "# Income Statement data for AAPL (quarterly)\n# Data retrieved on: 2026-12-01 13:52:41\n\n,2025-12-31,2025-09-30,2025-06-30\nTax Effect Of Unusual Items,0.0,0.0,\nTax Rate For Calcs,0.175,0.162724,\nNormalized EBITDA,54066000000.0,35554000000.0,\nNet Income From Continuing Operation Net Minority Interest,42097000000.0,27466000000.0,\nReconciled Depreciation,3214000000.0,3127000000.0,\nReconciled Cost Of Revenue,74525000000.0,54125000000.0,\nEBITDA,54066000000.0,35554000000.0,\nEBIT,50852000000.0,32427000000.0,\nNormalized Income,42097000000.0,27466000000.0,\nNet Income From Continuing And Discontinued Operation,42097000000.0,27466000000.0,\nTotal Expenses,92904000000.0,70039000000.0,\nTotal Operating Income As Reported,50852000000.0,32427000000.0,\nDiluted Average Shares,14810356000.0,14863609000.0,14948179000.0\nBasic Average Shares,14748158000.0,14815307000.0,14902886000.0\nDiluted EPS,2.84,1.85,1.57\nBasic EPS,2.85,1.85,1.57\nDiluted NI Availto Com Stockholders,42097000000.0,27466000000.0,\nNet Income Common Stockholders,42097000000.0,27466000000.0,\nNet Income,42097000000.0,27466000000.0,\nNet Income Including Noncontrolling Interests,42097000000.0,27466000000.0,\nNet Income Continuous Operations,42097000000.0,27466000000.0,\nTax Provision,8905000000.0,5338000000.0,\nPretax Income,51002000000.0,32804000000.0,\nOther Income Expense,150000000.0,377000000.0,\nOther Non Operating Income Expenses,150000000.0,377000000.0,\nOperating Income,50852000000.0,32427000000.0,\nOperating Expense,18379000000.0,15914000000.0,\nResearch And Development,10887000000.0,8866000000.0,\nSelling General And Administration,7492000000.0,7048000000.0,\nGross Profit,69231000000.0,48341000000.0,\nCost Of Revenue,74525000000.0,54125000000.0,\nTotal Revenue,143756000000.0,102466000000.0,\nOperating Revenue,143756000000.0,102466000000.0,\n",
+            "full_length": 1805,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-9b6fc9a3c0a2d7a8"
+        },
+        {
+          "id": "ev_tool_a3b6a99f",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-01T05:54:46.301599Z",
+          "content": {
+            "text": "# Balance Sheet data for AAPL (quarterly)\n# Data retrieved on: 2026-12-01 13:52:41\n\n,2025-12-31,2025-09-30,2025-06-30,2025-03-31\nOrdinary Shares Number,14697926000.0,14773260000.0,,\nShare Issued,14697926000.0,14773260000.0,,\nNet Debt,45192000000.0,62723000000.0,,\nTotal Debt,90509000000.0,98657000000.0,,\nTangible Book Value,88190000000.0,62640000000.0,,\nInvested Capital,178699000000.0,172390000000.0,,\nWorking Capital,-4263000000.0,-17674000000.0,,\nNet Tangible Assets,88190000000.0,62640000000.0,,\nCommon Stock Equity,88190000000.0,73733000000.0,,\nTotal Capitalization,164875000000.0,152061000000.0,,\nTotal Equity Gross Minority Interest,88190000000.0,73733000000.0,,\nStockholders Equity,88190000000.0,73733000000.0,,\nGains Losses Not Affecting Retained Earnings,-4854000000.0,-5571000000.0,,\nOther Equity Adjustments,-4854000000.0,-5571000000.0,,\nRetained Earnings,-2177000000.0,-14264000000.0,,\nCapital Stock,95221000000.0,93568000000.0,,\nCommon Stock,95221000000.0,93568000000.0,,\nTotal Liabilities Net Minority Interest,291107000000.0,285508000000.0,,\nTotal Non Current Liabilities Net Minority Interest,128740000000.0,119877000000.0,,\nOther Non Current Liabilities,52055000000.0,41549000000.0,,\nLong Term Debt And Capital Lease Obligation,76685000000.0,78328000000.0,,\nLong Term Debt,76685000000.0,78328000000.0,,\nCurrent Liabilities,162367000000.0,165631000000.0,,\nOther Current Liabilities,68543000000.0,44452000000.0,,\nCurrent Deferred Liabilities,9413000000.0,9055000000.0,,\nCurrent Deferred Revenue,9413000000.0,9055000000.0,,\nCurrent Debt And Capital Lease Obligation,13824000000.0,20329000000.0,,\nCurrent Debt,13824000000.0,20329000000.0,,\nOther Current Borrowings,11827000000.0,12350000000.0,,\nCommercial Paper,1997000000.0,7979000000.0,,\nPayables And Accrued Expenses,70587000000.0,91795000000.0,,\nCurrent Accrued Expenses,,8919000000.0,,\nPayables,70587000000.0,82876000000.0,,\nTotal Tax Payable,,13016000000.0,,\nIncome Tax Payable,,13016000000.0,,\nAccounts Payable,70587000000.0,69860000000.0,,\nTotal Assets,379297000000.0,359241000000.0,,\nTotal Non Current Assets,221193000000.0,211284000000.0,,\nOther Non Current Assets,93146000000.0,51857000000.0,,\nNon Current Deferred Assets,,20777000000.0,,\nNon Current Deferred Taxes Assets,,20777000000.0,,\nInvestments And Advances,77888000000.0,77723000000.0,,\nInvestmentin Financial Assets,77888000000.0,77723000000.0,,\nAvailable For Sale Securities,77888000000.0,77723000000.0,,\nGoodwill And Other Intangible Assets,,11093000000.0,,\nNet PPE,50159000000.0,49834000000.0,,\nAccumulated Depreciation,-77161000000.0,-76014000000.0,,\nGross PPE,127320000000.0,125848000000.0,,\nLeases,,15091000000.0,,\nMachinery Furniture Equipment,,83420000000.0,,\nLand And Improvements,,27337000000.0,,\nProperties,,0.0,,\nCurrent Assets,158104000000.0,147957000000.0,,\nOther Current Assets,15002000000.0,14585000000.0,,\nInventory,5875000000.0,5718000000.0,,\nOther Inventories,,2124000000.0,,\nFinished Goods,,3594000000.0,3637000000.0,3596000000.0\nRaw Materials,,,2288000000.0,2673000000.0\nReceivables,70320000000.0,72957000000.0,,\nOther Receivables,30399000000.0,33180000000.0,,\nAccounts Receivable,39921000000.0,39777000000.0,,\nCash Cash Equivalents And Short Term Investments,66907000000.0,54697000000.0,,\nOther Short Term Investments,21590000000.0,18763000000.0,,\nCash And Cash Equivalents,45317000000.0,35934000000.0,,\nCash Equivalents,14491000000.0,7667000000.0,,\nCash Financial,30826000000.0,28267000000.0,,\n",
+            "full_length": 3452,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-87a531d99aba75e3"
+        },
+        {
+          "id": "ev_tool_16d8d799",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-01T05:54:46.301632Z",
+          "content": {
+            "text": "# Cash Flow data for AAPL (quarterly)\n# Data retrieved on: 2026-12-01 13:52:42\n\n,2025-12-31,2025-09-30,2025-06-30,2025-03-31\nFree Cash Flow,51552000000.0,26486000000.0,,\nRepurchase Of Capital Stock,-24701000000.0,-20132000000.0,,\nRepayment Of Debt,-8074000000.0,-1185000000.0,,\nIssuance Of Debt,,0.0,,\nCapital Expenditure,-2373000000.0,-3242000000.0,,\nIncome Tax Paid Supplemental Data,3434000000.0,6037000000.0,5649000000.0,\nEnd Cash Position,45317000000.0,35934000000.0,,\nBeginning Cash Position,35934000000.0,36269000000.0,,\nChanges In Cash,9383000000.0,-335000000.0,,\nFinancing Cash Flow,-39656000000.0,-27476000000.0,,\nCash Flow From Continuing Financing Activities,-39656000000.0,-27476000000.0,,\nNet Other Financing Charges,-2960000000.0,-265000000.0,,\nCash Dividends Paid,-3921000000.0,-3862000000.0,,\nCommon Stock Dividend Paid,-3921000000.0,-3862000000.0,,\nNet Common Stock Issuance,-24701000000.0,-20132000000.0,,\nCommon Stock Payments,-24701000000.0,-20132000000.0,,\nNet Issuance Payments Of Debt,-8074000000.0,-3217000000.0,,\nNet Short Term Debt Issuance,-5910000000.0,-1967000000.0,,\nShort Term Debt Payments,-5910000000.0,,3903000000.0,3976000000.0\nNet Long Term Debt Issuance,-2164000000.0,-1250000000.0,,\nLong Term Debt Payments,-2164000000.0,-1250000000.0,,\nLong Term Debt Issuance,,0.0,,\nInvesting Cash Flow,-4886000000.0,-2587000000.0,,\nCash Flow From Continuing Investing Activities,-4886000000.0,-2587000000.0,,\nNet Other Investing Changes,-154000000.0,-505000000.0,,\nNet Investment Purchase And Sale,-2359000000.0,1160000000.0,,\nSale Of Investment,10334000000.0,7976000000.0,,\nPurchase Of Investment,-12693000000.0,-6816000000.0,,\nNet PPE Purchase And Sale,-2373000000.0,-3242000000.0,,\nPurchase Of PPE,-2373000000.0,-3242000000.0,,\nOperating Cash Flow,53925000000.0,29728000000.0,,\nCash Flow From Continuing Operating Activities,53925000000.0,29728000000.0,,\nChange In Working Capital,5548000000.0,-5707000000.0,,\nChange In Other Current Liabilities,12533000000.0,4085000000.0,,\nChange In Other Current Assets,-10250000000.0,-3081000000.0,,\nChange In Payables And Accrued Expense,848000000.0,19381000000.0,,\nChange In Payable,848000000.0,19381000000.0,,\nChange In Account Payable,848000000.0,19381000000.0,,\nChange In Inventory,-211000000.0,177000000.0,,\nChange In Receivables,2628000000.0,-26269000000.0,,\nChanges In Account Receivables,-153000000.0,-12367000000.0,,\nOther Non Cash Items,-528000000.0,1659000000.0,,\nStock Based Compensation,3594000000.0,3183000000.0,,\nDepreciation Amortization Depletion,3214000000.0,3127000000.0,,\nDepreciation And Amortization,3214000000.0,3127000000.0,,\nNet Income From Continuing Operations,42097000000.0,27466000000.0,,\n",
+            "full_length": 2684,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-a02aab626500aa0e"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_0224d5a2",
+          "statement": "AAPL trades at a premium valuation with a TTM P/E of 38.9x, forward P/E of 33.5x, and PEG ratio of 4.01, indicating elevated expectations for growth.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_aa61b172"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_06a4cc1b",
+          "statement": "FY2025 Q4 revenue was $143.76B and net income was $42.10B, with gross margin of 48.2%, operating margin of 35.4%, and net margin of 29.3%, showing strong holiday-quarter profitability and margin expansion.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_8003a6b5"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_7ef86653",
+          "statement": "As of 2025-12-31, Apple had approximately $144.8B in liquid assets versus $90.5B total debt and $45.2B net debt, indicating a strong liquidity position and active de-leveraging.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_a3b6a99f"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_6bb6c658",
+          "statement": "FY2025 Q4 free cash flow was $51.6B, which funded $24.7B in share buybacks, $3.9B in dividends, and $8.1B in debt repayment.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_16d8d799"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_5f07329b",
+          "statement": "TTM free cash flow of approximately $105.7B and an FCF margin of about 22% indicate high-quality earnings generation and capital-light operations.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_16d8d799",
+            "ev_tool_8003a6b5"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_1a061b4d",
+          "statement": "Diluted share count declined from 14.95B in Q2 to 14.81B in Q4, mechanically supporting EPS through ongoing share repurchases.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_8003a6b5",
+            "ev_tool_16d8d799"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "AAPL",
+          "dimension": "profitability",
+          "framework": "fundamental",
+          "direction": "bullish",
+          "strength": 0.85,
+          "claim_ids": [
+            "cl_06a4cc1b",
+            "cl_5f07329b",
+            "cl_1a061b4d"
+          ],
+          "provenance": "aggregated from income statement, cash flow, and share count claims"
+        },
+        {
+          "ticker": "AAPL",
+          "dimension": "valuation",
+          "framework": "fundamental",
+          "direction": "bearish",
+          "strength": 0.7,
+          "claim_ids": [
+            "cl_0224d5a2"
+          ],
+          "provenance": "aggregated from valuation claim"
+        },
+        {
+          "ticker": "AAPL",
+          "dimension": "balance_sheet",
+          "framework": "fundamental",
+          "direction": "bullish",
+          "strength": 0.8,
+          "claim_ids": [
+            "cl_7ef86653",
+            "cl_6bb6c658"
+          ],
+          "provenance": "aggregated from balance sheet and cash flow claims"
+        }
+      ],
+      "narrative": "\n\n# Apple Inc. (AAPL) — Fundamental Analysis Report\n\n**Report Date:** 2026-03-03 | **Sector:** Technology | **Industry:** Consumer Electronics\n\n---\n\n## 1. Company Profile & Snapshot\n\nApple Inc. is a $5.14 trillion market-cap consumer electronics and services giant. The company operates an asset-light model (inventory of only ~$5.9B) with an ecosystem spanning hardware (iPhone, Mac, iPad, wearables), services, and a growing installed base driving recurring revenue.\n\n**Key Snapshot Metrics:**\n- **Market Cap:** ~$5.14T\n- **Implied Share Price:** ~$350 (near 52-week high of $360.83; 52-week low $243.42)\n- **Technical Position:** Trading above both the 50-day MA ($343.83) and 200-day MA ($305.28) — established uptrend\n- **Beta:** 1.089 (slightly above market)\n- **Dividend Yield:** 0.31% (modest; capital returns are buyback-driven)\n\n---\n\n## 2. Valuation\n\n| Metric | Value | Interpretation |\n|---|---|---|\n| P/E (TTM) | 38.9x | Premium to market, reflects quality/growth expectations |\n| Forward P/E | 33.5x | Implies ~16% EPS growth (TTM $9.10 → Fwd $10.57) |\n| PEG Ratio | 4.01 | Expensive relative to expected growth |\n| Price/Book | 45.9x | Extremely high — equity base is tiny due to buybacks |\n| Book Value/Share | $7.71 | Distorted by aggressive share repurchases |\n\n**Valuation Takeaway:** AAPL trades at a significant premium. The 4.01 PEG ratio signals the market is paying up for growth that may not be fully supported by current fundamentals. Forward P/E of 33.5x is more reasonable but still above the S&P 500 average. Traders should be aware that any growth disappointment could trigger multiple compression.\n\n---\n\n## 3. Income Statement Analysis (Quarterly)\n\n### Most Recent Quarter — FY2025 Q4 (ended 2025-12-31, holiday quarter):\n- **Revenue:** $143.76B (vs. $102.47B in Q3 — +40.3% QoQ, strong seasonal holiday surge)\n- **Gross Profit:** $69.23B → **Gross Margin: 48.2%** (up from 47.2% in Q3)\n- **Operating Income:** $50.85B → **Operating Margin: 35.4%** (up from 31.6% in Q3)\n- **Net Income:** $42.10B → **Net Margin: 29.3%** (up from 26.8% in Q3)\n- **Diluted EPS:** $2.84 (vs. $1.85 in Q3, $1.57 in Q2)\n- **R&D Spend:** $10.89B (7.6% of revenue) — meaningful investment in AI/next-gen products\n- **SG&A:** $7.49B (5.2% of revenue) — well-controlled\n- **Effective Tax Rate:** ~17.5%\n\n### Trend Observations:\n- **Margin expansion is the standout story.** Both gross and operating margins expanded ~100bps QoQ in the holiday quarter, suggesting favorable product mix (likely higher-margin iPhone/services) and operating leverage.\n- **EPS trajectory:** $1.57 (Q2) → $1.85 (Q3) → $2.84 (Q4) — accelerating through the year.\n- **Share count is shrinking:** Diluted shares fell from 14.95B (Q2) → 14.86B (Q3) → 14.81B (Q4), a ~1.5% reduction in two quarters, mechanically boosting EPS.\n- **TTM Revenue:** $478.8B | **TTM Net Income:** $132.2B | **TTM EBITDA:** $171.5B\n\n---\n\n## 4. Balance Sheet Analysis (as of 2025-12-31)\n\n### Liquidity & Cash:\n- **Cash & Equivalents:** $45.3B (up from $35.9B in Q3)\n- **Short-Term Investments:** $21.6B\n- **Total Cash + ST Investments:** $66.9B\n- **Long-Term Investments (AFS):** $77.9B\n- **Total Liquid Assets:** ~$144.8B — fortress balance sheet\n\n### Debt & Leverage:\n- **Total Debt:** $90.5B (down from $98.7B in Q3 — $8.2B reduction in one quarter)\n- **Net Debt:** $45.2B (down from $62.7B — significant de-leveraging)\n- **Current Debt:** $13.8B (commercial paper cut from $8.0B to $2.0B)\n- **Long-Term Debt:** $76.7B\n- **Debt/Equity:** 84.3% — appears elevated but is a byproduct of the shrunken equity base, not true financial distress\n\n### Equity & Capital Structure:\n- **Stockholders' Equity:** $88.2B (up from $73.7B in Q3, boosted by $42.1B net income)\n- **Retained Earnings:** **-$2.18B (negative)** — a direct consequence of decades of buybacks exceeding cumulative earnings\n- **Total Assets:** $379.3B | **Total Liabilities:** $291.1B\n- **Working Capital:** -$4.26B (negative but improved from -$17.7B; typical for Apple's supply chain model)\n- **Accounts Receivable:** $39.9B | **Inventory:** $5.9B (asset-light)\n\n**Balance Sheet Takeaway:** Apple is actively de-leveraging — net debt fell ~$17.5B in a single quarter. The negative retained earnings and 84% D/E look alarming in isolation but are artifacts of aggressive buybacks, not solvency risk. With ~$145B in liquid assets vs. $90.5B total debt, the balance sheet is extremely safe.\n\n---\n\n## 5. Cash Flow Analysis (Quarterly)\n\n### FY2025 Q4 (ended 2025-12-31):\n- **Operating Cash Flow:** $53.9B (vs. $29.7B in Q3)\n- **Capital Expenditure:** -$2.4B (only 1.7% of revenue — capital-light)\n- **Free Cash Flow:** **$51.6B** (vs. $26.5B in Q3)\n- **Share Buybacks:** -$24.7B\n- **Dividends Paid:** -$3.9B\n- **Debt Repayment:** -$8.1B\n- **Total Shareholder Returns (Q4):** ~$28.6B\n- **Financing Cash Flow:** -$39.7B\n- **Net Cash Increase:** +$9.4B\n\n### TTM Perspective:\n- **TTM Free Cash Flow:** ~$105.7B — extraordinary cash generation\n- **FCF Conversion:** FCF/Net Income ≈ 80% — high quality earnings\n- **Capex/Revenue:** ~1.7% — minimal reinvestment needed\n\n**Cash Flow Takeaway:** Apple generates ~$100B+ in FCM annually and returns the majority to shareholders. The Q4 FCF of $51.6B funded $28.6B in buybacks/dividends AND $8.1B in debt paydown while still growing the cash balance. This is a self-funding machine with no external capital needs.\n\n---\n\n## 6. Profitability & Efficiency\n\n| Metric | Value | Comment |\n|---|---|---|\n| Gross Margin (Q4) | 48.2% | Expanding, premium brand pricing power |\n| Operating Margin (Q4) | 35.4% | Excellent, improving |\n| Net Margin (Q4) | 29.3% | Top-tier for a company this size |\n| ROE | 142.3% | Inflated by buyback-shrunk equity; not sustainable as a metric |\n| ROA | 25.9% | Genuinely excellent asset productivity |\n| FCF Margin (TTM) | ~22% | $105.7B / $478.8B |\n\n---\n\n## 7. Key Insights for Traders\n\n1. **Strong Holiday Quarter Delivered:** Q4 revenue of $143.8B and EPS of $2.84 represent a powerful holiday quarter with margin expansion across the board. This supports the current price near 52-week highs.\n\n2. **Margin Expansion is the Bull Case:** Gross margin up ~100bps QoQ to 48.2% and operating margin to 35.4% suggest improving product mix and operating leverage. If this trend continues into Q1 FY2026, it validates the premium valuation.\n\n3. **Valuation is the Key Risk:** At 38.9x TTM earnings and a 4.01 PEG, the stock is priced for continued growth. Forward EPS of $10.57 implies ~16% growth — any miss or guidance cut could trigger meaningful multiple compression. The stock is ~48% above its 52-week low, leaving limited downside cushion if sentiment shifts.\n\n4. **Capital Returns Provide a Floor:** With ~$105B TTM FCF and $28.6B returned in Q4 alone, Apple's buyback program (~$25B/quarter) is a structural support for the share price. The declining share count (~2%/year) mechanically boosts EPS even in flat-revenue scenarios.\n\n5. **De-leveraging in Progress:** Net debt down $17.5B in one quarter signals management is using excess cash to strengthen the balance sheet, reducing financial risk.\n\n6. **Watch Items for Traders:**\n   - Q1 FY2026 earnings (expected ~late March 2026) — first non-holiday quarter; seasonality will show revenue decline but margin trajectory is the key signal\n   - Services revenue growth rate (higher margin, recurring)\n   - iPhone upgrade cycle / AI feature adoption\n   - China revenue exposure and tariff/geopolitical risk\n   - Whether margin expansion from Q4 is sustainable or a one-time mix effect\n\n7. **Technical Context:** Price (~$350) is above both 50-day and 200-day MAs, confirming an uptrend. The 52-week range ($243–$361) shows the stock has nearly doubled from its low. Momentum is positive but extended.\n\n---\n\n## 8. Summary Table\n\n| Category | Metric | Value | Signal |\n|---|---|---|---|\n| **Valuation** | P/E (TTM) | 38.9x | ⚠️ Premium |\n| | Forward P/E | 33.5x | ⚠️ Above market |\n| | PEG Ratio | 4.01 | ⚠️ Expensive vs. growth |\n| | Price/Book | 45.9x | ⚠️ Distorted by buybacks |\n| **Growth** | TTM Revenue | $478.8B | ✅ Large scale |\n| | Q4 Revenue (YoY seasonality) | $143.8B | ✅ Strong holiday qtr |\n| | Forward EPS Growth | ~16% | ✅ Moderate |\n| **Profitability** | Gross Margin (Q4) | 48.2% | ✅ Expanding |\n| | Operating Margin (Q4) | 35.4% | ✅ Expanding |\n| | Net Margin (Q4) | 29.3% | ✅ Top-tier |\n| | ROA | 25.9% | ✅ Excellent |\n| **Cash Flow** | TTM FCF | ~$105.7B | ✅ Exceptional |\n| | Q4 FCF | $51.6B | ✅ Record-level |\n| | FCF Conversion | ~80% | ✅ High quality |\n| **Balance Sheet** | Net Debt | $45.2B | ✅ De-leveraging |\n| | Cash + ST Investments | $66.9B | ✅ Fortress |\n| | Total Liquid Assets | ~$144.8B | ✅ Very safe |\n| | Current Ratio | 1.02 | ⚠️ Thin (normal for AAPL) |\n| **Capital Returns** | Q4 Buybacks | $24.7B | ✅ Aggressive |\n| | Q4 Dividends | $3.9B | ✅ Steady |\n| | Dividend Yield | 0.31% | ➖ Modest |\n| **Technical** | 52-Week Range | $243.42 – $360.83 | ✅ Near highs |\n| | vs. 50-Day MA ($343.83) | Above | ✅ Uptrend |\n| | vs. 200-Day MA ($305.28) | Above | ✅ Uptrend |\n| **Risk** | Beta | 1.089 | ➖ Slightly above market |\n| | Key Risk | Valuation / growth disappointment | ⚠️ Multiple compression |\n\n---\n\n*This report is for informational purposes only and does not constitute a buy/sell recommendation. All data sourced from fundamental data tools as of the report date.*",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    }
+  },
+  "master_signals": {
+    "warren_buffett_analyst": {
+      "AAPL": {
+        "signal": "bearish",
+        "confidence": 25.0,
+        "reasoning": "Strong ROE and buybacks, but market cap far above intrinsic value; no margin of safety."
+      }
+    },
+    "charlie_munger_analyst": {
+      "AAPL": {
+        "signal": "bearish",
+        "confidence": 41.0,
+        "reasoning": "No margin of safety; expensive FCF yield, rising shares, debt; weak management score."
+      }
+    },
+    "ben_graham_analyst": {
+      "AAPL": {
+        "signal": "neutral",
+        "confidence": 55.0,
+        "reasoning": "From a Graham perspective, Apple presents a mixed case. The earnings record is strong: EPS was positive in all available periods and grew from the earliest to the latest period, which supports the stability criterion. However, the balance sheet does not meet the defensive investor's standard of ample liquidity and low leverage. The current ratio of 0.89 is below 1.5 and far below the preferred 2.0, indicating that current liabilities exceed current assets. The debt ratio of 0.79 is high, leaving"
+      }
+    },
+    "peter_lynch_analyst": {
+      "AAPL": {
+        "signal": "neutral",
+        "confidence": 72.0,
+        "reasoning": "Apple is the kind of company you can understand without a business school: if my kids are still glued to iPhones, MacBooks, and the App Store, the demand story is real. The growth side is decent, with 13.8% revenue growth and 32.1% EPS growth, and the balance sheet is backed by a strong 32% operating margin and a huge positive free cash flow of about $98.8 billion. That is the sort of steady, cash-generating machine I like. But the price is the problem. At an estimated P/E of 45.94 and a PEG rat"
+      }
+    },
+    "phil_fisher_analyst": {
+      "AAPL": {
+        "signal": "neutral",
+        "confidence": 58.0,
+        "reasoning": "From a Fisher perspective, Apple exhibits many qualities of a high-quality business, but the current combination of modest growth and elevated valuation prevents a clear bullish stance. The company has demonstrated excellent profitability and operational consistency, with operating margin improving from 29.8% to 32.0% and remaining extremely stable over multiple years. Gross margin of 46.9% is respectable for a hardware-centric company and suggests meaningful pricing power, brand strength, and e"
+      }
+    },
+    "bill_ackman_analyst": {
+      "AAPL": {
+        "signal": "neutral",
+        "confidence": 82.0,
+        "reasoning": "Apple is a high-quality compounder with a durable consumer moat: a dominant ecosystem, strong brand, services attach, and exceptional free cash flow generation. The quality score of 6/8 reflects positive revenue growth, operating margins consistently above 15%, positive FCF in most periods, and an extremely high ROE of 151.9%, which signals pricing power and capital efficiency. Financial discipline is mixed but acceptable: the company returns capital through dividends and buybacks, and share cou"
+      }
+    },
+    "michael_burry_analyst": {
+      "AAPL": {
+        "signal": "bearish",
+        "confidence": 85.0,
+        "reasoning": "FCF yield 2.4%. EV/EBIT 37.2. D/E 1.03. Net debt. Net insider selling. No contrarian edge. Pass."
+      }
+    },
+    "aswath_damodaran_analyst": {
+      "AAPL": {
+        "signal": "bearish",
+        "confidence": 75.0,
+        "reasoning": "Apple is a high-quality, cash-generative consumer technology franchise with a strong services mix, but the equity story is increasingly a valuation story rather than a growth story. The TTM data show revenue of $435.6B, net income of $117.8B, EBIT of $141.1B, and FCFF of $123.3B, with a 3.2% five-year revenue CAGR, positive FCFF growth, and an exceptionally high ROIC of 68.8%. Those are excellent reinvestment metrics, but the growth rate is modest for a company trading at a P/E of 39.1, P/S of 1"
+      }
+    },
+    "mohnish_pabrai_analyst": {
+      "AAPL": {
+        "signal": "bearish",
+        "confidence": 85.0,
+        "reasoning": "Checklist says no. Downside protection is weak: net debt is about $54.7B, current ratio is 0.89, and D/E is 1.23. FCF is positive, but the balance sheet is not a fortress and liquidity is not strong enough for a low-risk Pabrai-style position. Valuation is the main problem: a ~2.0% FCF yield on a $5.1T market cap is expensive, and capex is only moderate at ~5.5% of revenue. Even with strong revenue trajectory and FCF growth, the setup does not show a clear path to double capital in 2-3 years wit"
+      }
+    },
+    "nassim_taleb_analyst": {
+      "AAPL": {
+        "signal": "bearish",
+        "confidence": 42.0,
+        "reasoning": "No skin in the game, elevated D/E 1.03; margins/FCF Lindy but fragile leverage caps convexity."
+      }
+    },
+    "cathie_wood_analyst": {
+      "AAPL": {
+        "signal": "neutral",
+        "confidence": 62.0,
+        "reasoning": "Apple remains a formidable platform for future-facing innovation, with a powerful reinvestment engine, consistent positive free cash flow, and improving operating leverage. The company is expanding gross margins by 5.1% and lifting operating margin to 32.0%, while R&D intensity has increased from 6.0% to 8.3% of revenue and R&D investment is accelerating at 57.7%. Over a 5+ year horizon, Apple is positioned to leverage AI, spatial computing, services, health, and its massive installed base to cr"
+      }
+    },
+    "stanley_druckenmiller_analyst": {
+      "AAPL": {
+        "signal": "neutral",
+        "confidence": 55.0,
+        "reasoning": "Apple is not a high-conviction Druckenmiller setup right now. The growth and momentum profile is respectable but not explosive: revenue is growing only about 3.3% annualized, EPS about 7.2% annualized, and the stock has 28.9% price momentum. That is enough to keep it on the radar, but it is not the kind of accelerating growth and strong momentum I want to pay up for. The valuation is the main problem. A P/E of 45.94, P/FCF of 52.10, and EV/EBIT of 39.08 are rich for a company with mid-single-dig"
+      }
+    },
+    "rakesh_jhunjhunwala_analyst": {
+      "AAPL": {
+        "signal": "bearish",
+        "confidence": 85.0,
+        "reasoning": "Apple is a business I understand well, and it has a real economic moat in its ecosystem, brand, and customer loyalty. The operating margin of 32.0% and revenue CAGR of 20.4% show a strong franchise, and the company is shareholder-oriented, paying dividends and buying back $90.71 billion of shares. Free cash flow of $98.77 billion is also impressive. However, the price is the problem. The market cap is about $5.145 trillion, while my conservative intrinsic value estimate is only about $1.150 tril"
+      }
+    },
+    "fundamental_analyst": {
+      "AAPL": {
+        "signal": "bearish",
+        "confidence": 50.0,
+        "reasoning": "{'profitability_signal': {'signal': 'bullish', 'details': 'ROE: 152.02%, Net Margin: 29.28%, Op Margin: 35.37%'}, 'growth_signal': {'signal': 'bearish', 'details': 'Revenue Growth: N/A, Earnings Growth: N/A'}, 'financial_health_signal': {'signal': 'neutral', 'details': 'Current Ratio: 0.97, D/E: 1.03'}, 'price_ratios_signal': {'signal': 'bearish', 'details': 'P/E: 39.12, P/B: 59.00, P/S: 11.94'}}"
+      }
+    },
+    "growth_analyst": {
+      "AAPL": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "No signal generated by the skill."
+      }
+    },
+    "news_sentiment_analyst": {
+      "AAPL": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "{'news_sentiment': {'signal': 'neutral', 'confidence': 0.0, 'metrics': {'total_articles': 0, 'bullish_articles': 0, 'bearish_articles': 0, 'neutral_articles': 0, 'articles_classified_by_llm': 0}}}"
+      }
+    },
+    "sentiment_analyst": {
+      "AAPL": {
+        "signal": "bearish",
+        "confidence": 68.07,
+        "reasoning": "{'insider_trading': {'signal': 'bearish', 'confidence': 68, 'metrics': {'total_trades': 952, 'bullish_trades': 304, 'bearish_trades': 648, 'weight': 0.3, 'weighted_bullish': 91.2, 'weighted_bearish': 194.4}}, 'news_sentiment': {'signal': 'neutral', 'confidence': 0, 'metrics': {'total_articles': 0, 'bullish_articles': 0, 'bearish_articles': 0, 'neutral_articles': 0, 'weight': 0.7, 'weighted_bullish': 0.0, 'weighted_bearish': 0.0}}, 'combined_analysis': {'total_weighted_bullish': 91.2, 'total_weig"
+      }
+    },
+    "technical_analyst": {
+      "AAPL": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: 'messages'"
+      }
+    },
+    "valuation_analyst": {
+      "AAPL": {
+        "signal": "bearish",
+        "confidence": 100.0,
+        "reasoning": "{'dcf_analysis': {'signal': 'bearish', 'details': 'Value: $1,680,955,897,949.69, Market Cap: $5,145,409,617,920.00, Gap: -67.3%, Weight: 35%\\n  WACC: 10.5%, Bear: $1,105,795,294,818.54, Bull: $2,195,508,054,872.25, Range: $1,089,712,760,053.71'}, 'owner_earnings_analysis': {'signal': 'bearish', 'details': 'Value: $893,654,246,806.67, Market Cap: $5,145,409,617,920.00, Gap: -82.6%, Weight: 35%'}, 'residual_income_analysis': {'signal': 'bearish', 'details': 'Value: $1,353,143,314,285.71, Market Ca"
+      }
+    }
+  },
+  "risk_profile": {
+    "ticker": "AAPL",
+    "end_date": "2026-03-03",
+    "trend": {
+      "dimension": "trend",
+      "direction": "neutral",
+      "strength": 0.5,
+      "contributing_signals": 3,
+      "source_analysts": [
+        "market_analyst"
+      ],
+      "key_claims": [
+        "cl_c7730295",
+        "cl_a9ff12bd",
+        "cl_f41ed18a",
+        "cl_c2aa6da6",
+        "cl_76a0a5d8"
+      ],
+      "note": ""
+    },
+    "valuation": {
+      "dimension": "valuation",
+      "direction": "bullish",
+      "strength": 0.825,
+      "contributing_signals": 3,
+      "source_analysts": [
+        "fundamentals_analyst"
+      ],
+      "key_claims": [
+        "cl_06a4cc1b",
+        "cl_5f07329b",
+        "cl_1a061b4d",
+        "cl_0224d5a2",
+        "cl_7ef86653"
+      ],
+      "note": ""
+    },
+    "tail_risk": {
+      "dimension": "tail_risk",
+      "direction": "bearish",
+      "strength": 0.42,
+      "contributing_signals": 1,
+      "source_analysts": [
+        "tail_risk_framework"
+      ],
+      "key_claims": [],
+      "note": "from framework (masters=['nassim_taleb_analyst'])"
+    },
+    "catalyst": {
+      "dimension": "catalyst",
+      "direction": "neutral",
+      "strength": 0.5,
+      "contributing_signals": 3,
+      "source_analysts": [
+        "news_analyst"
+      ],
+      "key_claims": [
+        "cl_72c44c96",
+        "cl_6d4daee9",
+        "cl_bfbfe96c",
+        "cl_02293e8d",
+        "cl_1c913e90"
+      ],
+      "note": ""
+    },
+    "sentiment": {
+      "dimension": "sentiment",
+      "direction": "neutral",
+      "strength": 0.5,
+      "contributing_signals": 2,
+      "source_analysts": [
+        "sentiment_analyst"
+      ],
+      "key_claims": [
+        "cl_ca1b3e34",
+        "cl_aaa8c556",
+        "cl_ccb84a3a",
+        "cl_71d15b5e",
+        "cl_0d8dcd29"
+      ],
+      "note": ""
+    },
+    "framework_views": {
+      "intrinsic_value": {
+        "framework_id": "intrinsic_value",
+        "core_question": "内在价值是否被显著低估，且存在足够的安全边际？",
+        "verdict": "bearish",
+        "confidence": 0.47,
+        "contributing_masters": [
+          "warren_buffett_analyst",
+          "charlie_munger_analyst",
+          "aswath_damodaran_analyst"
+        ],
+        "total_masters_in_group": 4,
+        "key_uncertainty": "",
+        "applicable_when": "适用于成熟、盈利稳定、有可预测现金流的公司；不适用于早期或亏损公司。",
+        "claims": []
+      },
+      "growth": {
+        "framework_id": "growth",
+        "core_question": "公司能否在合理价格下持续高增长，以支撑当前估值？",
+        "verdict": "neutral",
+        "confidence": 0.48,
+        "contributing_masters": [
+          "cathie_wood_analyst",
+          "peter_lynch_analyst",
+          "phil_fisher_analyst",
+          "growth_analyst"
+        ],
+        "total_masters_in_group": 4,
+        "key_uncertainty": "",
+        "applicable_when": "适用于高增长、可复利业务；不适用于成熟周期性行业。",
+        "claims": []
+      },
+      "deep_value": {
+        "framework_id": "deep_value",
+        "core_question": "是否存在硬性数据支持的低估，且有明确的催化剂？",
+        "verdict": "bearish",
+        "confidence": 0.85,
+        "contributing_masters": [
+          "michael_burry_analyst",
+          "mohnish_pabrai_analyst",
+          "rakesh_jhunjhunwala_analyst"
+        ],
+        "total_masters_in_group": 3,
+        "key_uncertainty": "",
+        "applicable_when": "适用于有清晰资产负债表的低估公司；不适用于高杠杆或结构性衰退。",
+        "claims": []
+      },
+      "quality": {
+        "framework_id": "quality",
+        "core_question": "业务质量、护城河和管理层质量是否足以支撑长期持有？",
+        "verdict": "bearish",
+        "confidence": 0.75,
+        "contributing_masters": [
+          "fundamental_analyst",
+          "valuation_analyst"
+        ],
+        "total_masters_in_group": 3,
+        "key_uncertainty": "",
+        "applicable_when": "适用于长期持有；不适用于短期事件交易。",
+        "claims": []
+      },
+      "tail_risk": {
+        "framework_id": "tail_risk",
+        "core_question": "公司在极端事件下是否脆弱，或反脆弱（从混乱中受益）？",
+        "verdict": "bearish",
+        "confidence": 0.42,
+        "contributing_masters": [
+          "nassim_taleb_analyst"
+        ],
+        "total_masters_in_group": 1,
+        "key_uncertainty": "",
+        "applicable_when": "适用于评估下行风险和非对称机会；不适用于稳健复利标的。",
+        "claims": []
+      },
+      "macro_momentum": {
+        "framework_id": "macro_momentum",
+        "core_question": "宏观和价格动量是否支持当前趋势持续？",
+        "verdict": "neutral",
+        "confidence": 0.55,
+        "contributing_masters": [
+          "stanley_druckenmiller_analyst"
+        ],
+        "total_masters_in_group": 1,
+        "key_uncertainty": "",
+        "applicable_when": "适用于趋势明确的阶段；在震荡市中易失真。",
+        "claims": []
+      },
+      "technical": {
+        "framework_id": "technical",
+        "core_question": "技术面是否显示趋势、支撑阻力或动量出现关键转折？",
+        "verdict": "neutral",
+        "confidence": 0.0,
+        "contributing_masters": [
+          "technical_analyst"
+        ],
+        "total_masters_in_group": 1,
+        "key_uncertainty": "",
+        "applicable_when": "适用于短中期交易；不适用于长期价值判断。",
+        "claims": []
+      },
+      "sentiment": {
+        "framework_id": "sentiment",
+        "core_question": "市场情绪和叙事是否与基本面脱节，或正在转向？",
+        "verdict": "neutral",
+        "confidence": 0.0,
+        "contributing_masters": [
+          "news_sentiment_analyst"
+        ],
+        "total_masters_in_group": 2,
+        "key_uncertainty": "",
+        "applicable_when": "适用于捕捉叙事拐点；不适用于基本面锚定。",
+        "claims": []
+      }
+    },
+    "scenarios": {},
+    "overall_weights": {},
+    "falsifiers": [],
+    "confidence": 0.12224999999999998,
+    "overall_verdict": "neutral",
+    "overall_score": 0.12224999999999998,
+    "rating": "Hold",
+    "meta": {
+      "builder": "w3a_rule_only",
+      "total_signals": 12,
+      "dimension_weights": {
+        "trend": 0.2,
+        "valuation": 0.25,
+        "tail_risk": 0.2,
+        "catalyst": 0.15,
+        "sentiment": 0.2
+      }
+    }
+  },
+  "final_rating": "Hold",
+  "reasoning_mode": "framework",
+  "price_at_decision": 263.5072326660156,
+  "price_at_1m": null,
+  "price_at_3m": null,
+  "price_at_6m": null,
+  "outcome": "pending",
+  "outcome_details": null,
+  "meta": {
+    "agent": "portfolio_manager",
+    "decision_length": 4824,
+    "has_risk_profile": true
+  }
+}

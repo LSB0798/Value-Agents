@@ -1,0 +1,985 @@
+{
+  "decision_id": "dec_ef9697c5dadf",
+  "ticker": "META",
+  "end_date": "2026-05-06",
+  "timestamp": "2026-12-03T07:02:02.909499Z",
+  "evidence_graph": {
+    "market": {
+      "agent_id": "market_analyst",
+      "ticker": "META",
+      "end_date": "2026-05-06",
+      "evidence": [
+        {
+          "id": "ev_tool_f3f0dcc4",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-03T03:45:17.309410Z",
+          "content": {
+            "text": "# Stock data for META from 2025-01-01 to 2026-05-06\n# Total records: 335\n# Data retrieved on: 2026-12-03 11:41:51\n\nDate,Open,High,Low,Close,Volume,Dividends,Stock Splits\n2025-01-02,586.36,601.46,584.47,595.82,12682300,0.0,0.0\n2025-01-03,601.31,606.02,593.01,601.18,11436800,0.0,0.0\n2025-01-06,608.34,627.39,602.17,626.61,14560800,0.0,0.0\n2025-01-07,628.1,628.5,604.76,614.37,12071500,0.0,0.0\n2025-01-08,609.9,612.92,599.35,607.24,10085800,0.0,0.0\n2025-01-10,606.55,626.32,593.93,612.35,19256600,0.0,0.0\n2025-01-13,603.64,605.5,595.04,604.86,10785000,0.0,0.0\n2025-01-14,601.62,602.04,585.19,590.86,13598000,0.0,0.0\n2025-01-15,606.73,618.91,603.04,613.6,15524300,0.0,0.0\n2025-01-16,608.01,612.74,606.23,607.81,8355300,0.0,0.0\n2025-01-17,620.49,621.41,600.23,609.28,17280600,0.0,0.0\n2025-01-21,614.31,617.96,605.54,612.94,11674000,0.0,0.0\n2025-01-22,619.75,630.09,615.9,619.94,12274000,0.0,0.0\n2025-01-23,623.78,632.97,617.61,632.82,9910200,0.0,0.0\n2025-01-24,632.77,648.28,630.58,643.8,19065300,0.0,0.0\n2025-01-27,623.04,660.08,621.53,656.12,28399200,0.0,0.0\n2025-01-28,662.2,678.69,655.71,670.48,20950100,0.0,0.0\n2025-01-29,671.15,677.17,661.87,672.63,21377800,0.0,0.0\n2025-01-30,692.85,706.74,672.24,683.08,29322900,0.0,0.0\n2025-01-31,687.06,701.28,681.67,685.25,19303900,0.0,0.0\n2025-02-03,672.06,699.99,671.4,693.48,21415700,0.0,0.0\n2025-02-04,698.49,703.67,687.67,700.17,13826300,0.0,0.0\n2025-02-05,699.54,714.04,695.02,700.85,17778200,0.0,0.0\n2025-02-06,701.85,714.8,699.49,707.93,13080700,0.0,0.0\n2025-02-07,712.71,720.88,707.69,710.45,16427100,0.0,0.0\n2025-02-10,714.46,717.09,707.27,713.31,12904300,0.0,0.0\n2025-02-11,709.25,719.53,705.99,715.7,12998000,0.0,0.0\n2025-02-12,711.22,722.95,708.54,721.24,12016500,0.0,0.0\n2025-02-13,717.41,724.84,713.94,724.4,12569100,0.0,0.0\n2025-02-14,722.0,736.68,721.48,732.47,16901200,0.0,0.0\n2025-02-18,731.8,732.8,702.41,712.28,21938700,0.0,0.0\n2025-02-19,700.08,702.97,691.42,699.76,17535500,0.0,0.0\n2025-02-20,693.3,701.61,689.68,690.88,12587400,0.0,0.0\n",
+            "full_length": 18717,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-b9b8a20a5a7a6cf9"
+        },
+        {
+          "id": "ev_tool_a733bb6e",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-03T03:45:17.309469Z",
+          "content": {
+            "text": "## close_200_sma values from 2026-04-06 to 2026-05-06:\n\n2026-05-06: N/A: Not a trading day (weekend or holiday)\n2026-05-05: 675.2770727539063\n2026-05-04: 675.7645852661133\n2026-05-03: N/A: Not a trading day (weekend or holiday)\n2026-05-02: N/A: Not a trading day (weekend or holiday)\n2026-05-01: 676.2106021118165\n2026-04-30: 676.6723745727539\n2026-04-29: 677.1556228637695\n2026-04-28: 677.405747680664\n2026-04-27: 677.6278112792969\n2026-04-26: N/A: Not a trading day (weekend or holiday)\n2026-04-25: N/A: Not a trading day (weekend or holiday)\n2026-04-24: 677.861989440918\n2026-04-23: 678.1416748046875\n2026-04-22: 678.4403192138672\n2026-04-21: 678.649694519043\n2026-04-20: 678.8917056274414\n2026-04-19: N/A: Not a trading day (weekend or holiday)\n2026-04-18: N/A: Not a trading day (weekend or holiday)\n2026-04-17: 679.0962948608399\n2026-04-16: 679.240971069336\n2026-04-15: 679.5379147338867\n2026-04-14: 679.8390530395508\n2026-04-13: 680.1480163574219\n2026-04-12: N/A: Not a trading day (weekend or holiday)\n2026-04-11: N/A: Not a trading day (weekend or holiday)\n2026-04-10: 680.5098425292969\n2026-04-09: 680.9125076293946\n2026-04-08: 681.2544372558593\n2026-04-07: 681.5955078125\n2026-04-06: 682.1899365234375\n\n\n200 SMA: A long-term trend benchmark. Usage: Confirm overall market trend and identify golden/death cross setups. Tips: It reacts slowly; best for strategic trend confirmation rather than frequent trading entries.",
+            "full_length": 1428,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-a20624bdf30cbc85"
+        },
+        {
+          "id": "ev_tool_fcffa9d2",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-03T03:45:17.309499Z",
+          "content": {
+            "text": "## close_50_sma values from 2026-04-06 to 2026-05-06:\n\n2026-05-06: N/A: Not a trading day (weekend or holiday)\n2026-05-05: 627.5310009765625\n2026-05-04: 628.1648107910156\n2026-05-03: N/A: Not a trading day (weekend or holiday)\n2026-05-02: N/A: Not a trading day (weekend or holiday)\n2026-05-01: 629.057060546875\n2026-04-30: 629.7654125976562\n2026-04-29: 630.3795544433593\n2026-04-28: 629.773056640625\n2026-04-27: 629.1318115234375\n2026-04-26: N/A: Not a trading day (weekend or holiday)\n2026-04-25: N/A: Not a trading day (weekend or holiday)\n2026-04-24: 628.5455017089844\n2026-04-23: 628.4074975585937\n2026-04-22: 628.6270434570313\n2026-04-21: 628.665390625\n2026-04-20: 628.5067468261718\n2026-04-19: N/A: Not a trading day (weekend or holiday)\n2026-04-18: N/A: Not a trading day (weekend or holiday)\n2026-04-17: 628.4813244628906\n2026-04-16: 628.0793688964844\n2026-04-15: 628.3636474609375\n2026-04-14: 629.0469873046875\n2026-04-13: 630.1130993652343\n2026-04-12: N/A: Not a trading day (weekend or holiday)\n2026-04-11: N/A: Not a trading day (weekend or holiday)\n2026-04-10: 632.1725317382812\n2026-04-09: 632.937177734375\n2026-04-08: 633.8157543945313\n2026-04-07: 635.001015625\n2026-04-06: 636.6610949707032\n\n\n50 SMA: A medium-term trend indicator. Usage: Identify trend direction and serve as dynamic support/resistance. Tips: It lags price; combine with faster indicators for timely signals.",
+            "full_length": 1393,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-930d4abac1431291"
+        },
+        {
+          "id": "ev_tool_2eb12204",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-03T03:45:17.309524Z",
+          "content": {
+            "text": "## macd values from 2026-04-06 to 2026-05-06:\n\n2026-05-06: N/A: Not a trading day (weekend or holiday)\n2026-05-05: 0.12179002219443191\n2026-05-04: 3.3173584208199145\n2026-05-03: N/A: Not a trading day (weekend or holiday)\n2026-05-02: N/A: Not a trading day (weekend or holiday)\n2026-05-01: 6.793853719171807\n2026-04-30: 11.301035790482729\n2026-04-29: 16.568270755685262\n2026-04-28: 17.235144949994947\n2026-04-27: 17.6099778218005\n2026-04-26: N/A: Not a trading day (weekend or holiday)\n2026-04-25: N/A: Not a trading day (weekend or holiday)\n2026-04-24: 17.09229036071281\n2026-04-23: 16.547813907121167\n2026-04-22: 17.226270048387846\n2026-04-21: 16.259074977366595\n2026-04-20: 15.385746524547017\n2026-04-19: N/A: Not a trading day (weekend or holiday)\n2026-04-18: N/A: Not a trading day (weekend or holiday)\n2026-04-17: 13.836871440772711\n2026-04-16: 9.86568818959438\n2026-04-15: 5.840710640957695\n2026-04-14: 1.1561098553517013\n2026-04-13: -3.9160150691268427\n2026-04-12: N/A: Not a trading day (weekend or holiday)\n2026-04-11: N/A: Not a trading day (weekend or holiday)\n2026-04-10: -7.490976649853451\n2026-04-09: -11.470286667017035\n2026-04-08: -16.23307778711967\n2026-04-07: -20.4527643955563\n2026-04-06: -21.742698225764002\n\n\nMACD: Computes momentum via differences of EMAs. Usage: Look for crossovers and divergence as signals of trend changes. Tips: Confirm with other indicators in low-volatility or sideways markets.",
+            "full_length": 1425,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-9b17efbdaabfc665"
+        },
+        {
+          "id": "ev_tool_01a3fa3c",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-03T03:45:17.309548Z",
+          "content": {
+            "text": "## macdh values from 2026-04-06 to 2026-05-06:\n\n2026-05-06: N/A: Not a trading day (weekend or holiday)\n2026-05-05: -8.192964945615419\n2026-05-04: -7.045637783393792\n2026-05-03: N/A: Not a trading day (weekend or holiday)\n2026-05-02: N/A: Not a trading day (weekend or holiday)\n2026-05-01: -5.330551930890346\n2026-04-30: -2.15600784230201\n2026-04-29: 2.5722251623250205\n2026-04-28: 3.8821556472159617\n2026-04-27: 5.227527430825509\n2026-04-26: N/A: Not a trading day (weekend or holiday)\n2026-04-25: N/A: Not a trading day (weekend or holiday)\n2026-04-24: 6.016721827444199\n2026-04-23: 6.976425830713609\n2026-04-22: 9.398988429658692\n2026-04-21: 10.781540466052117\n2026-04-20: 12.603597129745568\n2026-04-19: N/A: Not a trading day (weekend or holiday)\n2026-04-18: N/A: Not a trading day (weekend or holiday)\n2026-04-17: 14.205621328407656\n2026-04-16: 13.785843409331239\n2026-04-15: 13.207326713027367\n2026-04-14: 11.824557605678214\n2026-04-13: 9.708572082619224\n2026-04-12: N/A: Not a trading day (weekend or holiday)\n2026-04-11: N/A: Not a trading day (weekend or holiday)\n2026-04-10: 8.560753522547422\n2026-04-09: 6.721631886020695\n2026-04-08: 3.639248737423234\n2026-04-07: 0.3293743133424094\n2026-04-06: -0.8782159385296922\n\n\nMACD Histogram: Shows the gap between the MACD line and its signal. Usage: Visualize momentum strength and spot divergence early. Tips: Can be volatile; complement with additional filters in fast-moving markets.",
+            "full_length": 1439,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-91cb52e744cc455c"
+        },
+        {
+          "id": "ev_tool_a7dcbb8d",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-03T03:45:17.309571Z",
+          "content": {
+            "text": "## rsi values from 2026-04-06 to 2026-05-06:\n\n2026-05-06: N/A: Not a trading day (weekend or holiday)\n2026-05-05: 39.91137108326252\n2026-05-04: 41.26827533054699\n2026-05-03: N/A: Not a trading day (weekend or holiday)\n2026-05-02: N/A: Not a trading day (weekend or holiday)\n2026-05-01: 40.69804530722222\n2026-04-30: 41.40869317109297\n2026-04-29: 58.61547746246411\n2026-04-28: 59.50645452954253\n2026-04-27: 62.39444121918542\n2026-04-26: N/A: Not a trading day (weekend or holiday)\n2026-04-25: N/A: Not a trading day (weekend or holiday)\n2026-04-24: 61.539735615485405\n2026-04-23: 57.57953840925746\n2026-04-22: 63.53582397581129\n2026-04-21: 62.16329288888347\n2026-04-20: 62.937699342793096\n2026-04-19: N/A: Not a trading day (weekend or holiday)\n2026-04-18: N/A: Not a trading day (weekend or holiday)\n2026-04-17: 69.82059315984375\n2026-04-16: 67.64508690123684\n2026-04-15: 66.63354450819023\n2026-04-14: 64.8816515392307\n2026-04-13: 58.6861031618769\n2026-04-12: N/A: Not a trading day (weekend or holiday)\n2026-04-11: N/A: Not a trading day (weekend or holiday)\n2026-04-10: 57.52387625287163\n2026-04-09: 57.17172224318817\n2026-04-08: 53.2628009541809\n2026-04-07: 41.701143047710644\n2026-04-06: 40.96453126154358\n\n\nRSI: Measures momentum to flag overbought/oversold conditions. Usage: Apply 70/30 thresholds and watch for divergence to signal reversals. Tips: In strong trends, RSI may remain extreme; always cross-check with trend analysis.",
+            "full_length": 1438,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-8851ae56a41880e6"
+        },
+        {
+          "id": "ev_tool_b53f817b",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-03T03:45:17.309594Z",
+          "content": {
+            "text": "## boll values from 2026-04-06 to 2026-05-06:\n\n2026-05-06: N/A: Not a trading day (weekend or holiday)\n2026-05-05: 649.3078063964844\n2026-05-04: 647.8148681640625\n2026-05-03: N/A: Not a trading day (weekend or holiday)\n2026-05-02: N/A: Not a trading day (weekend or holiday)\n2026-05-01: 645.9485748291015\n2026-04-30: 644.2370147705078\n2026-04-29: 642.6058135986328\n2026-04-28: 637.7646240234375\n2026-04-27: 631.028189086914\n2026-04-26: N/A: Not a trading day (weekend or holiday)\n2026-04-25: N/A: Not a trading day (weekend or holiday)\n2026-04-24: 623.3962921142578\n2026-04-23: 617.03271484375\n2026-04-22: 613.8252197265625\n2026-04-21: 609.7422302246093\n2026-04-20: 606.5087799072265\n2026-04-19: N/A: Not a trading day (weekend or holiday)\n2026-04-18: N/A: Not a trading day (weekend or holiday)\n2026-04-17: 602.6528991699219\n2026-04-16: 598.5674133300781\n2026-04-15: 595.5131561279297\n2026-04-14: 593.0713439941406\n2026-04-13: 591.3223480224609\n2026-04-12: N/A: Not a trading day (weekend or holiday)\n2026-04-11: N/A: Not a trading day (weekend or holiday)\n2026-04-10: 590.2569274902344\n2026-04-09: 590.6449676513672\n2026-04-08: 591.9382385253906\n2026-04-07: 593.9892395019531\n2026-04-06: 597.5724029541016\n\n\nBollinger Middle: A 20 SMA serving as the basis for Bollinger Bands. Usage: Acts as a dynamic benchmark for price movement. Tips: Combine with the upper and lower bands to effectively spot breakouts or reversals.",
+            "full_length": 1422,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-94d88413413daf2f"
+        },
+        {
+          "id": "ev_tool_0689369b",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-03T03:45:17.309617Z",
+          "content": {
+            "text": "## boll_lb values from 2026-04-06 to 2026-05-06:\n\n2026-05-06: N/A: Not a trading day (weekend or holiday)\n2026-05-05: 591.6371238325594\n2026-05-04: 583.9807323269523\n2026-05-03: N/A: Not a trading day (weekend or holiday)\n2026-05-02: N/A: Not a trading day (weekend or holiday)\n2026-05-01: 575.5373367522532\n2026-04-30: 568.4525672082469\n2026-04-29: 562.5145436260501\n2026-04-28: 552.5859720677405\n2026-04-27: 535.9157524177921\n2026-04-26: N/A: Not a trading day (weekend or holiday)\n2026-04-25: N/A: Not a trading day (weekend or holiday)\n2026-04-24: 519.8485703822226\n2026-04-23: 510.9347219816359\n2026-04-22: 509.0744239995852\n2026-04-21: 508.48808198592076\n2026-04-20: 508.9851803128091\n2026-04-19: N/A: Not a trading day (weekend or holiday)\n2026-04-18: N/A: Not a trading day (weekend or holiday)\n2026-04-17: 509.66651278145287\n2026-04-16: 514.5010644438654\n2026-04-15: 519.1631792027499\n2026-04-14: 524.0362337682367\n2026-04-13: 528.038361440723\n2026-04-12: N/A: Not a trading day (weekend or holiday)\n2026-04-11: N/A: Not a trading day (weekend or holiday)\n2026-04-10: 529.283395361431\n2026-04-09: 528.5506730346049\n2026-04-08: 525.6898684161954\n2026-04-07: 522.8485366682465\n2026-04-06: 523.4986980260927\n\n\nBollinger Lower Band: Typically 2 standard deviations below the middle line. Usage: Indicates potential oversold conditions. Tips: Use additional analysis to avoid false reversal signals.",
+            "full_length": 1403,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-a16bd94ddd0345c3"
+        },
+        {
+          "id": "ev_tool_df9ac21f",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-03T03:45:17.309639Z",
+          "content": {
+            "text": "## atr values from 2026-04-06 to 2026-05-06:\n\n2026-05-06: N/A: Not a trading day (weekend or holiday)\n2026-05-05: 19.74375070832165\n2026-05-04: 20.188192021213787\n2026-05-03: N/A: Not a trading day (weekend or holiday)\n2026-05-02: N/A: Not a trading day (weekend or holiday)\n2026-05-01: 20.877228294380156\n2026-04-30: 21.502543216252104\n2026-04-29: 17.848772613092375\n2026-04-28: 18.42005431326675\n2026-04-27: 18.83946210955352\n2026-04-26: N/A: Not a trading day (weekend or holiday)\n2026-04-25: N/A: Not a trading day (weekend or holiday)\n2026-04-24: 19.393267642577413\n2026-04-23: 18.824751682855972\n2026-04-22: 18.60874362606881\n2026-04-21: 19.307598151885752\n2026-04-20: 20.11166001313363\n2026-04-19: N/A: Not a trading day (weekend or holiday)\n2026-04-18: N/A: Not a trading day (weekend or holiday)\n2026-04-17: 20.08065483314682\n2026-04-16: 20.36671097086463\n2026-04-15: 21.178521799570515\n2026-04-14: 21.57820913205961\n2026-04-13: 20.801486233908154\n2026-04-12: N/A: Not a trading day (weekend or holiday)\n2026-04-11: N/A: Not a trading day (weekend or holiday)\n2026-04-10: 21.58761523262091\n2026-04-09: 22.15392578594873\n2026-04-08: 21.93215091030927\n2026-04-07: 19.403396695032193\n2026-04-06: 20.09196359369195\n\n\nATR: Averages true range to measure volatility. Usage: Set stop-loss levels and adjust position sizes based on current market volatility. Tips: It's a reactive measure, so use it as part of a broader risk management strategy.",
+            "full_length": 1447,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-a60e413b01916658"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_98ab876e",
+          "statement": "META closed at $603.92 on 2026-05-05, below the 200 SMA of $675.28 and the 50 SMA of $627.53.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_f3f0dcc4",
+            "ev_tool_a733bb6e",
+            "ev_tool_fcffa9d2"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_670b838e",
+          "statement": "The 50 SMA at $627.53 is below the 200 SMA at $675.28 on 2026-05-05, forming a death cross configuration.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_fcffa9d2",
+            "ev_tool_a733bb6e"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_6bddd0eb",
+          "statement": "MACD is $0.12 on 2026-05-05, effectively at the zero line after falling from a positive April peak.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_2eb12204"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_d40df671",
+          "statement": "MACD histogram is -$8.19 on 2026-05-05, indicating negative and expanding bearish momentum.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_01a3fa3c"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_9fea6905",
+          "statement": "RSI is 39.91 on 2026-05-05, below 40 and approaching but not yet below the 30 oversold threshold.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_a7dcbb8d"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_1de10cfe",
+          "statement": "Price is $12.28 above the Bollinger lower band of $591.64 and below the middle band of $649.31 on 2026-05-05.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_f3f0dcc4",
+            "ev_tool_0689369b",
+            "ev_tool_b53f817b"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_ab25a19b",
+          "statement": "ATR is $19.74 on 2026-05-05, representing elevated daily volatility of about 3.3% of price.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_df9ac21f",
+            "ev_tool_f3f0dcc4"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_15fe98c1",
+          "statement": "April 30, 2026 volume of 52.77M shares on an -8.6% drop indicates a distribution day.",
+          "confidence": 0.8,
+          "evidence_ids": [
+            "ev_tool_f3f0dcc4"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "META",
+          "dimension": "trend",
+          "framework": "technical",
+          "direction": "bearish",
+          "strength": 0.8,
+          "claim_ids": [
+            "cl_98ab876e",
+            "cl_670b838e"
+          ],
+          "provenance": "aggregated from 2 technical claims"
+        },
+        {
+          "ticker": "META",
+          "dimension": "momentum",
+          "framework": "technical",
+          "direction": "bearish",
+          "strength": 0.85,
+          "claim_ids": [
+            "cl_6bddd0eb",
+            "cl_d40df671"
+          ],
+          "provenance": "aggregated from 2 technical claims"
+        },
+        {
+          "ticker": "META",
+          "dimension": "volatility",
+          "framework": "technical",
+          "direction": "neutral",
+          "strength": 0.6,
+          "claim_ids": [
+            "cl_1de10cfe",
+            "cl_ab25a19b"
+          ],
+          "provenance": "aggregated from 2 technical claims"
+        }
+      ],
+      "narrative": "\n\n# META (Meta Platforms) — Technical Analysis Report\n**As of: 2026-05-05 (last trading day) | Analysis Date: 2026-05-06**\n\n---\n\n## Executive Summary\n\nMETA is in a **sharp corrective phase** following a powerful ~32% rally from the March 27, 2026 low of $519.37 to the April 17, 2026 high of $687.37. The stock has since retraced approximately **12%** in just two weeks, closing at **$603.92** on May 5. The technical picture is mixed: momentum indicators have turned decisively bearish, but price is approaching oversold territory near the Bollinger lower band, creating a potential mean-reversion setup. The critical question is whether this is a healthy pullback within a larger uptrend or the early stage of a new downtrend.\n\n---\n\n## 1. Trend Structure: Death Cross Configuration (Bearish)\n\n### 200 SMA: $675.28 (Declining)\n- Price ($603.92) is **10.6% below** the 200 SMA — a significant deviation that signals the long-term trend has broken down.\n- The 200 SMA itself is in a **steady decline**, having fallen from $682.19 (Apr 6) to $675.28 (May 5), a drop of ~$6.91 over one month. This confirms the long-term trend is now pointing lower.\n- The 200 SMA acts as a **major resistance ceiling** at ~$675. Any rebound that fails to reclaim this level would confirm the bearish structure.\n\n### 50 SMA: $627.53 (Declining)\n- Price is **3.8% below** the 50 SMA, which has also been declining from $636.66 (Apr 6) to $627.53 (May 5).\n- **Critical observation:** The 50 SMA ($627.53) is now **below** the 200 SMA ($675.28). This is a **death cross configuration**, one of the most significant bearish trend signals in technical analysis. It indicates that the medium-term trend has broken below the long-term trend.\n- The 50 SMA at ~$627.50 serves as the **first resistance level** for any bounce. A close above this level would be needed to neutralize the death cross signal.\n\n**Trend Verdict:** Both moving averages are declining, price is below both, and the 50/200 relationship is inverted. The trend structure is **bearish** on both medium and long timeframes.\n\n---\n\n## 2. Momentum: Sharp Reversal from Bullish to Bearish\n\n### MACD: $0.12 (Crossed Below Zero)\n- The MACD line tells a dramatic story. It surged from **-21.74** (Apr 6) to a peak of **+17.61** (Apr 27) during the April rally — a swing of nearly 40 points.\n- Since the April 27 peak, MACD has collapsed to **$0.12** (May 5), effectively **crossing below the zero line**. This is a critical bearish signal: momentum has shifted from bullish to bearish.\n- The MACD line is now barely positive, meaning any further downside will push it firmly into negative territory, confirming a full momentum reversal.\n\n### MACD Histogram: -$8.19 (Deeply Negative, Expanding)\n- The histogram provides the clearest picture of momentum decay:\n  - **Apr 17:** +14.21 (peak bullish momentum)\n  - **Apr 27:** +5.23 (momentum fading)\n  - **Apr 29:** +2.57 (approaching zero)\n  - **Apr 30:** -2.16 (bearish crossover)\n  - **May 5:** -8.19 (bearish momentum accelerating)\n- The histogram has been **negative and expanding** for 4 consecutive trading days, indicating that bearish momentum is not just present but **accelerating**. This is a warning that the pullback may not be over.\n- The rate of histogram decline (from +14.2 to -8.2 in ~14 trading days) is unusually fast, reflecting the violent nature of the April 30 selloff.\n\n**Momentum Verdict:** Momentum has undergone a complete reversal. The MACD zero-line cross and expanding negative histogram are **bearish signals** that suggest downside pressure may continue in the near term.\n\n---\n\n## 3. Overbought/Oversold: Approaching Oversold Territory\n\n### RSI: 39.91 (Approaching Oversold)\n- RSI has fallen from **69.82** (Apr 17, near overbought) to **39.91** (May 5) — a 30-point drop in two weeks.\n- RSI is now **just above the 40 level**, approaching the traditional oversold threshold of 30. It has not yet reached 30, so the stock is not yet in classic oversold territory, but it is in the \"caution zone.\"\n- The speed of the RSI decline (from ~70 to ~40 in 14 sessions) is notable and reflects the aggressive nature of the selloff.\n- **Key watch level:** If RSI drops below 30, it would signal a potential oversold bounce. If it stabilizes in the 35-40 range and begins to turn up, it could indicate a basing pattern.\n- **Divergence check:** No clear bullish divergence is visible yet. RSI made a lower low (39.91) while price also made a lower low ($603.92 vs. $610.86 on Apr 30), so price and RSI are moving in tandem — no divergence signal.\n\n**RSI Verdict:** RSI is in the **lower neutral zone** (40-50 range is neutral; below 40 is bearish-leaning). It is not yet oversold, but a bounce from this level is possible if selling pressure exhausts.\n\n---\n\n## 4. Volatility & Support/Resistance: Bollinger Bands\n\n### Bollinger Middle (20 SMA): $649.31\n- Price ($603.92) is **$45.39 below** the middle band, a significant deviation that indicates strong bearish pressure.\n- The middle band has been rising (from $597.57 on Apr 6 to $649.31 on May 5), reflecting the April rally. Price falling this far below a rising middle band is a sign of a **breakdown** from the recent uptrend.\n\n### Bollinger Lower Band: $591.64\n- Price ($603.92) is only **$12.28 above** the lower band — a very tight margin.\n- The lower band has been rising (from $523.50 on Apr 6 to $591.64 on May 5), which is a positive sign: it means the volatility envelope is still expanding upward, not collapsing.\n- **Key support zone:** The $591-592 area (Bollinger lower band) is the **immediate support level**. A close below this level would signal a potential \"band walk\" (price riding the lower band in a strong downtrend) or a breakout to new lows.\n- **Mean reversion potential:** In range-bound markets, price touching the lower band often triggers a bounce toward the middle band (~$649). However, in strong downtrends, price can \"ride\" the lower band for extended periods.\n\n**Bollinger Verdict:** Price is **pressing against the lower band**, creating a potential mean-reversion setup. However, the rising lower band and the bearish trend context mean this support could break. The $591-592 zone is the **critical level to watch**.\n\n---\n\n## 5. Volatility: Elevated ATR\n\n### ATR: $19.74 (~3.3% of price)\n- ATR has been in the **$18-22 range** throughout April, indicating persistently elevated volatility.\n- The current ATR of $19.74 represents approximately **3.3% daily volatility**, which is high for a large-cap stock.\n- ATR peaked at ~$22.15 (Apr 9) during the initial post-rally volatility, dipped to ~$17.85 (Apr 29), and has since stabilized around $19-20.\n- **Practical implication:** With ATR at ~$19.74, a typical daily range is about $20. This means:\n  - Stop-losses should be set at least **1.5-2x ATR** (~$30-40) below entry to avoid being stopped out by normal volatility.\n  - Position sizes should be **reduced** compared to lower-volatility environments to account for the wider daily swings.\n  - The elevated ATR also means that any breakout (up or down) is more likely to be significant rather than a false signal.\n\n**ATR Verdict:** Volatility is **elevated but stabilizing**. Traders should use wider stops and smaller position sizes. The ATR level supports the view that this is a high-volatility corrective phase, not a calm consolidation.\n\n---\n\n## 6. Volume Analysis: Distribution Signal\n\nWhile not a standalone indicator in our selection, the volume data from the price history is critical context:\n\n- **Apr 30:** 52.77M shares traded (vs. ~10-15M average) on an **-8.6% drop** ($667.97 → $610.86). This is a **massive distribution day** — institutional selling on heavy volume.\n- **Mar 26:** 35.78M shares on a -7.9% drop (earlier in the cycle).\n- **Apr 8:** 32.04M shares on a +6.5% rally (accumulation).\n- The Apr 30 volume spike on a down day is a **red flag** for distribution. It suggests that large players were selling into the April rally, and the subsequent decline may have institutional participation.\n\n---\n\n## 7. Synthesis: Bullish vs. Bearish Factors\n\n| Factor | Signal | Weight |\n|--------|--------|--------|\n| Price below 200 SMA | Bearish | High |\n| 50 SMA below 200 SMA (death cross) | Bearish | High |\n| MACD below zero | Bearish | High |\n| MACD histogram negative & expanding | Bearish | Medium |\n| RSI approaching oversold (39.9) | Neutral/Bullish (bounce potential) | Medium |\n| Price near Bollinger lower band | Neutral/Bullish (mean reversion) | Medium |\n| Massive volume on Apr 30 selloff | Bearish (distribution) | High |\n| ATR elevated (~3.3%) | Neutral (risk management) | Low |\n| April rally was strong and volume-backed | Bullish (underlying strength) | Medium |\n\n**Net Assessment:** The balance of evidence leans **bearish in the short term** (momentum, trend, and volume all point down), but **oversold conditions** (RSI near 40, price near lower Bollinger band) create a **potential for a technical bounce** in the near term. The key question is whether the bounce (if it occurs) can reclaim the 50 SMA (~$627) and the 200 SMA (~$675).\n\n---\n\n## 8. Actionable Insights\n\n1. **Immediate Support:** $591-592 (Bollinger lower band). A close below this level opens the door to the March low of $519.37.\n2. **First Resistance:** $627-628 (50 SMA). A bounce that fails here would confirm the bearish structure.\n3. **Major Resistance:** $675 (200 SMA). Reclaiming this level would be required to neutralize the death cross and suggest the uptrend is intact.\n4. **Momentum Trigger:** Watch for the MACD histogram to stop expanding negatively and begin contracting. This would be the first sign of momentum exhaustion.\n5. **RSI Trigger:** If RSI drops below 30 and then crosses back above 30, it would signal a classic oversold bounce setup.\n6. **Volume Confirmation:** Any bounce should be accompanied by declining volume (selling exhaustion). A bounce on heavy volume would be less reliable.\n7. **Risk Management:** With ATR at ~$19.74, use stop-losses of at least $30-40 below entry. Position sizes should be reduced by 30-50% compared to normal-volatility environments.\n8. **Key Date to Watch:** The next earnings report (typically late April/early May for META) could be a catalyst. The Apr 30 selloff may have been earnings-related.\n\n---\n\n## Key Indicators Summary Table\n\n| Indicator | Value (May 5, 2026) | Signal | Interpretation |\n|-----------|---------------------|--------|----------------|\n| **Close** | $603.92 | — | Last traded price |\n| **200 SMA** | $675.28 | 🔴 Bearish | Price 10.6% below; SMA declining |\n| **50 SMA** | $627.53 | 🔴 Bearish | Price 3.8% below; below 200 SMA (death cross) |\n| **MACD** | $0.12 | 🔴 Bearish | Crossed below zero; momentum reversed |\n| **MACD Histogram** | -$8.19 | 🔴 Bearish | Negative & expanding; bearish momentum accelerating |\n| **RSI** | 39.91 | 🟡 Neutral | Approaching oversold; not yet at 30 |\n| **Bollinger Middle** | $649.31 | 🔴 Bearish | Price $45 below middle band |\n| **Bollinger Lower** | $591.64 | 🟡 Neutral | Price $12 above; potential support |\n| **ATR** | $19.74 | ⚪ Elevated | ~3.3% daily volatility; widen stops |\n\n| Price Level | Type | Significance |\n|-------------|------|--------------|\n| $519.37 | Support | March 27, 2026 low (cycle bottom) |\n| $591-592 | Support | Bollinger lower band (immediate) |\n| $603.92 | Current | Last close (May 5, 2026) |\n| $627-628 | Resistance | 50 SMA (first resistance) |\n| $649 | Resistance | Bollinger middle band |\n| $675 | Resistance | 200 SMA (major resistance) |\n| $687.37 | Resistance | April 17, 2026 high (cycle top) |",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    },
+    "sentiment": {
+      "agent_id": "social_analyst",
+      "ticker": "META",
+      "end_date": "2026-05-06",
+      "evidence": [
+        {
+          "id": "ev_tool_f963ed47",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-03T03:47:08.078561Z",
+          "content": {
+            "text": "[DATA_UNAVAILABLE] role=company news for META reason=all sources empty or failed in [2026-04-29, 2026-05-06]; failed=['finnhub', 'gnews']\n\nINSTRUCTION: Do NOT fabricate data. Do NOT write speculative analysis. Do NOT add tables or hypothetical scenarios. Respond with a report under 200 words that:\n  1. Starts with the exact marker `INSUFFICIENT_DATA: <short reason>`\n  2. Explains which data is missing\n  3. Stops.",
+            "full_length": 416,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-8f6a6f3ddf5c16e0"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_22f0da2a",
+          "statement": "Finnhub and GNews returned empty or failed results for META company news from 2026-04-29 to 2026-05-06.",
+          "confidence": 1.0,
+          "evidence_ids": [
+            "ev_tool_f963ed47"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_82e25ba1",
+          "statement": "No META company-specific headlines, articles, or event summaries were retrievable for the analysis window.",
+          "confidence": 1.0,
+          "evidence_ids": [
+            "ev_tool_f963ed47"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_815f675c",
+          "statement": "No public sentiment, social posts, or daily sentiment readings were available for META during the analysis window.",
+          "confidence": 1.0,
+          "evidence_ids": [
+            "ev_tool_f963ed47"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_91e3d59d",
+          "statement": "Corroborating source counts and credibility tiers for META news events are unavailable because no events were returned.",
+          "confidence": 1.0,
+          "evidence_ids": [
+            "ev_tool_f963ed47"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_ae102c5f",
+          "statement": "The report cannot responsibly draw conclusions, forecasts, or trading implications for META from the available dataset.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_f963ed47"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "META",
+          "dimension": "data_availability",
+          "framework": "sentiment",
+          "direction": "neutral",
+          "strength": 0.2,
+          "claim_ids": [
+            "cl_22f0da2a",
+            "cl_82e25ba1",
+            "cl_815f675c"
+          ],
+          "provenance": "aggregated from data-availability claims"
+        },
+        {
+          "ticker": "META",
+          "dimension": "sentiment",
+          "framework": "sentiment",
+          "direction": "neutral",
+          "strength": 0.1,
+          "claim_ids": [
+            "cl_815f675c",
+            "cl_ae102c5f"
+          ],
+          "provenance": "aggregated from missing sentiment and unsupported conclusion claims"
+        }
+      ],
+      "narrative": "\n\nINSUFFICIENT_DATA: All news sources (Finnhub, GNews) returned empty or failed for META in the window 2026-04-29 to 2026-05-06.\n\n## Missing Data\n\n- **Company-specific news**: No headlines, articles, or event summaries were retrievable from any provider for META over the past week.\n- **Social media / sentiment data**: No public sentiment, social posts, or daily sentiment readings were available to analyze.\n- **Corroborating source counts and credibility tiers**: Unavailable, as no events were returned.\n\n## Why This Matters\n\nWithout news or sentiment data, I cannot assess:\n- Recent corporate developments (earnings, product launches, regulatory actions, leadership changes)\n- Day-by-day shifts in public or retail investor sentiment\n- Event-driven catalysts or risks relevant to traders and investors\n\nAny analysis produced now would be speculative and unsupported by evidence, which would corrupt downstream decision-making.\n\n## Recommendation\n\nRe-run the analysis once news providers (Finnhub, GNews, Alpha Vantage) return usable data for META, or verify the ticker and date window with the data team. No conclusions, forecasts, or trading implications can be responsibly drawn from this dataset.",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    },
+    "news": {
+      "agent_id": "news_analyst",
+      "ticker": "META",
+      "end_date": "2026-05-06",
+      "evidence": [
+        {
+          "id": "ev_tool_d1c74d9e",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-03T03:48:39.253981Z",
+          "content": {
+            "text": "[DATA_UNAVAILABLE] role=company news for META reason=all sources empty or failed in [2026-04-29, 2026-05-06]; failed=['finnhub']\n\nINSTRUCTION: Do NOT fabricate data. Do NOT write speculative analysis. Do NOT add tables or hypothetical scenarios. Respond with a report under 200 words that:\n  1. Starts with the exact marker `INSUFFICIENT_DATA: <short reason>`\n  2. Explains which data is missing\n  3. Stops.",
+            "full_length": 407,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-84381455af6c5f96"
+        },
+        {
+          "id": "ev_tool_4e051fa8",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-03T03:48:39.254028Z",
+          "content": {
+            "text": "[DATA_UNAVAILABLE] role=global news for 2026-05-06 reason=all sources empty or failed; failed=[]\n\nINSTRUCTION: Do NOT fabricate data. Do NOT write speculative analysis. Do NOT add tables or hypothetical scenarios. Respond with a report under 200 words that:\n  1. Starts with the exact marker `INSUFFICIENT_DATA: <short reason>`\n  2. Explains which data is missing\n  3. Stops.",
+            "full_length": 375,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-956c106036c617f7"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_d5ff6c40",
+          "statement": "META company news for 2026-04-29 through 2026-05-06 is unavailable because all available news sources returned empty or failed.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_d1c74d9e"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_a3916f56",
+          "statement": "Finnhub explicitly failed as a source for META company news in the 2026-04-29 to 2026-05-06 window.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_d1c74d9e"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_818f8c78",
+          "statement": "No META company-specific headlines, earnings signals, product announcements, or regulatory developments are available in the provided evidence.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_d1c74d9e"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_78f7c6e9",
+          "statement": "Global macro news for the seven-day lookback ending 2026-05-06 is unavailable because all available news sources returned empty.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_4e051fa8"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_bd2e3744",
+          "statement": "No Fed policy, inflation, geopolitical, or sector-wide macro context is available in the provided evidence.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_4e051fa8"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_9a77b317",
+          "statement": "The report provides no analysis, tables, or scenarios because the available news evidence is insufficient.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_d1c74d9e",
+            "ev_tool_4e051fa8"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "META",
+          "dimension": "data_availability",
+          "framework": "news",
+          "direction": "neutral",
+          "strength": 0.9,
+          "claim_ids": [
+            "cl_d5ff6c40",
+            "cl_78f7c6e9",
+            "cl_9a77b317"
+          ],
+          "provenance": "Aggregated from claims that company and macro news feeds are unavailable."
+        },
+        {
+          "ticker": "META",
+          "dimension": "catalyst",
+          "framework": "news",
+          "direction": "neutral",
+          "strength": 0.85,
+          "claim_ids": [
+            "cl_a3916f56",
+            "cl_818f8c78",
+            "cl_bd2e3744"
+          ],
+          "provenance": "Aggregated from claims that META-specific and macro catalyst evidence is missing."
+        }
+      ],
+      "narrative": "\n\nINSUFFICIENT_DATA: All news sources returned empty or failed for both META company news and global macro news.\n\n**Missing data:**\n- **META company news (2026-04-29 to 2026-05-06):** All sources (Finnhub, Alpha Vantage, GNews) returned no results; Finnhub explicitly failed. No headlines, earnings signals, product announcements, or regulatory developments are available.\n- **Global/macro news (7-day lookback from 2026-05-06):** All sources returned empty. No Fed policy, inflation, geopolitical, or sector-wide context is available.\n\n**Why it matters:**\nWithout company-specific news, there is no basis to assess META's current catalysts (earnings, AI capex, ad revenue trends, regulatory risk). Without macro news, the broader rate, inflation, and risk-appetite backdrop that drives mega-cap tech valuations cannot be evaluated. Any trading conclusion drawn now would be speculative and unsupported by evidence.\n\nPer protocol, no analysis, tables, or scenarios are provided. Downstream analysis should be retried once news feeds are restored.",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    },
+    "fundamentals": {
+      "agent_id": "fundamentals_analyst",
+      "ticker": "META",
+      "end_date": "2026-05-06",
+      "evidence": [
+        {
+          "id": "ev_tool_ad36b423",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-03T03:52:52.545101Z",
+          "content": {
+            "text": "# Company Fundamentals for META\n# Data retrieved on: 2026-12-03 11:49:44\n\nName: Meta Platforms, Inc.\nSector: Communication Services\nIndustry: Internet Content & Information\nMarket Cap: 1652098596864\nPE Ratio (TTM): 22.050495\nForward PE: 18.116247\nPEG Ratio: 1.35\nPrice to Book: 6.064729\nEPS (TTM): 29.31\nForward EPS: 35.67516\nDividend Yield: 0.32\nBeta: 1.279\n52 Week High: 779.82\n52 Week Low: 520.26\n50 Day Average: 668.8386\n200 Day Average: 627.2922\nRevenue (TTM): 241605001216\nGross Profit: 195782000640\nEBITDA: 116190003200\nNet Income: 75249000448\nProfit Margin: 0.31145\nOperating Margin: 0.37777\nReturn on Equity: 0.32264\nReturn on Assets: 0.14577\nDebt to Equity: 42.161\nCurrent Ratio: 1.903\nBook Value: 106.567\nFree Cash Flow: 16848499712",
+            "full_length": 743,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-b9b762c11d91f92e"
+        },
+        {
+          "id": "ev_tool_2f7dd987",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-03T03:52:52.545172Z",
+          "content": {
+            "text": "# Balance Sheet data for META (quarterly)\n# Data retrieved on: 2026-12-03 11:49:45\n\n,2026-03-31,2025-12-31,2025-09-30\nOrdinary Shares Number,2538377716.0,2529638328.0,2521178995.0\nShare Issued,2538377716.0,2529638328.0,2521178995.0\nNet Debt,35322000000.0,22871000000.0,18647000000.0\nTotal Debt,86769000000.0,83897000000.0,51060000000.0\nTangible Book Value,218933000000.0,189017000000.0,172908000000.0\nInvested Capital,302429000000.0,275987000000.0,222900000000.0\nWorking Capital,63012000000.0,66886000000.0,36160000000.0\nNet Tangible Assets,218933000000.0,189017000000.0,172908000000.0\nCapital Lease Obligations,28021000000.0,25153000000.0,22226000000.0\nCommon Stock Equity,243681000000.0,217243000000.0,194066000000.0\nTotal Capitalization,302429000000.0,275987000000.0,222900000000.0\nTotal Equity Gross Minority Interest,243681000000.0,217243000000.0,194066000000.0\nStockholders Equity,243681000000.0,217243000000.0,194066000000.0\nGains Losses Not Affecting Retained Earnings,-303000000.0,271000000.0,159000000.0\nOther Equity Adjustments,-303000000.0,271000000.0,159000000.0\nRetained Earnings,144647000000.0,121179000000.0,101577000000.0\nAdditional Paid In Capital,99337000000.0,95793000000.0,92330000000.0\nCapital Stock,0.0,0.0,0.0\nCommon Stock,0.0,0.0,0.0\nTotal Liabilities Net Minority Interest,151569000000.0,148778000000.0,109778000000.0\nTotal Non Current Liabilities Net Minority Interest,104816000000.0,106942000000.0,72820000000.0\nOther Non Current Liabilities,3612000000.0,4253000000.0,12135000000.0\nNon Current Accrued Expenses,,,\nTradeand Other Payables Non Current,16849000000.0,21005000000.0,11738000000.0\nLong Term Debt And Capital Lease Obligation,84355000000.0,81684000000.0,48947000000.0\nLong Term Capital Lease Obligation,25607000000.0,22940000000.0,20113000000.0\nLong Term Debt,58748000000.0,58744000000.0,28834000000.0\nCurrent Liabilities,46753000000.0,41836000000.0,36958000000.0\nOther Current Liabilities,,10387000000.0,\nCurrent Debt And Capital Lease Obligation,2414000000.0,2213000000.0,2113000000.0\nCurrent Capital Lease Obligation,2414000000.0,2213000000.0,2113000000.0\nCurrent Debt,,,\nOther Current Borrowings,,,\nPensionand Other Post Retirement Benefit Plans Current,,7151000000.0,\nPayables And Accrued Expenses,44339000000.0,22085000000.0,34845000000.0\nCurrent Accrued Expenses,31013000000.0,11269000000.0,27047000000.0\nPayables,13326000000.0,10816000000.0,7798000000.0\nTotal Tax Payable,,1922000000.0,\nAccounts Payable,13326000000.0,8894000000.0,7798000000.0\nTotal Assets,395250000000.0,366021000000.0,303844000000.0\nTotal Non Current Assets,285485000000.0,257299000000.0,230726000000.0\nOther Non Current Assets,14283000000.0,4745000000.0,6852000000.0\nInvestments And Advances,28410000000.0,27524000000.0,25074000000.0\nInvestmentin Financial Assets,28410000000.0,27524000000.0,25074000000.0\nAvailable For Sale Securities,28410000000.0,27524000000.0,25074000000.0\nGoodwill And Other Intangible Assets,24748000000.0,28226000000.0,21158000000.0\nOther Intangible Assets,,3692000000.0,\nGoodwill,24748000000.0,24534000000.0,21158000000.0\nNet PPE,218044000000.0,196804000000.0,177642000000.0\nAccumulated Depreciation,-61491000000.0,-57326000000.0,-53499000000.0\nGross PPE,279535000000.0,254130000000.0,231141000000.0\nLeases,8209000000.0,8346000000.0,8233000000.0\nConstruction In Progress,61017000000.0,50521000000.0,44015000000.0\nOther Properties,147796000000.0,136008000000.0,125331000000.0\nBuildings And Improvements,58836000000.0,55568000000.0,50753000000.0\nLand And Improvements,3677000000.0,3687000000.0,2809000000.0\nProperties,0.0,0.0,0.0\nCurrent Assets,109765000000.0,108722000000.0,73118000000.0\nOther Current Assets,11115000000.0,7361000000.0,11373000000.0\nReceivables,17470000000.0,19769000000.0,17297000000.0\nAccounts Receivable,17470000000.0,19769000000.0,17297000000.0\nCash Cash Equivalents And Short Term Investments,81180000000.0,81592000000.0,44448000000.0\nOther Short Term Investments,57754000000.0,45719000000.0,34261000000.0\nCash And Cash Equivalents,23426000000.0,35873000000.0,10187000000.0\nCash Equivalents,19280000000.0,31482000000.0,6023000000.0\nCash Financial,4146000000.0,4391000000.0,4164000000.0\n",
+            "full_length": 4148,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-b28e2128e5424641"
+        },
+        {
+          "id": "ev_tool_2daaf63d",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-03T03:52:52.545210Z",
+          "content": {
+            "text": "# Cash Flow data for META (quarterly)\n# Data retrieved on: 2026-12-03 11:49:45\n\n,2026-03-31,2025-12-31,2025-09-30\nFree Cash Flow,13229000000.0,14831000000.0,11170000000.0\nRepurchase Of Capital Stock,0.0,0.0,-3327000000.0\nRepayment Of Debt,-843000000.0,-754000000.0,-545000000.0\nIssuance Of Debt,,29906000000.0,0.0\nCapital Expenditure,-18997000000.0,-21383000000.0,-18829000000.0\nInterest Paid Supplemental Data,284000000.0,93000000.0,125000000.0\nIncome Tax Paid Supplemental Data,541000000.0,1285000000.0,749000000.0\nEnd Cash Position,31102000000.0,39100000000.0,11941000000.0\nBeginning Cash Position,39100000000.0,11941000000.0,13828000000.0\nEffect Of Exchange Rate Changes,7000000.0,-17000000.0,9000000.0\nChanges In Cash,-8005000000.0,27176000000.0,-1896000000.0\nFinancing Cash Flow,-6553000000.0,25149000000.0,-10047000000.0\nCash Flow From Continuing Financing Activities,-6553000000.0,25149000000.0,-10047000000.0\nNet Other Financing Charges,-4364000000.0,-2665000000.0,-4845000000.0\nCash Dividends Paid,-1346000000.0,-1338000000.0,-1330000000.0\nCommon Stock Dividend Paid,-1346000000.0,-1338000000.0,-1330000000.0\nNet Common Stock Issuance,0.0,0.0,-3327000000.0\nCommon Stock Payments,0.0,0.0,-3327000000.0\nNet Issuance Payments Of Debt,-843000000.0,29152000000.0,-545000000.0\nNet Long Term Debt Issuance,-843000000.0,29152000000.0,-545000000.0\nLong Term Debt Payments,-843000000.0,-754000000.0,-545000000.0\nLong Term Debt Issuance,,29906000000.0,0.0\nInvesting Cash Flow,-33678000000.0,-34187000000.0,-21848000000.0\nCash Flow From Continuing Investing Activities,-33678000000.0,-34187000000.0,-21848000000.0\nNet Other Investing Changes,37000000.0,-405000000.0,-1084000000.0\nNet Investment Purchase And Sale,-14346000000.0,-11537000000.0,-1182000000.0\nSale Of Investment,19176000000.0,3113000000.0,4704000000.0\nPurchase Of Investment,-33522000000.0,-14650000000.0,-5886000000.0\nNet Business Purchase And Sale,-372000000.0,-862000000.0,-753000000.0\nPurchase Of Business,-372000000.0,-3416000000.0,-753000000.0\nNet PPE Purchase And Sale,-18997000000.0,-21383000000.0,-18829000000.0\nPurchase Of PPE,-18997000000.0,-21383000000.0,-18829000000.0\nOperating Cash Flow,32226000000.0,36214000000.0,29999000000.0\nCash Flow From Continuing Operating Activities,32226000000.0,36214000000.0,29999000000.0\nChange In Working Capital,-7759000000.0,1664000000.0,-2151000000.0\nChange In Other Current Liabilities,-5173000000.0,-431000000.0,-736000000.0\nChange In Other Current Assets,-1082000000.0,-272000000.0,33000000.0\nChange In Payables And Accrued Expense,-1208000000.0,4583000000.0,392000000.0\nChange In Accrued Expense,-271000000.0,3960000000.0,455000000.0\nChange In Payable,-937000000.0,623000000.0,-63000000.0\nChange In Account Payable,-937000000.0,623000000.0,-63000000.0\nChange In Prepaid Assets,-2424000000.0,259000000.0,-1034000000.0\nChange In Receivables,2128000000.0,-2475000000.0,-806000000.0\nChanges In Account Receivables,2128000000.0,-2475000000.0,-806000000.0\nOther Non Cash Items,-17000000.0,37000000.0,17000000.0\nStock Based Compensation,6032000000.0,5890000000.0,5556000000.0\nUnrealized Gain Loss On Investment Securities,1075000000.0,-590000000.0,-962000000.0\nDeferred Tax,123000000.0,1034000000.0,19867000000.0\nDeferred Income Tax,123000000.0,1034000000.0,19867000000.0\nDepreciation Amortization Depletion,5999000000.0,5411000000.0,4963000000.0\nDepreciation And Amortization,5999000000.0,5411000000.0,4963000000.0\nNet Income From Continuing Operations,26773000000.0,22768000000.0,2709000000.0\n",
+            "full_length": 3503,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-9561f3f251c3dae3"
+        },
+        {
+          "id": "ev_tool_236d87d2",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-03T03:52:52.545241Z",
+          "content": {
+            "text": "# Income Statement data for META (quarterly)\n# Data retrieved on: 2026-12-03 11:49:45\n\n,2026-03-31,2025-12-31,2025-09-30,2025-06-30,2025-03-31\nTax Effect Of Unusual Items,-520800000.0,-12035497.357419,254677200.0,,\nTax Rate For Calcs,0.4,0.101996,0.2557,,\nNormalized EBITDA,29615000000.0,31339000000.0,25857000000.0,,\nTotal Unusual Items,-1302000000.0,-118000000.0,996000000.0,,\nTotal Unusual Items Excluding Goodwill,-1302000000.0,-118000000.0,996000000.0,,\nNet Income From Continuing Operation Net Minority Interest,26773000000.0,22768000000.0,2709000000.0,,\nReconciled Depreciation,5999000000.0,5411000000.0,4963000000.0,,\nReconciled Cost Of Revenue,10218000000.0,10906000000.0,9206000000.0,,\nEBITDA,28313000000.0,31221000000.0,26853000000.0,,\nEBIT,22314000000.0,25810000000.0,21890000000.0,,\nNet Interest Income,182000000.0,169000000.0,132000000.0,,\nInterest Expense,562000000.0,456000000.0,227000000.0,,\nInterest Income,744000000.0,625000000.0,359000000.0,,\nNormalized Income,27554200000.0,22873964502.642582,1967677200.0,,\nNet Income From Continuing And Discontinued Operation,26773000000.0,22768000000.0,2709000000.0,,\nTotal Expenses,33439000000.0,35148000000.0,30707000000.0,,\nTotal Operating Income As Reported,22872000000.0,24745000000.0,20535000000.0,,\nDiluted NI Availto Com Stockholders,26773000000.0,22768000000.0,2709000000.0,,\nNet Income Common Stockholders,26773000000.0,22768000000.0,2709000000.0,,\nNet Income,26773000000.0,22768000000.0,2709000000.0,,\nNet Income Including Noncontrolling Interests,26773000000.0,22768000000.0,2709000000.0,,\nNet Income Continuous Operations,26773000000.0,22768000000.0,2709000000.0,,\nTax Provision,-5021000000.0,2586000000.0,18954000000.0,,\nPretax Income,21752000000.0,25354000000.0,21663000000.0,,\nOther Income Expense,-1302000000.0,440000000.0,996000000.0,,\nOther Non Operating Income Expenses,,558000000.0,954000000.0,-343000000.0,177000000.0\nGain On Sale Of Security,-1302000000.0,-118000000.0,996000000.0,,\nNet Non Operating Interest Income Expense,182000000.0,169000000.0,132000000.0,,\nTotal Other Finance Cost,,-558000000.0,-954000000.0,343000000.0,-177000000.0\nInterest Expense Non Operating,562000000.0,456000000.0,227000000.0,,\nInterest Income Non Operating,744000000.0,625000000.0,359000000.0,,\nOperating Income,22872000000.0,24745000000.0,20535000000.0,,\nOperating Expense,23221000000.0,24242000000.0,21501000000.0,,\nResearch And Development,17699000000.0,17135000000.0,15144000000.0,,\nSelling General And Administration,5522000000.0,7107000000.0,6357000000.0,,\nSelling And Marketing Expense,2908000000.0,3410000000.0,2845000000.0,,\nGeneral And Administrative Expense,2614000000.0,3697000000.0,3512000000.0,,\nOther Gand A,2614000000.0,3697000000.0,3512000000.0,,\nGross Profit,46093000000.0,48987000000.0,42036000000.0,,\nCost Of Revenue,10218000000.0,10906000000.0,9206000000.0,,\nTotal Revenue,56311000000.0,59893000000.0,51242000000.0,,\nOperating Revenue,55426000000.0,59093000000.0,50552000000.0,,\n",
+            "full_length": 2963,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-89b5a7778bc9ad61"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_51c93d61",
+          "statement": "META generated $56.31B revenue in Q1 2026 with an 81.9% gross margin and 40.6% operating margin, indicating high profitability.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_236d87d2"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_d96b5845",
+          "statement": "META's Q1 2026 reported net income of $26.77B was inflated by a one-time $5.02B tax benefit, so normalized operating metrics are more representative of earnings.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_236d87d2"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_2b42014d",
+          "statement": "META's Q1 2026 balance sheet showed total debt of $86.77B and net debt of $35.32B, up sharply from Q3 2025, reflecting increased leverage.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_2f7dd987"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_3858a485",
+          "statement": "META's Q1 2026 operating cash flow was $32.23B, capital expenditure was $19.00B, and free cash flow was $13.23B, showing strong cash generation but compressed FCF.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_2daaf63d"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_f36f099f",
+          "statement": "META's Q1 2026 net PPE of $218.04B and construction in progress of $61.02B indicate a large AI/data-center buildout that will increase future depreciation and capex pressure.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_2f7dd987"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_dc74fe43",
+          "statement": "META had a market capitalization of approximately $1.652 trillion and about 2.538 billion shares outstanding.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_ad36b423"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "META",
+          "dimension": "profitability",
+          "framework": "fundamental",
+          "direction": "bullish",
+          "strength": 0.75,
+          "claim_ids": [
+            "cl_51c93d61",
+            "cl_3858a485"
+          ],
+          "provenance": "aggregated from profitability and cash-flow claims"
+        },
+        {
+          "ticker": "META",
+          "dimension": "balance_sheet",
+          "framework": "fundamental",
+          "direction": "bearish",
+          "strength": 0.65,
+          "claim_ids": [
+            "cl_2b42014d",
+            "cl_f36f099f"
+          ],
+          "provenance": "aggregated from leverage and capex-buildout claims"
+        }
+      ],
+      "narrative": "\n\n# META (Meta Platforms, Inc.) — Fundamental Analysis Report\n**Report Date:** 2026-05-06 | **Most Recent Quarter:** Q1 2026 (ended 2026-03-31)\n\n---\n\n## 1. Company Profile\n\n| Attribute | Detail |\n|---|---|\n| **Ticker** | META |\n| **Sector** | Communication Services |\n| **Industry** | Internet Content & Information |\n| **Market Capitalization** | **$1.652 Trillion** |\n| **Shares Outstanding** | ~2.538 Billion |\n| **Beta** | 1.279 |\n| **52-Week Range** | $520.26 – $779.82 |\n| **50-Day Moving Average** | $668.84 |\n| **200-Day Moving Average** | $627.29 |\n\nMeta Platforms is the world's largest social media and metaverse company, operating Facebook, Instagram, WhatsApp, and Messenger. Its revenue is overwhelmingly driven by digital advertising across its family of applications, with a growing but still small contribution from Reality Labs (metaverse/hardware).\n\n---\n\n## 2. Valuation Snapshot\n\n| Metric | Value | Interpretation |\n|---|---|---|\n| **P/E (TTM)** | 22.05x | Moderate for a mega-cap tech with ~20%+ EPS growth |\n| **Forward P/E** | 18.12x | Implies ~22% forward EPS growth ($29.31 → $35.68) |\n| **PEG Ratio** | 1.35 | Slightly above 1.0; growth is priced in but not at a premium |\n| **Price / Book** | 6.06x | Reflects high ROE (32%) and intangible value |\n| **Dividend Yield** | 0.32% | Minimal; not an income play |\n| **EV / Revenue (TTM)** | ~6.8x | Reasonable for a high-margin platform |\n| **EV / EBITDA (TTM)** | ~14.2x | Below historical mega-cap tech averages |\n\n**Key Takeaway:** At 18x forward earnings with ~22% expected EPS growth, META is trading at a reasonable multiple. The PEG of 1.35 suggests the stock is fairly valued relative to its growth trajectory — neither deeply undervalued nor at a bubble premium. The stock is trading above both its 50-day ($668.84) and 200-day ($627.29) moving averages, indicating a bullish technical posture.\n\n---\n\n## 3. Income Statement Analysis (Quarterly)\n\n### Revenue & Growth\n\n| Quarter | Revenue | QoQ Change | Notes |\n|---|---|---|---|\n| **Q1 2026** | **$56.31B** | -6.0% vs Q4 | Seasonal Q1 dip; strong YoY growth implied |\n| Q4 2025 | $59.89B | +16.9% vs Q3 | Holiday-season advertising peak |\n| Q3 2025 | $51.24B | +0.1% vs Q2 | Flat quarter |\n| Q2 2025 | ~$51.2B | — | (partial data) |\n| **TTM Revenue** | **$241.6B** | — | |\n\nRevenue is dominated by advertising. The Q1 sequential decline is normal seasonality (Q4 is the strongest quarter for digital ad spend). TTM revenue of $241.6B confirms Meta's position as one of the highest-revenue companies globally.\n\n### Profitability & Margins\n\n| Metric | Q1 2026 | Q4 2025 | Q3 2025 | TTM |\n|---|---|---|---|---|\n| **Gross Profit** | $46.09B | $48.99B | $42.04B | $195.8B |\n| **Gross Margin** | **81.9%** | 81.8% | 82.0% | 81.0% |\n| **Operating Income** | $22.87B | $24.75B | $20.54B | — |\n| **Operating Margin** | **40.6%** | 41.3% | 40.1% | 37.8% |\n| **EBITDA** | $28.31B | $31.22B | $26.85B | $116.2B |\n| **Net Income** | $26.77B* | $22.77B | $2.71B* | $75.2B |\n| **Net Margin** | 47.5%* | 38.0% | 5.3%* | 31.1% |\n\n> ⚠️ **Critical Tax Distortions:**\n> - **Q1 2026:** Net income is **inflated** by a one-time **tax benefit of $5.02B** (negative tax provision). Normalized income is ~$27.55B. The effective tax rate was negative instead of the ~40% calculation rate.\n> - **Q3 2025:** Net income was **depressed** by a massive **one-time tax charge of $18.95B**, crushing the quarter to $2.71B. Normalized income was ~$1.97B (still low, suggesting other factors).\n>\n> **Traders should use normalized/operating metrics rather than reported net income for these two quarters.**\n\n### Operating Expense Breakdown (Q1 2026)\n\n| Line Item | Q1 2026 | Q4 2025 | Q3 2025 |\n|---|---|---|---|\n| Cost of Revenue | $10.22B | $10.91B | $9.21B |\n| R&D Expense | **$17.70B** | $17.14B | $15.14B |\n| SG&A Expense | $5.52B | $7.11B | $6.36B |\n| **Total OpEx** | **$23.22B** | $24.24B | $21.50B |\n| D&A | $6.00B | $5.41B | $4.96B |\n\n- **R&D is the largest opex line** (~31% of revenue), reflecting heavy investment in AI, ML models, and Reality Labs. R&D grew from $15.1B in Q3 2025 to $17.7B in Q1 2026 — a 17% increase in two quarters.\n- **SG&A declined** from $7.1B in Q4 2025 to $5.5B in Q1 2026, suggesting cost discipline in overhead.\n- **D&A is rising** ($5.0B → $6.0B over two quarters), a lagging indicator of the massive capex cycle that will pressure future margins.\n\n---\n\n## 4. Balance Sheet Analysis (Q1 2026)\n\n| Item | Q1 2026 | Q4 2025 | Q3 2025 | Trend |\n|---|---|---|---|---|\n| **Total Assets** | $395.25B | $366.02B | $303.84B | ↑ Rapidly growing |\n| **Total Equity** | $243.68B | $217.24B | $194.07B | ↑ |\n| **Total Liabilities** | $151.57B | $148.78B | $109.78B | ↑ |\n| **Cash + ST Investments** | **$81.18B** | $81.59B | $44.45B | Stable at high level |\n| **Total Debt** | **$86.77B** | $83.90B | $51.06B | ↑↑ Significant increase |\n| **Net Debt** | **$35.32B** | $22.87B | $18.65B | ↑↑ Rising |\n| **Net PPE** | **$218.04B** | $196.80B | $177.64B | ↑↑ AI/data center buildout |\n| **Construction in Progress** | **$61.02B** | $50.52B | $44.02B | ↑↑ Pipeline of new facilities |\n| **Goodwill** | $24.75B | $24.53B | $21.16B | Stable |\n| **Working Capital** | $63.01B | $66.89B | $36.16B | Adequate |\n| **Current Ratio** | **1.90** | ~2.60 | ~1.98 | Healthy |\n| **Debt / Equity** | **42.2%** | 38.6% | 26.3% | ↑ Rising leverage |\n\n### Key Balance Sheet Observations:\n\n1. **Massive Asset Buildout:** Total assets grew from $303.8B (Q3 2025) to $395.3B (Q1 2026) — a **$91.4B increase in two quarters**. This is driven almost entirely by PPE (data centers, servers, AI infrastructure). Net PPE alone grew by $40.4B.\n\n2. **Rising Leverage:** Net debt jumped from $18.6B to $35.3B in two quarters. The company issued **$29.9B in long-term debt in Q4 2025** to fund its capex program. Total debt is now $86.8B, but this is still well-covered by $81.2B in cash and short-term investments.\n\n3. **Liquidity is Strong:** With $81.2B in cash/ST investments and a current ratio of 1.90, META has no near-term liquidity concerns. The company is comfortably net-cash on a cash-equivalents basis even after accounting for total debt.\n\n4. **Construction in Progress ($61B):** This is a leading indicator — $61B in facilities under construction means even more D&A and capex will hit the P&L in coming quarters, pressuring margins.\n\n---\n\n## 5. Cash Flow Analysis (Quarterly)\n\n| Metric | Q1 2026 | Q4 2025 | Q3 2025 |\n|---|---|---|---|\n| **Operating Cash Flow** | **$32.23B** | $36.21B | $30.00B |\n| **Capital Expenditure** | **-$19.00B** | -$21.38B | -$18.83B |\n| **Free Cash Flow** | **$13.23B** | $14.83B | $11.17B |\n| Dividends Paid | -$1.35B | -$1.34B | -$1.33B |\n| Share Buybacks | $0 | $0 | -$3.33B |\n| Debt Issuance | $0 | +$29.91B | $0 |\n| Debt Repayment | -$0.84B | -$0.75B | -$0.55B |\n| **Net Change in Cash** | **-$8.01B** | +$27.18B | -$1.90B |\n| **Ending Cash** | **$31.10B** | $39.10B | $11.94B |\n\n### Key Cash Flow Observations:\n\n1. **Operating Cash Flow is Exceptional:** $32.2B in Q1 2026 alone. Annualized OCF is ~$125B, which is more than 5x the company's total debt. The business model generates enormous cash.\n\n2. **Capex is the Dominant Cash Outflow:** ~$19-21B per quarter, or **~$78B annualized**. This is the single largest use of cash and is directly tied to AI/data center infrastructure. Capex as a % of revenue is ~34% — extremely high for a software company, reflecting Meta's shift to being a significant infrastructure investor.\n\n3. **FCF is Positive but Compressed:** TTM FCF of $16.8B is positive but represents only ~7% of revenue, down from historical levels. The gap between OCF (~$125B annualized) and FCF (~$67B annualized) is entirely the capex burden.\n\n4. **Shareholder Returns are Modest:** Dividends are ~$5.4B/year (0.32% yield). Buybacks have been minimal ($3.3B in Q3 2025, none in Q4 2025 or Q1 2026). The company is prioritizing capex over capital returns.\n\n5. **Debt-Funded Capex:** The $29.9B debt issuance in Q4 2025 signals that Meta is increasingly using debt (not just operating cash) to fund its AI buildout. This is a structural shift in the company's capital allocation.\n\n---\n\n## 6. Financial History & Trend Summary\n\n| Metric | Q3 2025 | Q4 2025 | Q1 2026 | Direction |\n|---|---|---|---|---|\n| Revenue | $51.2B | $59.9B | $56.3B | Seasonal Q1 dip |\n| Gross Margin | 82.0% | 81.8% | 81.9% | Stable |\n| Operating Margin | 40.1% | 41.3% | 40.6% | Stable, high |\n| Net Income (reported) | $2.7B* | $22.8B | $26.8B* | Distorted by tax items |\n| OCF | $30.0B | $36.2B | $32.2B | Strong |\n| Capex | $18.8B | $21.4B | $19.0B | Very high |\n| FCF | $11.2B | $14.8B | $13.2B | Positive but compressed |\n| Net Debt | $18.6B | $22.9B | $35.3B | ↑ Rising |\n| Net PPE | $177.6B | $196.8B | $218.0B | ↑↑ AI buildout |\n| R&D Expense | $15.1B | $17.1B | $17.7B | ↑ Accelerating |\n\n---\n\n## 7. Key Insights & Actionable Points for Traders\n\n### Bull Case\n- **Dominant advertising franchise:** 82% gross margins and 40%+ operating margins are best-in-class. TTM revenue of $241.6B with 31% net margins is extraordinary.\n- **Reasonable valuation:** 18x forward P/E with ~22% expected EPS growth. PEG of 1.35 is not stretched.\n- **Massive cash generation:** $32B+ quarterly OCF provides enormous financial flexibility and a wide margin of safety.\n- **AI investment positioning:** The $78B+ annualized capex and rising R&D suggest Meta is investing heavily to maintain its competitive edge in AI-driven advertising and new product lines.\n- **Strong balance sheet liquidity:** $81B in cash/ST investments; no solvency risk.\n\n### Bear Case / Risks\n- **Capex is a margin headwind:** $19-21B/quarter in capex will translate into rising D&A ($6.0B in Q1 2026, up from $5.0B in Q3 2025), which will compress operating margins over the next 4-8 quarters. Construction in progress of $61B means this is just beginning.\n- **Rising leverage:** Net debt nearly doubled from $18.6B to $35.3B in two quarters. While still manageable, the trend is notable for a company that was historically net-cash.\n- **One-time tax items create earnings noise:** Q3 2025 ($18.95B tax charge) and Q1 2026 ($5.02B tax benefit) make reported EPS unreliable for quarter-over-quarter comparison. Traders should focus on operating income and normalized metrics.\n- **Beta of 1.28:** META is more volatile than the market. In a risk-off environment, the stock could underperform.\n- **Regulatory/antitrust risk:** As a dominant platform, META faces ongoing regulatory scrutiny in the US and EU that could impact business model or require divestitures.\n- **Reality Labs drag:** While not separately quantified in the data, Reality Labs continues to be a significant loss-making segment that consumes R&D and capex resources.\n\n### What to Watch Next\n1. **Q2 2026 earnings (expected late July 2026):** Look for revenue growth rate, operating margin trajectory (D&A impact), and any updates on AI capex guidance.\n2. **Capex guidance:** If management signals capex will remain at $75B+ annualized, FCF compression will continue.\n3. **Debt levels:** Watch whether net debt continues to rise or stabilizes. The $29.9B Q4 2025 issuance was a one-time event, but additional issuances would be a signal.\n4. **R&D spending trajectory:** R&D grew 17% in two quarters. If this pace continues, it will pressure margins.\n5. **Tax normalization:** The Q1 2026 tax benefit will not recur. Q2 2026 reported earnings will likely look weaker on a net income basis even if operations are strong.\n\n---\n\n## 8. Summary Scorecard\n\n| Category | Rating | Key Evidence |\n|---|---|---|\n| **Revenue Quality** | Strong | $241.6B TTM, 82% gross margin, advertising-driven |\n| **Profitability** | Excellent | 40%+ operating margin, 31% net margin (TTM), 32% ROE |\n| **Growth** | Moderate-High | ~22% forward EPS growth, R&D accelerating |\n| **Balance Sheet** | Solid (with caveats) | $81B cash, but net debt rising to $35B; D/E at 42% |\n| **Cash Flow** | Strong OCF, Compressed FCF | $32B/quarter OCF, but $19B/quarter capex limits FCF |\n| **Valuation** | Fair | 18x forward P/E, PEG 1.35 — not cheap, not expensive |\n| **Capital Allocation** | Capex-heavy | Minimal buybacks, small dividends, massive AI investment |\n| **Risk Profile** | Moderate | Beta 1.28, regulatory risk, margin pressure from D&A |\n\n---\n\n## Key Data Points Table\n\n| Metric | Value | Period |\n|---|---|---|\n| Market Cap | $1.652T | 2026-05-06 |\n| P/E (TTM) | 22.05x | TTM |\n| Forward P/E | 18.12x | NTM |\n| PEG Ratio | 1.35 | — |\n| Price/Book | 6.06x | — |\n| EPS (TTM) | $29.31 | TTM |\n| Forward EPS | $35.68 | NTM |\n| Revenue (TTM) | $241.6B | TTM |\n| Revenue (Q1 2026) | $56.31B | Q1 2026 |\n| Gross Margin | 81.9% | Q1 2026 |\n| Operating Margin | 40.6% | Q1 2026 |\n| Net Margin (TTM) | 31.1% | TTM |\n| ROE | 32.3% | TTM |\n| ROA | 14.6% | TTM |\n| EBITDA (TTM) | $116.2B | TTM |\n| Net Income (TTM) | $75.2B | TTM |\n| Operating CF (Q1 2026) | $32.23B | Q1 2026 |\n| Capex (Q1 2026) | $19.00B | Q1 2026 |\n| FCF (Q1 2026) | $13.23B | Q1 2026 |\n| FCF (TTM) | $16.85B | TTM |\n| Cash + ST Investments | $81.18B | Q1 2026 |\n| Total Debt | $86.77B | Q1 2026 |\n| Net Debt | $35.32B | Q1 2026 |\n| Total Assets | $395.25B | Q1 2026 |\n| Total Equity | $243.68B | Q1 2026 |\n| Net PPE | $218.04B | Q1 2026 |\n| Construction in Progress | $61.02B | Q1 2026 |\n| Current Ratio | 1.90 | Q1 2026 |\n| Debt/Equity | 42.2% | Q1 2026 |\n| R&D Expense (Q1 2026) | $17.70B | Q1 2026 |\n| D&A (Q1 2026) | $6.00B | Q1 2026 |\n| Dividend Yield | 0.32% | — |\n| Beta | 1.279 | — |\n| 52-Week High | $779.82 | — |\n| 52-Week Low | $520.26 | — |\n| 50-Day MA | $668.84 | 2026-05-06 |\n| 200-Day MA | $627.29 | 2026-05-06 |\n| Shares Outstanding | 2.538B | Q1 2026 |\n| Book Value/Share | $106.57 | — |",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    }
+  },
+  "master_signals": {
+    "warren_buffett_analyst": {
+      "META": {
+        "signal": "bearish",
+        "confidence": 25.0,
+        "reasoning": "Strong ROE but mixed growth and no clear moat; price far above intrinsic value, no margin of safety."
+      }
+    },
+    "charlie_munger_analyst": {
+      "META": {
+        "signal": "neutral",
+        "confidence": 60.0,
+        "reasoning": "Strong moat and management, but 35% premium to fair value limits upside."
+      }
+    },
+    "ben_graham_analyst": {
+      "META": {
+        "signal": "neutral",
+        "confidence": 65.0,
+        "reasoning": "From a Graham perspective, META displays respectable defensive characteristics: EPS was positive in all available periods and grew from the earliest to the latest period, indicating a degree of earnings stability and improvement. The balance sheet is also reasonably strong, with a current ratio of 2.60, which exceeds Graham's preferred minimum of 2.0, and a debt ratio of 0.41, comfortably below the 0.50 threshold. However, the dividend record is not sufficiently consistent to provide the additio"
+      }
+    },
+    "peter_lynch_analyst": {
+      "META": {
+        "signal": "neutral",
+        "confidence": 68.0,
+        "reasoning": "Meta has the kind of story I like: if my grandkids are glued to Instagram and Facebook, I know the product is sticky, and the numbers back it up. Revenue is up 70.4%, EPS is up 71.4%, operating margin is 41.4%, debt-to-equity is only 0.27, and free cash flow is a whopping 106 billion. That is a strong, cash-generating business with real ten-bagger potential if growth keeps compounding. But I am not getting excited just because the stock is hot. The P/E is about 27.33 and the PEG ratio is 1.89, w"
+      }
+    },
+    "phil_fisher_analyst": {
+      "META": {
+        "signal": "neutral",
+        "confidence": 64.0,
+        "reasoning": "From a Fisher perspective, Meta displays many characteristics of a high-quality growth business: revenue has grown at a moderate 14.3% annualized rate, EPS has grown at 14.4%, and the company generates exceptional profitability with a gross margin of 82.0%, operating margins improving from 39.6% to 41.4%, ROE of 27.8%, and positive free cash flow in 5 of 5 periods. The balance sheet is conservative with debt-to-equity of 0.27, which gives management flexibility to invest aggressively in future g"
+      }
+    },
+    "bill_ackman_analyst": {
+      "META": {
+        "signal": "neutral",
+        "confidence": 65.0,
+        "reasoning": "Meta is a high-quality consumer internet franchise with a durable competitive advantage: it owns a dominant social graph, a powerful advertising platform, and a consumer brand that continues to compound. The financial profile is strong. Revenue grew 70.4% over the period, operating margins have frequently exceeded 15%, ROE is 27.8%, and the company has generated positive free cash flow in most periods. That is exactly the kind of cash-flow machine I like. The balance sheet is also disciplined: d"
+      }
+    },
+    "michael_burry_analyst": {
+      "META": {
+        "signal": "neutral",
+        "confidence": 50.0,
+        "reasoning": "FCF yield 2.9%. EV/EBIT 17.1. D/E 0.36. Net insider buying 3,077,319 shares. Limited negative press. No value edge."
+      }
+    },
+    "aswath_damodaran_analyst": {
+      "META": {
+        "signal": "bearish",
+        "confidence": 72.0,
+        "reasoning": "Meta's story is still a high-quality advertising platform: TTM revenue of $215B, operating margin of 40.6%, net margin of 47.5%, and FCF of $48.3B. The balance sheet is manageable, with D/E around 0.36 and total debt of $86.8B, but beta of 1.28 implies a cost of equity near 10.4%. The valuation problem is that the market is paying for growth that is not fully reflected in the conservative DCF. Using TTM FCF as the base, a 6.3% revenue CAGR, a 10-year fade to 4% terminal growth, and a 10.4% disco"
+      }
+    },
+    "mohnish_pabrai_analyst": {
+      "META": {
+        "signal": "neutral",
+        "confidence": 72.0,
+        "reasoning": "Pabrai checklist: META has real downside protection, but not enough value for a high-conviction buy. Balance sheet is strong: net cash position of roughly $22.9B, current ratio 2.60, D/E 0.27, and positive FCF. That helps with 'tails I don't lose much.' The problem is valuation and capital intensity. FCF yield is only about 4.3% on a $1.65T market cap, and capex is heavy at about 23% of revenue, so this is not the asset-light, high-FCF-yield business I prefer. Growth is impressive, with revenue "
+      }
+    },
+    "nassim_taleb_analyst": {
+      "META": {
+        "signal": "neutral",
+        "confidence": 55.0,
+        "reasoning": "Mixed: high-margin antifragile FCF, but negative skew, severe drawdown, low convexity; neutral."
+      }
+    },
+    "cathie_wood_analyst": {
+      "META": {
+        "signal": "bullish",
+        "confidence": 92.0,
+        "reasoning": "Meta is a rare combination of a proven cash-generative platform and a multi-front disruptive innovation engine. The data shows revenue growth re-accelerating to 22.2% from -1.1%, while gross margins remain exceptionally high at 82.0% and operating margin is strong at 41.4%, indicating powerful operating leverage. R&D intensity has expanded sharply to 28.5% of revenue from 20.9%, with R&D investment growth of +132.7%, signaling aggressive reinvestment into AI, generative models, recommendation sy"
+      }
+    },
+    "stanley_druckenmiller_analyst": {
+      "META": {
+        "signal": "neutral",
+        "confidence": 55.0,
+        "reasoning": "I'm not fully in. META has solid fundamental growth: revenue +14.3% annualized, EPS +14.4%, low leverage with debt-to-equity of 0.27, and reasonable cash-flow valuation at P/FCF of 15.5 and EV/EBIT of 20.1. But the momentum is not on my side: the stock is down 11.6%, daily volatility is elevated at 2.37%, and insider activity is negative with 42 sells versus only 8 buys. At a P/E of 27.3, the valuation is not cheap enough for a 14% growth profile unless the stock starts leading. The risk-reward "
+      }
+    },
+    "rakesh_jhunjhunwala_analyst": {
+      "META": {
+        "signal": "bearish",
+        "confidence": 75.0,
+        "reasoning": "Let me be straight with you. This is a very good business, but I am not a fool to pay any price for a good business. Meta has a strong moat in social networking and advertising, and the numbers are impressive: ROE 27.8%, operating margin 41.4%, revenue CAGR 24.7%, net income CAGR 21.8%, and EPS CAGR 23.6%. The balance sheet is clean with debt-to-assets 0.41 and current ratio 2.60, and it generates $106.5B in free cash flow while returning cash through $26.2B in buybacks and dividends. That is th"
+      }
+    },
+    "fundamental_analyst": {
+      "META": {
+        "signal": "neutral",
+        "confidence": 50.0,
+        "reasoning": "{'profitability_signal': {'signal': 'bullish', 'details': 'ROE: 32.93%, Net Margin: 47.54%, Op Margin: 40.62%'}, 'growth_signal': {'signal': 'bearish', 'details': 'Revenue Growth: N/A, Earnings Growth: N/A'}, 'financial_health_signal': {'signal': 'bullish', 'details': 'Current Ratio: 2.35, D/E: 0.36'}, 'price_ratios_signal': {'signal': 'bearish', 'details': 'P/E: 22.05, P/B: 5.97, P/S: 6.77'}}"
+      }
+    },
+    "growth_analyst": {
+      "META": {
+        "signal": "bearish",
+        "confidence": 52.0,
+        "reasoning": "{'historical_growth': {'score': 0, 'revenue_growth': None, 'revenue_trend': 0.0, 'eps_growth': None, 'eps_trend': 0.0, 'fcf_growth': None, 'fcf_trend': 0.0}, 'growth_valuation': {'score': 0, 'peg_ratio': None, 'price_to_sales_ratio': 6.771882905274014}, 'margin_expansion': {'score': 0.8, 'gross_margin': 0.8185434462183232, 'gross_margin_trend': 0.0010710639827260949, 'operating_margin': 0.40617286143027115, 'operating_margin_trend': 0.005964924697676821, 'net_margin': 0.4754488465841488, 'net_ma"
+      }
+    },
+    "news_sentiment_analyst": {
+      "META": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "{'news_sentiment': {'signal': 'neutral', 'confidence': 0.0, 'metrics': {'total_articles': 0, 'bullish_articles': 0, 'bearish_articles': 0, 'neutral_articles': 0, 'articles_classified_by_llm': 0}}}"
+      }
+    },
+    "sentiment_analyst": {
+      "META": {
+        "signal": "bearish",
+        "confidence": 73.71,
+        "reasoning": "{'insider_trading': {'signal': 'bearish', 'confidence': 74, 'metrics': {'total_trades': 658, 'bullish_trades': 173, 'bearish_trades': 485, 'weight': 0.3, 'weighted_bullish': 51.9, 'weighted_bearish': 145.5}}, 'news_sentiment': {'signal': 'neutral', 'confidence': 0, 'metrics': {'total_articles': 0, 'bullish_articles': 0, 'bearish_articles': 0, 'neutral_articles': 0, 'weight': 0.7, 'weighted_bullish': 0.0, 'weighted_bearish': 0.0}}, 'combined_analysis': {'total_weighted_bullish': 51.9, 'total_weig"
+      }
+    },
+    "technical_analyst": {
+      "META": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: 'messages'"
+      }
+    },
+    "valuation_analyst": {
+      "META": {
+        "signal": "bearish",
+        "confidence": 100.0,
+        "reasoning": "{'dcf_analysis': {'signal': 'bearish', 'details': 'Value: $700,731,821,090.35, Market Cap: $1,652,098,596,864.00, Gap: -57.6%, Weight: 35%\\n  WACC: 10.4%, Bear: $459,695,501,264.75, Bull: $916,205,328,850.89, Range: $456,509,827,586.15'}, 'owner_earnings_analysis': {'signal': 'bearish', 'details': 'Value: $1,190,111,611,011.92, Market Cap: $1,652,098,596,864.00, Gap: -28.0%, Weight: 35%'}, 'residual_income_analysis': {'signal': 'bearish', 'details': 'Value: $739,007,280,000.00, Market Cap: $1,65"
+      }
+    }
+  },
+  "risk_profile": {
+    "ticker": "META",
+    "end_date": "2026-05-06",
+    "trend": {
+      "dimension": "trend",
+      "direction": "bearish",
+      "strength": 0.825,
+      "contributing_signals": 3,
+      "source_analysts": [
+        "market_analyst"
+      ],
+      "key_claims": [
+        "cl_98ab876e",
+        "cl_670b838e",
+        "cl_6bddd0eb",
+        "cl_d40df671",
+        "cl_1de10cfe"
+      ],
+      "note": ""
+    },
+    "valuation": {
+      "dimension": "valuation",
+      "direction": "neutral",
+      "strength": 0.5,
+      "contributing_signals": 2,
+      "source_analysts": [
+        "fundamentals_analyst"
+      ],
+      "key_claims": [
+        "cl_51c93d61",
+        "cl_3858a485",
+        "cl_2b42014d",
+        "cl_f36f099f"
+      ],
+      "note": ""
+    },
+    "tail_risk": {
+      "dimension": "tail_risk",
+      "direction": "neutral",
+      "strength": 0.55,
+      "contributing_signals": 1,
+      "source_analysts": [
+        "tail_risk_framework"
+      ],
+      "key_claims": [],
+      "note": "from framework (masters=['nassim_taleb_analyst'])"
+    },
+    "catalyst": {
+      "dimension": "catalyst",
+      "direction": "neutral",
+      "strength": 0.5,
+      "contributing_signals": 2,
+      "source_analysts": [
+        "news_analyst"
+      ],
+      "key_claims": [
+        "cl_d5ff6c40",
+        "cl_78f7c6e9",
+        "cl_9a77b317",
+        "cl_a3916f56",
+        "cl_818f8c78"
+      ],
+      "note": ""
+    },
+    "sentiment": {
+      "dimension": "sentiment",
+      "direction": "neutral",
+      "strength": 0.5,
+      "contributing_signals": 2,
+      "source_analysts": [
+        "sentiment_analyst"
+      ],
+      "key_claims": [
+        "cl_22f0da2a",
+        "cl_82e25ba1",
+        "cl_815f675c",
+        "cl_ae102c5f"
+      ],
+      "note": ""
+    },
+    "framework_views": {
+      "intrinsic_value": {
+        "framework_id": "intrinsic_value",
+        "core_question": "内在价值是否被显著低估，且存在足够的安全边际？",
+        "verdict": "neutral",
+        "confidence": 0.625,
+        "contributing_masters": [
+          "charlie_munger_analyst",
+          "ben_graham_analyst"
+        ],
+        "total_masters_in_group": 4,
+        "key_uncertainty": "",
+        "applicable_when": "适用于成熟、盈利稳定、有可预测现金流的公司；不适用于早期或亏损公司。",
+        "claims": []
+      },
+      "growth": {
+        "framework_id": "growth",
+        "core_question": "公司能否在合理价格下持续高增长，以支撑当前估值？",
+        "verdict": "neutral",
+        "confidence": 0.66,
+        "contributing_masters": [
+          "peter_lynch_analyst",
+          "phil_fisher_analyst"
+        ],
+        "total_masters_in_group": 4,
+        "key_uncertainty": "",
+        "applicable_when": "适用于高增长、可复利业务；不适用于成熟周期性行业。",
+        "claims": []
+      },
+      "deep_value": {
+        "framework_id": "deep_value",
+        "core_question": "是否存在硬性数据支持的低估，且有明确的催化剂？",
+        "verdict": "neutral",
+        "confidence": 0.61,
+        "contributing_masters": [
+          "michael_burry_analyst",
+          "mohnish_pabrai_analyst"
+        ],
+        "total_masters_in_group": 3,
+        "key_uncertainty": "",
+        "applicable_when": "适用于有清晰资产负债表的低估公司；不适用于高杠杆或结构性衰退。",
+        "claims": []
+      },
+      "quality": {
+        "framework_id": "quality",
+        "core_question": "业务质量、护城河和管理层质量是否足以支撑长期持有？",
+        "verdict": "neutral",
+        "confidence": 0.575,
+        "contributing_masters": [
+          "bill_ackman_analyst",
+          "fundamental_analyst"
+        ],
+        "total_masters_in_group": 3,
+        "key_uncertainty": "",
+        "applicable_when": "适用于长期持有；不适用于短期事件交易。",
+        "claims": []
+      },
+      "tail_risk": {
+        "framework_id": "tail_risk",
+        "core_question": "公司在极端事件下是否脆弱，或反脆弱（从混乱中受益）？",
+        "verdict": "neutral",
+        "confidence": 0.55,
+        "contributing_masters": [
+          "nassim_taleb_analyst"
+        ],
+        "total_masters_in_group": 1,
+        "key_uncertainty": "",
+        "applicable_when": "适用于评估下行风险和非对称机会；不适用于稳健复利标的。",
+        "claims": []
+      },
+      "macro_momentum": {
+        "framework_id": "macro_momentum",
+        "core_question": "宏观和价格动量是否支持当前趋势持续？",
+        "verdict": "neutral",
+        "confidence": 0.55,
+        "contributing_masters": [
+          "stanley_druckenmiller_analyst"
+        ],
+        "total_masters_in_group": 1,
+        "key_uncertainty": "",
+        "applicable_when": "适用于趋势明确的阶段；在震荡市中易失真。",
+        "claims": []
+      },
+      "technical": {
+        "framework_id": "technical",
+        "core_question": "技术面是否显示趋势、支撑阻力或动量出现关键转折？",
+        "verdict": "neutral",
+        "confidence": 0.0,
+        "contributing_masters": [
+          "technical_analyst"
+        ],
+        "total_masters_in_group": 1,
+        "key_uncertainty": "",
+        "applicable_when": "适用于短中期交易；不适用于长期价值判断。",
+        "claims": []
+      },
+      "sentiment": {
+        "framework_id": "sentiment",
+        "core_question": "市场情绪和叙事是否与基本面脱节，或正在转向？",
+        "verdict": "neutral",
+        "confidence": 0.0,
+        "contributing_masters": [
+          "news_sentiment_analyst"
+        ],
+        "total_masters_in_group": 2,
+        "key_uncertainty": "",
+        "applicable_when": "适用于捕捉叙事拐点；不适用于基本面锚定。",
+        "claims": []
+      }
+    },
+    "scenarios": {},
+    "overall_weights": {},
+    "falsifiers": [],
+    "confidence": 0.165,
+    "overall_verdict": "neutral",
+    "overall_score": -0.165,
+    "rating": "Underweight",
+    "meta": {
+      "builder": "w3a_rule_only",
+      "total_signals": 10,
+      "dimension_weights": {
+        "trend": 0.2,
+        "valuation": 0.25,
+        "tail_risk": 0.2,
+        "catalyst": 0.15,
+        "sentiment": 0.2
+      }
+    }
+  },
+  "final_rating": "Underweight",
+  "reasoning_mode": "framework",
+  "price_at_decision": 612.3125,
+  "price_at_1m": null,
+  "price_at_3m": null,
+  "price_at_6m": null,
+  "outcome": "pending",
+  "outcome_details": null,
+  "meta": {
+    "agent": "portfolio_manager",
+    "decision_length": 5204,
+    "has_risk_profile": true
+  }
+}

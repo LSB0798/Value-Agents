@@ -1,0 +1,916 @@
+{
+  "decision_id": "dec_4f03bc1bcbaa",
+  "ticker": "CNC.TO",
+  "end_date": "2026-03-03",
+  "timestamp": "2026-11-17T15:25:46.691311Z",
+  "evidence_graph": {
+    "market": {
+      "agent_id": "market_analyst",
+      "ticker": "CNC.TO",
+      "end_date": "2026-03-03",
+      "evidence": [
+        {
+          "id": "ev_tool_9e5c3984",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-11-17T11:47:57.682586Z",
+          "content": {
+            "text": "No data found for symbol 'CNC.TO' between 2024-06-01 and 2026-03-03",
+            "full_length": 67,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-8df6d6bbad0fc70d"
+        },
+        {
+          "id": "ev_tool_d3db0cad",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-11-17T11:47:57.682687Z",
+          "content": {
+            "text": "## close_200_sma values from 2026-01-02 to 2026-03-03:\n\n2026-03-03: \n2026-03-02: \n2026-03-01: \n2026-02-28: \n2026-02-27: \n2026-02-26: \n2026-02-25: \n2026-02-24: \n2026-02-23: \n2026-02-22: \n2026-02-21: \n2026-02-20: \n2026-02-19: \n2026-02-18: \n2026-02-17: \n2026-02-16: \n2026-02-15: \n2026-02-14: \n2026-02-13: \n2026-02-12: \n2026-02-11: \n2026-02-10: \n2026-02-09: \n2026-02-08: \n2026-02-07: \n2026-02-06: \n2026-02-05: \n2026-02-04: \n2026-02-03: \n2026-02-02: \n2026-02-01: \n2026-01-31: \n2026-01-30: \n2026-01-29: \n2026-01-28: \n2026-01-27: \n2026-01-26: \n2026-01-25: \n2026-01-24: \n2026-01-23: \n2026-01-22: \n2026-01-21: \n2026-01-20: \n2026-01-19: \n2026-01-18: \n2026-01-17: \n2026-01-16: \n2026-01-15: \n2026-01-14: \n2026-01-13: \n2026-01-12: \n2026-01-11: \n2026-01-10: \n2026-01-09: \n2026-01-08: \n2026-01-07: \n2026-01-06: \n2026-01-05: \n2026-01-04: \n2026-01-03: \n2026-01-02: \n\n\n200 SMA: A long-term trend benchmark. Usage: Confirm overall market trend and identify golden/death cross setups. Tips: It reacts slowly; best for strategic trend confirmation rather than frequent trading entries.",
+            "full_length": 1064,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-96038d5092dea483"
+        },
+        {
+          "id": "ev_tool_1bffaec2",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-11-17T11:47:57.682715Z",
+          "content": {
+            "text": "## close_50_sma values from 2026-01-02 to 2026-03-03:\n\n2026-03-03: \n2026-03-02: \n2026-03-01: \n2026-02-28: \n2026-02-27: \n2026-02-26: \n2026-02-25: \n2026-02-24: \n2026-02-23: \n2026-02-22: \n2026-02-21: \n2026-02-20: \n2026-02-19: \n2026-02-18: \n2026-02-17: \n2026-02-16: \n2026-02-15: \n2026-02-14: \n2026-02-13: \n2026-02-12: \n2026-02-11: \n2026-02-10: \n2026-02-09: \n2026-02-08: \n2026-02-07: \n2026-02-06: \n2026-02-05: \n2026-02-04: \n2026-02-03: \n2026-02-02: \n2026-02-01: \n2026-01-31: \n2026-01-30: \n2026-01-29: \n2026-01-28: \n2026-01-27: \n2026-01-26: \n2026-01-25: \n2026-01-24: \n2026-01-23: \n2026-01-22: \n2026-01-21: \n2026-01-20: \n2026-01-19: \n2026-01-18: \n2026-01-17: \n2026-01-16: \n2026-01-15: \n2026-01-14: \n2026-01-13: \n2026-01-12: \n2026-01-11: \n2026-01-10: \n2026-01-09: \n2026-01-08: \n2026-01-07: \n2026-01-06: \n2026-01-05: \n2026-01-04: \n2026-01-03: \n2026-01-02: \n\n\n50 SMA: A medium-term trend indicator. Usage: Identify trend direction and serve as dynamic support/resistance. Tips: It lags price; combine with faster indicators for timely signals.",
+            "full_length": 1033,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-9ca0b40b452027e0"
+        },
+        {
+          "id": "ev_tool_2eb61ad1",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-11-17T11:47:57.682738Z",
+          "content": {
+            "text": "## macd values from 2026-01-02 to 2026-03-03:\n\n2026-03-03: \n2026-03-02: \n2026-03-01: \n2026-02-28: \n2026-02-27: \n2026-02-26: \n2026-02-25: \n2026-02-24: \n2026-02-23: \n2026-02-22: \n2026-02-21: \n2026-02-20: \n2026-02-19: \n2026-02-18: \n2026-02-17: \n2026-02-16: \n2026-02-15: \n2026-02-14: \n2026-02-13: \n2026-02-12: \n2026-02-11: \n2026-02-10: \n2026-02-09: \n2026-02-08: \n2026-02-07: \n2026-02-06: \n2026-02-05: \n2026-02-04: \n2026-02-03: \n2026-02-02: \n2026-02-01: \n2026-01-31: \n2026-01-30: \n2026-01-29: \n2026-01-28: \n2026-01-27: \n2026-01-26: \n2026-01-25: \n2026-01-24: \n2026-01-23: \n2026-01-22: \n2026-01-21: \n2026-01-20: \n2026-01-19: \n2026-01-18: \n2026-01-17: \n2026-01-16: \n2026-01-15: \n2026-01-14: \n2026-01-13: \n2026-01-12: \n2026-01-11: \n2026-01-10: \n2026-01-09: \n2026-01-08: \n2026-01-07: \n2026-01-06: \n2026-01-05: \n2026-01-04: \n2026-01-03: \n2026-01-02: \n\n\nMACD: Computes momentum via differences of EMAs. Usage: Look for crossovers and divergence as signals of trend changes. Tips: Confirm with other indicators in low-volatility or sideways markets.",
+            "full_length": 1036,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-ad5c113ec28025d1"
+        },
+        {
+          "id": "ev_tool_49132c00",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-11-17T11:47:57.682760Z",
+          "content": {
+            "text": "## macdh values from 2026-01-02 to 2026-03-03:\n\n2026-03-03: \n2026-03-02: \n2026-03-01: \n2026-02-28: \n2026-02-27: \n2026-02-26: \n2026-02-25: \n2026-02-24: \n2026-02-23: \n2026-02-22: \n2026-02-21: \n2026-02-20: \n2026-02-19: \n2026-02-18: \n2026-02-17: \n2026-02-16: \n2026-02-15: \n2026-02-14: \n2026-02-13: \n2026-02-12: \n2026-02-11: \n2026-02-10: \n2026-02-09: \n2026-02-08: \n2026-02-07: \n2026-02-06: \n2026-02-05: \n2026-02-04: \n2026-02-03: \n2026-02-02: \n2026-02-01: \n2026-01-31: \n2026-01-30: \n2026-01-29: \n2026-01-28: \n2026-01-27: \n2026-01-26: \n2026-01-25: \n2026-01-24: \n2026-01-23: \n2026-01-22: \n2026-01-21: \n2026-01-20: \n2026-01-19: \n2026-01-18: \n2026-01-17: \n2026-01-16: \n2026-01-15: \n2026-01-14: \n2026-01-13: \n2026-01-12: \n2026-01-11: \n2026-01-10: \n2026-01-09: \n2026-01-08: \n2026-01-07: \n2026-01-06: \n2026-01-05: \n2026-01-04: \n2026-01-03: \n2026-01-02: \n\n\nMACD Histogram: Shows the gap between the MACD line and its signal. Usage: Visualize momentum strength and spot divergence early. Tips: Can be volatile; complement with additional filters in fast-moving markets.",
+            "full_length": 1054,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-81c01752b7e3cd9b"
+        },
+        {
+          "id": "ev_tool_3536afa6",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-11-17T11:47:57.682782Z",
+          "content": {
+            "text": "## rsi values from 2026-01-02 to 2026-03-03:\n\n2026-03-03: \n2026-03-02: \n2026-03-01: \n2026-02-28: \n2026-02-27: \n2026-02-26: \n2026-02-25: \n2026-02-24: \n2026-02-23: \n2026-02-22: \n2026-02-21: \n2026-02-20: \n2026-02-19: \n2026-02-18: \n2026-02-17: \n2026-02-16: \n2026-02-15: \n2026-02-14: \n2026-02-13: \n2026-02-12: \n2026-02-11: \n2026-02-10: \n2026-02-09: \n2026-02-08: \n2026-02-07: \n2026-02-06: \n2026-02-05: \n2026-02-04: \n2026-02-03: \n2026-02-02: \n2026-02-01: \n2026-01-31: \n2026-01-30: \n2026-01-29: \n2026-01-28: \n2026-01-27: \n2026-01-26: \n2026-01-25: \n2026-01-24: \n2026-01-23: \n2026-01-22: \n2026-01-21: \n2026-01-20: \n2026-01-19: \n2026-01-18: \n2026-01-17: \n2026-01-16: \n2026-01-15: \n2026-01-14: \n2026-01-13: \n2026-01-12: \n2026-01-11: \n2026-01-10: \n2026-01-09: \n2026-01-08: \n2026-01-07: \n2026-01-06: \n2026-01-05: \n2026-01-04: \n2026-01-03: \n2026-01-02: \n\n\nRSI: Measures momentum to flag overbought/oversold conditions. Usage: Apply 70/30 thresholds and watch for divergence to signal reversals. Tips: In strong trends, RSI may remain extreme; always cross-check with trend analysis.",
+            "full_length": 1067,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-8d2f3f9b8fb3040b"
+        },
+        {
+          "id": "ev_tool_7bd1ab6c",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-11-17T11:47:57.682804Z",
+          "content": {
+            "text": "## atr values from 2026-01-02 to 2026-03-03:\n\n2026-03-03: \n2026-03-02: \n2026-03-01: \n2026-02-28: \n2026-02-27: \n2026-02-26: \n2026-02-25: \n2026-02-24: \n2026-02-23: \n2026-02-22: \n2026-02-21: \n2026-02-20: \n2026-02-19: \n2026-02-18: \n2026-02-17: \n2026-02-16: \n2026-02-15: \n2026-02-14: \n2026-02-13: \n2026-02-12: \n2026-02-11: \n2026-02-10: \n2026-02-09: \n2026-02-08: \n2026-02-07: \n2026-02-06: \n2026-02-05: \n2026-02-04: \n2026-02-03: \n2026-02-02: \n2026-02-01: \n2026-01-31: \n2026-01-30: \n2026-01-29: \n2026-01-28: \n2026-01-27: \n2026-01-26: \n2026-01-25: \n2026-01-24: \n2026-01-23: \n2026-01-22: \n2026-01-21: \n2026-01-20: \n2026-01-19: \n2026-01-18: \n2026-01-17: \n2026-01-16: \n2026-01-15: \n2026-01-14: \n2026-01-13: \n2026-01-12: \n2026-01-11: \n2026-01-10: \n2026-01-09: \n2026-01-08: \n2026-01-07: \n2026-01-06: \n2026-01-05: \n2026-01-04: \n2026-01-03: \n2026-01-02: \n\n\nATR: Averages true range to measure volatility. Usage: Set stop-loss levels and adjust position sizes based on current market volatility. Tips: It's a reactive measure, so use it as part of a broader risk management strategy.",
+            "full_length": 1066,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-b3141ee02ca2f989"
+        },
+        {
+          "id": "ev_tool_841caedf",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-11-17T11:47:57.682824Z",
+          "content": {
+            "text": "## boll values from 2026-01-02 to 2026-03-03:\n\n2026-03-03: \n2026-03-02: \n2026-03-01: \n2026-02-28: \n2026-02-27: \n2026-02-26: \n2026-02-25: \n2026-02-24: \n2026-02-23: \n2026-02-22: \n2026-02-21: \n2026-02-20: \n2026-02-19: \n2026-02-18: \n2026-02-17: \n2026-02-16: \n2026-02-15: \n2026-02-14: \n2026-02-13: \n2026-02-12: \n2026-02-11: \n2026-02-10: \n2026-02-09: \n2026-02-08: \n2026-02-07: \n2026-02-06: \n2026-02-05: \n2026-02-04: \n2026-02-03: \n2026-02-02: \n2026-02-01: \n2026-01-31: \n2026-01-30: \n2026-01-29: \n2026-01-28: \n2026-01-27: \n2026-01-26: \n2026-01-25: \n2026-01-24: \n2026-01-23: \n2026-01-22: \n2026-01-21: \n2026-01-20: \n2026-01-19: \n2026-01-18: \n2026-01-17: \n2026-01-16: \n2026-01-15: \n2026-01-14: \n2026-01-13: \n2026-01-12: \n2026-01-11: \n2026-01-10: \n2026-01-09: \n2026-01-08: \n2026-01-07: \n2026-01-06: \n2026-01-05: \n2026-01-04: \n2026-01-03: \n2026-01-02: \n\n\nBollinger Middle: A 20 SMA serving as the basis for Bollinger Bands. Usage: Acts as a dynamic benchmark for price movement. Tips: Combine with the upper and lower bands to effectively spot breakouts or reversals.",
+            "full_length": 1054,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-9393c39b174aeaed"
+        },
+        {
+          "id": "ev_tool_4cda6b64",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-11-17T11:47:57.682845Z",
+          "content": {
+            "text": "## vwma values from 2026-01-02 to 2026-03-03:\n\n2026-03-03: \n2026-03-02: \n2026-03-01: \n2026-02-28: \n2026-02-27: \n2026-02-26: \n2026-02-25: \n2026-02-24: \n2026-02-23: \n2026-02-22: \n2026-02-21: \n2026-02-20: \n2026-02-19: \n2026-02-18: \n2026-02-17: \n2026-02-16: \n2026-02-15: \n2026-02-14: \n2026-02-13: \n2026-02-12: \n2026-02-11: \n2026-02-10: \n2026-02-09: \n2026-02-08: \n2026-02-07: \n2026-02-06: \n2026-02-05: \n2026-02-04: \n2026-02-03: \n2026-02-02: \n2026-02-01: \n2026-01-31: \n2026-01-30: \n2026-01-29: \n2026-01-28: \n2026-01-27: \n2026-01-26: \n2026-01-25: \n2026-01-24: \n2026-01-23: \n2026-01-22: \n2026-01-21: \n2026-01-20: \n2026-01-19: \n2026-01-18: \n2026-01-17: \n2026-01-16: \n2026-01-15: \n2026-01-14: \n2026-01-13: \n2026-01-12: \n2026-01-11: \n2026-01-10: \n2026-01-09: \n2026-01-08: \n2026-01-07: \n2026-01-06: \n2026-01-05: \n2026-01-04: \n2026-01-03: \n2026-01-02: \n\n\nVWMA: A moving average weighted by volume. Usage: Confirm trends by integrating price action with volume data. Tips: Watch for skewed results from volume spikes; use in combination with other volume analyses.",
+            "full_length": 1050,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-9eb928cc196718aa"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_14e31f31",
+          "statement": "No usable OHLCV price data was returned for CNC.TO between 2024-06-01 and 2026-03-03.",
+          "confidence": 1.0,
+          "evidence_ids": [
+            "ev_tool_9e5c3984"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_b1847ab2",
+          "statement": "All eight requested technical indicators for CNC.TO returned date headers without values for the period 2026-01-02 to 2026-03-03.",
+          "confidence": 1.0,
+          "evidence_ids": [
+            "ev_tool_d3db0cad",
+            "ev_tool_1bffaec2",
+            "ev_tool_2eb61ad1",
+            "ev_tool_49132c00",
+            "ev_tool_3536afa6",
+            "ev_tool_7bd1ab6c",
+            "ev_tool_841caedf",
+            "ev_tool_4cda6b64"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_41f8d57f",
+          "statement": "The absence of price and indicator data prevents trend, momentum, volatility, and volume analysis for CNC.TO.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_9e5c3984",
+            "ev_tool_d3db0cad",
+            "ev_tool_1bffaec2",
+            "ev_tool_2eb61ad1",
+            "ev_tool_49132c00",
+            "ev_tool_3536afa6",
+            "ev_tool_7bd1ab6c",
+            "ev_tool_841caedf",
+            "ev_tool_4cda6b64"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_e5a1b224",
+          "statement": "No actionable technical trading insight can be responsibly generated for CNC.TO without underlying data.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_9e5c3984",
+            "ev_tool_d3db0cad",
+            "ev_tool_1bffaec2",
+            "ev_tool_2eb61ad1",
+            "ev_tool_49132c00",
+            "ev_tool_3536afa6",
+            "ev_tool_7bd1ab6c",
+            "ev_tool_841caedf",
+            "ev_tool_4cda6b64"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_0bd5ba67",
+          "statement": "A data source check for the CNC.TO ticker, including symbol format, exchange suffix, or vendor coverage, is required before re-running the analysis.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_9e5c3984"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "CNC.TO",
+          "dimension": "data_availability",
+          "framework": "technical",
+          "direction": "neutral",
+          "strength": 1.0,
+          "claim_ids": [
+            "cl_14e31f31",
+            "cl_b1847ab2",
+            "cl_41f8d57f"
+          ],
+          "provenance": "aggregated from 3 data-availability claims"
+        },
+        {
+          "ticker": "CNC.TO",
+          "dimension": "technical_analysis",
+          "framework": "technical",
+          "direction": "neutral",
+          "strength": 0.95,
+          "claim_ids": [
+            "cl_e5a1b224",
+            "cl_0bd5ba67"
+          ],
+          "provenance": "aggregated from 2 analysis-limitation claims"
+        }
+      ],
+      "narrative": "\n\nINSUFFICIENT_DATA: No usable price or indicator data returned for CNC.TO\n\nAll tool calls for CNC.TO (Canadian National Railway) came back empty:\n\n- **Stock data (OHLCV):** \"No data found for symbol 'CNC.TO' between 2024-06-01 and 2026-03-03.\"\n- **All 8 indicators** (close_200_sma, close_50_sma, macd, macdh, rsi, atr, boll, vwma): returned date headers with no values.\n\n**What is missing and why it matters:**\n- No price history → cannot establish trend direction, support/resistance, or current price level.\n- No moving averages → cannot confirm long- or medium-term trend or identify golden/death cross setups.\n- No MACD/histogram → no momentum crossover or divergence signals.\n- No RSI → no overbought/oversold or reversal context.\n- No ATR → no volatility basis for stop-loss or position sizing.\n- No Bollinger middle → no dynamic benchmark for price movement.\n- No VWMA → no volume-confirmed trend.\n\nWithout any underlying data, no trend, momentum, volatility, or volume analysis can be performed, and no actionable trading insight can be responsibly generated. I will not fabricate figures. A data source check for the CNC.TO ticker (symbol format, exchange suffix, or vendor coverage) is required before re-running this analysis.",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    },
+    "sentiment": {
+      "agent_id": "social_analyst",
+      "ticker": "CNC.TO",
+      "end_date": "2026-03-03",
+      "evidence": [
+        {
+          "id": "ev_tool_091d3fa7",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-11-17T11:48:52.226123Z",
+          "content": {
+            "text": "[DATA_UNAVAILABLE] role=company news for CNC.TO reason=all sources empty or failed in [2026-02-24, 2026-03-03]; failed=['finnhub']\n\nINSTRUCTION: Do NOT fabricate data. Do NOT write speculative analysis. Do NOT add tables or hypothetical scenarios. Respond with a report under 200 words that:\n  1. Starts with the exact marker `INSUFFICIENT_DATA: <short reason>`\n  2. Explains which data is missing\n  3. Stops.",
+            "full_length": 409,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-89440ea39fcecf17"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_c296d777",
+          "statement": "No usable company-specific news was retrieved for CNC.TO in the 2026-02-24 to 2026-03-03 window.",
+          "confidence": 1.0,
+          "evidence_ids": [
+            "ev_tool_091d3fa7"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_5f9640bc",
+          "statement": "No social media or sentiment data was available for CNC.TO in the 2026-02-24 to 2026-03-03 window.",
+          "confidence": 1.0,
+          "evidence_ids": [
+            "ev_tool_091d3fa7"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_7a7e0ec4",
+          "statement": "No source-credibility tiers or corroborating-source counts could be computed for CNC.TO in the 2026-02-24 to 2026-03-03 window.",
+          "confidence": 1.0,
+          "evidence_ids": [
+            "ev_tool_091d3fa7"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_26318e21",
+          "statement": "Finnhub failed and the other news sources returned empty results for CNC.TO in the 2026-02-24 to 2026-03-03 window.",
+          "confidence": 1.0,
+          "evidence_ids": [
+            "ev_tool_091d3fa7"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "CNC.TO",
+          "dimension": "data_availability",
+          "framework": "sentiment",
+          "direction": "neutral",
+          "strength": 1.0,
+          "claim_ids": [
+            "cl_c296d777",
+            "cl_5f9640bc",
+            "cl_7a7e0ec4",
+            "cl_26318e21"
+          ],
+          "provenance": "aggregated from four data-availability claims"
+        }
+      ],
+      "narrative": "\n\nINSUFFICIENT_DATA: All news sources returned no usable data for CNC.TO in the 2026-02-24 to 2026-03-03 window (Finnhub failed; Alpha Vantage and GNews returned empty).\n\n## What is missing\n\n- **Company-specific news**: No headlines, dates, or source attributions were retrieved from any provider for CNC.TO over the past week.\n- **Social media / sentiment data**: No sentiment readings, daily sentiment trends, or public discussion volume were available.\n- **Corroboration data**: No source-credibility tiers or corroborating-source counts could be computed.\n\n## Why it matters\n\nWithout news or sentiment data, I cannot assess the current state of CNC.TO, identify recent catalysts, evaluate daily sentiment shifts, or provide evidence-based, actionable insights for traders and investors. Any analysis produced now would be speculative and unsupported by data.\n\nPer protocol, I am stopping here rather than fabricating headlines, prices, dates, or scenarios. A retry with a different data source or a later date window may be needed before a full report can be produced.",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    },
+    "news": {
+      "agent_id": "news_analyst",
+      "ticker": "CNC.TO",
+      "end_date": "2026-03-03",
+      "evidence": [
+        {
+          "id": "ev_tool_091d3fa7",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-11-17T11:49:33.981233Z",
+          "content": {
+            "text": "[DATA_UNAVAILABLE] role=company news for CNC.TO reason=all sources empty or failed in [2026-02-24, 2026-03-03]; failed=['finnhub']\n\nINSTRUCTION: Do NOT fabricate data. Do NOT write speculative analysis. Do NOT add tables or hypothetical scenarios. Respond with a report under 200 words that:\n  1. Starts with the exact marker `INSUFFICIENT_DATA: <short reason>`\n  2. Explains which data is missing\n  3. Stops.",
+            "full_length": 409,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-ab3afd42c3b01b8e"
+        },
+        {
+          "id": "ev_tool_1af2ec3f",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-11-17T11:49:33.981289Z",
+          "content": {
+            "text": "[DATA_UNAVAILABLE] role=global news for 2026-03-03 reason=all sources empty or failed; failed=[]\n\nINSTRUCTION: Do NOT fabricate data. Do NOT write speculative analysis. Do NOT add tables or hypothetical scenarios. Respond with a report under 200 words that:\n  1. Starts with the exact marker `INSUFFICIENT_DATA: <short reason>`\n  2. Explains which data is missing\n  3. Stops.",
+            "full_length": 375,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-beb04b28994d7af1"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_7efd5dec",
+          "statement": "Company news for CNC.TO from 2026-02-24 to 2026-03-03 was unavailable because all sources were empty or failed, including Finnhub.",
+          "confidence": 0.98,
+          "evidence_ids": [
+            "ev_tool_091d3fa7"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_fb448ab8",
+          "statement": "Global and macro news as of 2026-03-03 with a 7-day lookback was unavailable because all sources were empty or failed.",
+          "confidence": 0.98,
+          "evidence_ids": [
+            "ev_tool_1af2ec3f"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_8fc30c10",
+          "statement": "No company-specific headlines, events, or developments for CNC.TO are available in the provided evidence.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_091d3fa7"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_bd2e3744",
+          "statement": "No Fed policy, inflation, geopolitical, or sector-wide macro context is available in the provided evidence.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_1af2ec3f"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_daafe3d9",
+          "statement": "An evidence-based BUY, HOLD, or SELL recommendation for CNC.TO cannot be made from the provided news evidence.",
+          "confidence": 0.97,
+          "evidence_ids": [
+            "ev_tool_091d3fa7",
+            "ev_tool_1af2ec3f"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_0a10052b",
+          "statement": "A retry with functioning data sources is required before a trading decision can be made.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_091d3fa7",
+            "ev_tool_1af2ec3f"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "CNC.TO",
+          "dimension": "data_availability",
+          "framework": "news",
+          "direction": "neutral",
+          "strength": 0.0,
+          "claim_ids": [
+            "cl_7efd5dec",
+            "cl_fb448ab8",
+            "cl_daafe3d9"
+          ],
+          "provenance": "aggregated from data-availability and no-recommendation claims"
+        }
+      ],
+      "narrative": "\n\nINSUFFICIENT_DATA: All news sources returned no usable data for CNC.TO and global macro news\n\n## Data Status\n\nBoth required data calls failed:\n\n1. **Company news (CNC.TO, 2026-02-24 to 2026-03-03):** All sources empty or failed (Finnhub failed; no corroborating data from other providers). No headlines, events, or company-specific developments are available.\n\n2. **Global/macro news (as of 2026-03-03, 7-day lookback):** All sources empty or failed. No Fed policy, inflation, geopolitical, or sector-wide context is available.\n\n## Why This Matters\n\nWithout either company-specific or macro news data, no evidence-based assessment of CNC.TO's current trading environment is possible. Any BUY/HOLD/SELL recommendation would be speculative and unsupported, which would corrupt downstream analysis.\n\nNo further analysis, tables, or recommendations will be provided. A retry with functioning data sources is required before a trading decision can be made.",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    },
+    "fundamentals": {
+      "agent_id": "fundamentals_analyst",
+      "ticker": "CNC.TO",
+      "end_date": "2026-03-03",
+      "evidence": [
+        {
+          "id": "ev_tool_32909c56",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-11-17T11:50:51.473149Z",
+          "content": {
+            "text": "# Company Fundamentals for CNC.TO\n# Data retrieved on: 2026-11-17 19:50:31\n\n",
+            "full_length": 76,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-a98bc3e606b354cb"
+        },
+        {
+          "id": "ev_tool_13384433",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-11-17T11:50:51.473207Z",
+          "content": {
+            "text": "No income statement data found for symbol 'CNC.TO'",
+            "full_length": 50,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-9804e690731c1cf3"
+        },
+        {
+          "id": "ev_tool_18d4d55d",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-11-17T11:50:51.473229Z",
+          "content": {
+            "text": "No balance sheet data found for symbol 'CNC.TO'",
+            "full_length": 47,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-8b90cb364285f15d"
+        },
+        {
+          "id": "ev_tool_e1f2980d",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-11-17T11:50:51.473247Z",
+          "content": {
+            "text": "No cash flow data found for symbol 'CNC.TO'",
+            "full_length": 43,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-985975cff4907ec1"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_0bdea09a",
+          "statement": "No comprehensive fundamental data was returned for CNC.TO, preventing assessment of company profile, valuation metrics, or financial summary.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_32909c56"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_ffd0d0b6",
+          "statement": "No income statement data was found for CNC.TO, so revenue, margin, and earnings trajectory cannot be assessed.",
+          "confidence": 0.98,
+          "evidence_ids": [
+            "ev_tool_13384433"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_052db0ac",
+          "statement": "No balance sheet data was found for CNC.TO, so leverage, liquidity, and asset/liability health cannot be assessed.",
+          "confidence": 0.98,
+          "evidence_ids": [
+            "ev_tool_18d4d55d"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_18da9ec8",
+          "statement": "No cash flow data was found for CNC.TO, so free cash flow, capex, and dividend coverage cannot be verified.",
+          "confidence": 0.98,
+          "evidence_ids": [
+            "ev_tool_e1f2980d"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_88b10421",
+          "statement": "A fundamental trading recommendation for CNC.TO cannot be responsibly issued because all required fundamental data requests returned empty.",
+          "confidence": 0.92,
+          "evidence_ids": [
+            "ev_tool_32909c56",
+            "ev_tool_13384433",
+            "ev_tool_18d4d55d",
+            "ev_tool_e1f2980d"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "CNC.TO",
+          "dimension": "data_availability",
+          "framework": "fundamental",
+          "direction": "neutral",
+          "strength": 0.85,
+          "claim_ids": [
+            "cl_0bdea09a",
+            "cl_ffd0d0b6",
+            "cl_052db0ac",
+            "cl_18da9ec8"
+          ],
+          "provenance": "Aggregated from four claims documenting missing fundamental, income statement, balance sheet, and cash flow data."
+        }
+      ],
+      "narrative": "\n\nINSUFFICIENT_DATA: No fundamental, income statement, balance sheet, or cash flow data returned for CNC.TO (Cenovus Energy) as of 2026-03-03.\n\n## Summary of Missing Data\n\nAll four data requests for **CNC.TO** came back empty:\n\n1. **Comprehensive fundamentals** — no company profile, valuation metrics, or financial summary returned.\n2. **Income statement** — no revenue, margin, or earnings data available.\n3. **Balance sheet** — no leverage, liquidity, or asset/liability data available.\n4. **Cash flow** — no FCF, capex, or dividend coverage data available.\n\n## Why This Matters\n\nWithout this data, a trader cannot assess:\n- **Valuation** (P/E, EV/EBITDA, dividend yield) — no basis for price judgment.\n- **Earnings trajectory** — no visibility into revenue or margin trends.\n- **Financial health** — leverage and liquidity unknown, critical for an integrated oil & gas producer exposed to commodity price swings.\n- **Dividend sustainability** — Cenovus is a high-yield name; FCF coverage cannot be verified.\n\n## Recommendation\n\nNo trading recommendation can be responsibly issued on fundamentals alone with zero data. Traders should re-run the data pull once the vendor feed is restored, or source fundamentals from an alternative provider (e.g., company filings, SEDAR+, or a secondary data vendor) before acting on CNC.TO.\n\nNo further analysis is provided to avoid speculation.",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    }
+  },
+  "master_signals": {
+    "warren_buffett_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: Ticker 'CNC.TO' not found in SEC database"
+      }
+    },
+    "charlie_munger_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: Ticker 'CNC.TO' not found in SEC database"
+      }
+    },
+    "ben_graham_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: Ticker 'CNC.TO' not found in SEC database"
+      }
+    },
+    "peter_lynch_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: Ticker 'CNC.TO' not found in SEC database"
+      }
+    },
+    "phil_fisher_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: Ticker 'CNC.TO' not found in SEC database"
+      }
+    },
+    "bill_ackman_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: Ticker 'CNC.TO' not found in SEC database"
+      }
+    },
+    "michael_burry_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: Ticker 'CNC.TO' not found in SEC database"
+      }
+    },
+    "aswath_damodaran_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: Ticker 'CNC.TO' not found in SEC database"
+      }
+    },
+    "mohnish_pabrai_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: Ticker 'CNC.TO' not found in SEC database"
+      }
+    },
+    "nassim_taleb_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: Ticker 'CNC.TO' not found in SEC database"
+      }
+    },
+    "cathie_wood_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: Ticker 'CNC.TO' not found in SEC database"
+      }
+    },
+    "stanley_druckenmiller_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: Ticker 'CNC.TO' not found in SEC database"
+      }
+    },
+    "rakesh_jhunjhunwala_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: Ticker 'CNC.TO' not found in SEC database"
+      }
+    },
+    "fundamental_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "No signal generated by the skill."
+      }
+    },
+    "growth_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "No signal generated by the skill."
+      }
+    },
+    "news_sentiment_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "{'news_sentiment': {'signal': 'neutral', 'confidence': 0.0, 'metrics': {'total_articles': 0, 'bullish_articles': 0, 'bearish_articles': 0, 'neutral_articles': 0, 'articles_classified_by_llm': 0}}}"
+      }
+    },
+    "sentiment_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "{'insider_trading': {'signal': 'neutral', 'confidence': 0, 'metrics': {'total_trades': 0, 'bullish_trades': 0, 'bearish_trades': 0, 'weight': 0.3, 'weighted_bullish': 0.0, 'weighted_bearish': 0.0}}, 'news_sentiment': {'signal': 'neutral', 'confidence': 0, 'metrics': {'total_articles': 0, 'bullish_articles': 0, 'bearish_articles': 0, 'neutral_articles': 0, 'weight': 0.7, 'weighted_bullish': 0.0, 'weighted_bearish': 0.0}}, 'combined_analysis': {'total_weighted_bullish': 0.0, 'total_weighted_bearis"
+      }
+    },
+    "technical_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: 'messages'"
+      }
+    },
+    "valuation_analyst": {
+      "CNC.TO": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "No signal generated by the skill."
+      }
+    }
+  },
+  "risk_profile": {
+    "ticker": "CNC.TO",
+    "end_date": "2026-03-03",
+    "trend": {
+      "dimension": "trend",
+      "direction": "neutral",
+      "strength": 0.5,
+      "contributing_signals": 2,
+      "source_analysts": [
+        "market_analyst"
+      ],
+      "key_claims": [
+        "cl_14e31f31",
+        "cl_b1847ab2",
+        "cl_41f8d57f",
+        "cl_e5a1b224",
+        "cl_0bd5ba67"
+      ],
+      "note": ""
+    },
+    "valuation": {
+      "dimension": "valuation",
+      "direction": "neutral",
+      "strength": 0.5,
+      "contributing_signals": 1,
+      "source_analysts": [
+        "fundamentals_analyst"
+      ],
+      "key_claims": [
+        "cl_0bdea09a",
+        "cl_ffd0d0b6",
+        "cl_052db0ac",
+        "cl_18da9ec8"
+      ],
+      "note": ""
+    },
+    "tail_risk": {
+      "dimension": "tail_risk",
+      "direction": "neutral",
+      "strength": 0.0,
+      "contributing_signals": 1,
+      "source_analysts": [
+        "tail_risk_framework"
+      ],
+      "key_claims": [],
+      "note": "from framework (masters=['nassim_taleb_analyst'])"
+    },
+    "catalyst": {
+      "dimension": "catalyst",
+      "direction": "neutral",
+      "strength": 0.5,
+      "contributing_signals": 1,
+      "source_analysts": [
+        "news_analyst"
+      ],
+      "key_claims": [
+        "cl_7efd5dec",
+        "cl_fb448ab8",
+        "cl_daafe3d9"
+      ],
+      "note": ""
+    },
+    "sentiment": {
+      "dimension": "sentiment",
+      "direction": "neutral",
+      "strength": 0.5,
+      "contributing_signals": 1,
+      "source_analysts": [
+        "sentiment_analyst"
+      ],
+      "key_claims": [
+        "cl_c296d777",
+        "cl_5f9640bc",
+        "cl_7a7e0ec4",
+        "cl_26318e21"
+      ],
+      "note": ""
+    },
+    "framework_views": {
+      "intrinsic_value": {
+        "framework_id": "intrinsic_value",
+        "core_question": "内在价值是否被显著低估，且存在足够的安全边际？",
+        "verdict": "neutral",
+        "confidence": 0.0,
+        "contributing_masters": [
+          "warren_buffett_analyst",
+          "charlie_munger_analyst",
+          "ben_graham_analyst",
+          "aswath_damodaran_analyst"
+        ],
+        "total_masters_in_group": 4,
+        "key_uncertainty": "",
+        "applicable_when": "适用于成熟、盈利稳定、有可预测现金流的公司；不适用于早期或亏损公司。",
+        "claims": []
+      },
+      "growth": {
+        "framework_id": "growth",
+        "core_question": "公司能否在合理价格下持续高增长，以支撑当前估值？",
+        "verdict": "neutral",
+        "confidence": 0.0,
+        "contributing_masters": [
+          "cathie_wood_analyst",
+          "peter_lynch_analyst",
+          "phil_fisher_analyst",
+          "growth_analyst"
+        ],
+        "total_masters_in_group": 4,
+        "key_uncertainty": "",
+        "applicable_when": "适用于高增长、可复利业务；不适用于成熟周期性行业。",
+        "claims": []
+      },
+      "deep_value": {
+        "framework_id": "deep_value",
+        "core_question": "是否存在硬性数据支持的低估，且有明确的催化剂？",
+        "verdict": "neutral",
+        "confidence": 0.0,
+        "contributing_masters": [
+          "michael_burry_analyst",
+          "mohnish_pabrai_analyst",
+          "rakesh_jhunjhunwala_analyst"
+        ],
+        "total_masters_in_group": 3,
+        "key_uncertainty": "",
+        "applicable_when": "适用于有清晰资产负债表的低估公司；不适用于高杠杆或结构性衰退。",
+        "claims": []
+      },
+      "quality": {
+        "framework_id": "quality",
+        "core_question": "业务质量、护城河和管理层质量是否足以支撑长期持有？",
+        "verdict": "neutral",
+        "confidence": 0.0,
+        "contributing_masters": [
+          "bill_ackman_analyst",
+          "fundamental_analyst",
+          "valuation_analyst"
+        ],
+        "total_masters_in_group": 3,
+        "key_uncertainty": "",
+        "applicable_when": "适用于长期持有；不适用于短期事件交易。",
+        "claims": []
+      },
+      "tail_risk": {
+        "framework_id": "tail_risk",
+        "core_question": "公司在极端事件下是否脆弱，或反脆弱（从混乱中受益）？",
+        "verdict": "neutral",
+        "confidence": 0.0,
+        "contributing_masters": [
+          "nassim_taleb_analyst"
+        ],
+        "total_masters_in_group": 1,
+        "key_uncertainty": "",
+        "applicable_when": "适用于评估下行风险和非对称机会；不适用于稳健复利标的。",
+        "claims": []
+      },
+      "macro_momentum": {
+        "framework_id": "macro_momentum",
+        "core_question": "宏观和价格动量是否支持当前趋势持续？",
+        "verdict": "neutral",
+        "confidence": 0.0,
+        "contributing_masters": [
+          "stanley_druckenmiller_analyst"
+        ],
+        "total_masters_in_group": 1,
+        "key_uncertainty": "",
+        "applicable_when": "适用于趋势明确的阶段；在震荡市中易失真。",
+        "claims": []
+      },
+      "technical": {
+        "framework_id": "technical",
+        "core_question": "技术面是否显示趋势、支撑阻力或动量出现关键转折？",
+        "verdict": "neutral",
+        "confidence": 0.0,
+        "contributing_masters": [
+          "technical_analyst"
+        ],
+        "total_masters_in_group": 1,
+        "key_uncertainty": "",
+        "applicable_when": "适用于短中期交易；不适用于长期价值判断。",
+        "claims": []
+      },
+      "sentiment": {
+        "framework_id": "sentiment",
+        "core_question": "市场情绪和叙事是否与基本面脱节，或正在转向？",
+        "verdict": "neutral",
+        "confidence": 0.0,
+        "contributing_masters": [
+          "sentiment_analyst",
+          "news_sentiment_analyst"
+        ],
+        "total_masters_in_group": 2,
+        "key_uncertainty": "",
+        "applicable_when": "适用于捕捉叙事拐点；不适用于基本面锚定。",
+        "claims": []
+      }
+    },
+    "scenarios": {},
+    "overall_weights": {},
+    "falsifiers": [],
+    "confidence": 0.0,
+    "overall_verdict": "neutral",
+    "overall_score": 0.0,
+    "rating": "Hold",
+    "meta": {
+      "builder": "w3a_rule_only",
+      "total_signals": 6,
+      "dimension_weights": {
+        "trend": 0.2,
+        "valuation": 0.25,
+        "tail_risk": 0.2,
+        "catalyst": 0.15,
+        "sentiment": 0.2
+      }
+    }
+  },
+  "final_rating": "Hold",
+  "reasoning_mode": "framework",
+  "price_at_decision": null,
+  "price_at_1m": null,
+  "price_at_3m": null,
+  "price_at_6m": null,
+  "outcome": "pending",
+  "outcome_details": null,
+  "meta": {
+    "agent": "portfolio_manager",
+    "decision_length": 4863,
+    "has_risk_profile": true
+  }
+}

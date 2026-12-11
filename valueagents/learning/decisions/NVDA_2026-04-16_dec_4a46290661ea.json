@@ -1,0 +1,987 @@
+{
+  "decision_id": "dec_4a46290661ea",
+  "ticker": "NVDA",
+  "end_date": "2026-04-16",
+  "timestamp": "2026-12-11T04:21:48.024220Z",
+  "evidence_graph": {
+    "market": {
+      "agent_id": "market_analyst",
+      "ticker": "NVDA",
+      "end_date": "2026-04-16",
+      "evidence": [
+        {
+          "id": "ev_tool_e8da69f2",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T10:18:16.162943Z",
+          "content": {
+            "text": "No data found for symbol 'NVDA' between 2025-10-01 and 2026-04-16",
+            "full_length": 65,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-8e7a19dc998c94e4"
+        },
+        {
+          "id": "ev_tool_893e96f2",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T10:18:16.163052Z",
+          "content": {
+            "text": "## close_10_ema values from 2026-02-15 to 2026-04-16:\n\n2026-04-16: N/A: Not a trading day (weekend or holiday)\n2026-04-15: 186.33998469666443\n2026-04-14: 183.7266805146732\n2026-04-13: 181.05505892657106\n2026-04-12: N/A: Not a trading day (weekend or holiday)\n2026-04-11: N/A: Not a trading day (weekend or holiday)\n2026-04-10: 179.38354790569625\n2026-04-09: 177.49111285913222\n2026-04-08: 176.22296362253314\n2026-04-07: 175.07809377649883\n2026-04-06: 174.55983054454023\n2026-04-05: N/A: Not a trading day (weekend or holiday)\n2026-04-04: N/A: Not a trading day (weekend or holiday)\n2026-04-03: N/A: Not a trading day (weekend or holiday)\n2026-04-02: 174.02822469115682\n2026-04-01: 173.43382613619687\n2026-03-31: 173.070365950317\n2026-03-30: 172.92497852260968\n2026-03-29: N/A: Not a trading day (weekend or holiday)\n2026-03-28: N/A: Not a trading day (weekend or holiday)\n2026-03-27: 174.79044819647083\n2026-03-26: 176.5502708317109\n2026-03-25: 177.87769578975602\n2026-03-24: 177.85317549650736\n2026-03-23: 178.59354791044478\n2026-03-22: N/A: Not a trading day (weekend or holiday)\n2026-03-21: N/A: Not a trading day (weekend or holiday)\n2026-03-20: 179.40104559063045\n2026-03-19: 181.03879150747193\n2026-03-18: 181.74330078560803\n2026-03-17: 182.1970631292414\n2026-03-16: 182.4129808580485\n2026-03-15: N/A: Not a trading day (weekend or holiday)\n2026-03-14: N/A: Not a trading day (weekend or holiday)\n2026-03-13: 182.39131715332664\n2026-03-12: 183.0222862592308\n2026-03-11: 183.15373412261022\n2026-03-10: 182.67465941374581\n2026-03-09: 182.37025158815462\n2026-03-08: N/A: Not a trading day (weekend or holiday)\n2026-03-07: N/A: Not a trading day (weekend or holiday)\n2026-03-06: 182.4674595962428\n2026-03-05: 183.65538152583323\n2026-03-04: 183.8854470493691\n2026-03-03: 184.23304449480185\n2026-03-02: 185.31971375211023\n2026-03-01: N/A: Not a trading day (weekend or holiday)\n2026-02-28: N/A: Not a trading day (weekend or holiday)\n2026-02-27: 186.10998936130312\n2026-02-26: 188.24681750930105\n2026",
+            "full_length": 2642,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-b640ce80de79335a"
+        },
+        {
+          "id": "ev_tool_61d76339",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T10:18:16.163085Z",
+          "content": {
+            "text": "## close_50_sma values from 2025-12-17 to 2026-04-16:\n\n2026-04-16: N/A: Not a trading day (weekend or holiday)\n2026-04-15: 181.67530456542968\n2026-04-14: 181.4109313964844\n2026-04-13: 181.30354217529296\n2026-04-12: N/A: Not a trading day (weekend or holiday)\n2026-04-11: N/A: Not a trading day (weekend or holiday)\n2026-04-10: 181.36708709716797\n2026-04-09: 181.42445678710936\n2026-04-08: 181.51609649658204\n2026-04-07: 181.60335540771484\n2026-04-06: 181.7938119506836\n2026-04-05: N/A: Not a trading day (weekend or holiday)\n2026-04-04: N/A: Not a trading day (weekend or holiday)\n2026-04-03: N/A: Not a trading day (weekend or holiday)\n2026-04-02: 181.93705505371094\n2026-04-01: 182.0549984741211\n2026-03-31: 182.10102661132814\n2026-03-30: 182.33650939941407\n2026-03-29: N/A: Not a trading day (weekend or holiday)\n2026-03-28: N/A: Not a trading day (weekend or holiday)\n2026-03-27: 182.77221252441407\n2026-03-26: 183.08320556640626\n2026-03-25: 183.3732766723633\n2026-03-24: 183.49779266357422\n2026-03-23: 183.69004516601564\n2026-03-22: N/A: Not a trading day (weekend or holiday)\n2026-03-21: N/A: Not a trading day (weekend or holiday)\n2026-03-20: 183.8771173095703\n2026-03-19: 184.2038424682617\n2026-03-18: 184.37656829833983\n2026-03-17: 184.5301675415039\n2026-03-16: 184.66782836914064\n2026-03-15: N/A: Not a trading day (weekend or holiday)\n2026-03-14: N/A: Not a trading day (weekend or holiday)\n2026-03-13: 184.73297302246092\n2026-03-12: 184.8780059814453\n2026-03-11: 184.97900939941405\n2026-03-10: 185.0684555053711\n2026-03-09: 185.14495361328125\n2026-03-08: N/A: Not a trading day (weekend or holiday)\n2026-03-07: N/A: Not a trading day (weekend or holiday)\n2026-03-06: 185.27563873291015\n2026-03-05: 185.39257720947265\n2026-03-04: 185.34576232910158\n2026-03-03: 185.16846160888673\n2026-03-02: 184.98697662353516\n2026-03-01: N/A: Not a trading day (weekend or holiday)\n2026-02-28: N/A: Not a trading day (weekend or holiday)\n2026-02-27: 184.89215057373048\n2026-02-26: 184.8742205810547\n2026-",
+            "full_length": 4962,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-b9d9ffc6e20d5f4b"
+        },
+        {
+          "id": "ev_tool_f4428a6f",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T10:18:16.163111Z",
+          "content": {
+            "text": "## close_200_sma values from 2025-08-09 to 2026-04-16:\n\n2026-04-16: N/A: Not a trading day (weekend or holiday)\n2026-04-15: 180.61120864868164\n2026-04-14: 180.40627433776856\n2026-04-13: 180.1994994354248\n2026-04-12: N/A: Not a trading day (weekend or holiday)\n2026-04-11: N/A: Not a trading day (weekend or holiday)\n2026-04-10: 180.02504943847657\n2026-04-09: 179.82206565856933\n2026-04-08: 179.62401588439943\n2026-04-07: 179.43348709106445\n2026-04-06: 179.2708982849121\n2026-04-05: N/A: Not a trading day (weekend or holiday)\n2026-04-04: N/A: Not a trading day (weekend or holiday)\n2026-04-03: N/A: Not a trading day (weekend or holiday)\n2026-04-02: 179.103828125\n2026-04-01: 178.9408416748047\n2026-03-31: 178.77247825622558\n2026-03-30: 178.62592765808105\n2026-03-29: N/A: Not a trading day (weekend or holiday)\n2026-03-28: N/A: Not a trading day (weekend or holiday)\n2026-03-27: 178.5145420074463\n2026-03-26: 178.39702934265136\n2026-03-25: 178.2543659210205\n2026-03-24: 178.0701153564453\n2026-03-23: 177.89458297729493\n2026-03-22: N/A: Not a trading day (weekend or holiday)\n2026-03-21: N/A: Not a trading day (weekend or holiday)\n2026-03-20: 177.72646942138672\n2026-03-19: 177.5695132446289\n2026-03-18: 177.364249420166\n2026-03-17: 177.13861755371093\n2026-03-16: 176.92558181762695\n2026-03-15: N/A: Not a trading day (weekend or holiday)\n2026-03-14: N/A: Not a trading day (weekend or holiday)\n2026-03-13: 176.68431091308594\n2026-03-12: 176.46126838684083\n2026-03-11: 176.20286811828612\n2026-03-10: 175.9377424621582\n2026-03-09: 175.6738133239746\n2026-03-08: N/A: Not a trading day (weekend or holiday)\n2026-03-07: N/A: Not a trading day (weekend or holiday)\n2026-03-06: 175.43328956604003\n2026-03-05: 175.22274642944336\n2026-03-04: 174.9838653564453\n2026-03-03: 174.74364013671874\n2026-03-02: 174.52084548950197\n2026-03-01: N/A: Not a trading day (weekend or holiday)\n2026-02-28: N/A: Not a trading day (weekend or holiday)\n2026-02-27: 174.2590097808838\n2026-02-26: 173.98901248931884\n2026-02-25: ",
+            "full_length": 9998,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-9a01c6536d62219c"
+        },
+        {
+          "id": "ev_tool_54279882",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T10:18:16.163137Z",
+          "content": {
+            "text": "## macd values from 2026-01-16 to 2026-04-16:\n\n2026-04-16: N/A: Not a trading day (weekend or holiday)\n2026-04-15: 3.123284262076737\n2026-04-14: 2.050627264064701\n2026-04-13: 0.8910614770366863\n2026-04-12: N/A: Not a trading day (weekend or holiday)\n2026-04-11: N/A: Not a trading day (weekend or holiday)\n2026-04-10: 0.1283251089730868\n2026-04-09: -0.7781035611307061\n2026-04-08: -1.444997581503543\n2026-04-07: -2.089573686917788\n2026-04-06: -2.4782250657914062\n2026-04-05: N/A: Not a trading day (weekend or holiday)\n2026-04-04: N/A: Not a trading day (weekend or holiday)\n2026-04-03: N/A: Not a trading day (weekend or holiday)\n2026-04-02: -2.8915833695228628\n2026-04-01: -3.3517628154703516\n2026-03-31: -3.72403387082565\n2026-03-30: -4.008095515233094\n2026-03-29: N/A: Not a trading day (weekend or holiday)\n2026-03-28: N/A: Not a trading day (weekend or holiday)\n2026-03-27: -3.3762206510608053\n2026-03-26: -2.7589541703541727\n2026-03-25: -2.308266132913502\n2026-03-24: -2.454042259513386\n2026-03-23: -2.2514539034482937\n2026-03-22: N/A: Not a trading day (weekend or holiday)\n2026-03-21: N/A: Not a trading day (weekend or holiday)\n2026-03-20: -2.004756868722211\n2026-03-19: -1.3625349434960867\n2026-03-18: -1.1173519130236684\n2026-03-17: -0.9747763573409145\n2026-03-16: -0.9337968723076244\n2026-03-15: N/A: Not a trading day (weekend or holiday)\n2026-03-14: N/A: Not a trading day (weekend or holiday)\n2026-03-13: -0.998749491563359\n2026-03-12: -0.7658951407321126\n2026-03-11: -0.7506637000729768\n2026-03-10: -1.0134182230027875\n2026-03-09: -1.2052402066963452\n2026-03-08: N/A: Not a trading day (weekend or holiday)\n2026-03-07: N/A: Not a trading day (weekend or holiday)\n2026-03-06: -1.2175367204763177\n2026-03-05: -0.7256741734656771\n2026-03-04: -0.6471478843631076\n2026-03-03: -0.5070805879542206\n2026-03-02: -0.0176905398976146\n2026-03-01: N/A: Not a trading day (weekend or holiday)\n2026-02-28: N/A: Not a trading day (weekend or holiday)\n2026-02-27: 0.3607615697760309\n2026-02-26: 1.375",
+            "full_length": 3845,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-8d193b593a86ca8b"
+        },
+        {
+          "id": "ev_tool_7b854706",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T10:18:16.163164Z",
+          "content": {
+            "text": "## macdh values from 2026-01-16 to 2026-04-16:\n\n2026-04-16: N/A: Not a trading day (weekend or holiday)\n2026-04-15: 2.904325399915646\n2026-04-14: 2.557749751882522\n2026-04-13: 2.0376214028251374\n2026-04-12: N/A: Not a trading day (weekend or holiday)\n2026-04-11: N/A: Not a trading day (weekend or holiday)\n2026-04-10: 1.7842903854678223\n2026-04-09: 1.323934311730985\n2026-04-08: 0.9880238692908945\n2026-04-07: 0.5904537311993727\n2026-04-06: 0.34941578512559746\n2026-04-05: N/A: Not a trading day (weekend or holiday)\n2026-04-04: N/A: Not a trading day (weekend or holiday)\n2026-04-03: N/A: Not a trading day (weekend or holiday)\n2026-04-02: 0.02341142767553972\n2026-04-01: -0.4309151613530644\n2026-03-31: -0.9109150070466296\n2026-03-30: -1.4227054032157316\n2026-03-29: N/A: Not a trading day (weekend or holiday)\n2026-03-28: N/A: Not a trading day (weekend or holiday)\n2026-03-27: -1.1465068898473754\n2026-03-26: -0.8158671316025867\n2026-03-25: -0.5691458770625628\n2026-03-24: -0.8572084729280878\n2026-03-23: -0.8689222350950174\n2026-03-22: N/A: Not a trading day (weekend or holiday)\n2026-03-21: N/A: Not a trading day (weekend or holiday)\n2026-03-20: -0.8394557591426894\n2026-03-19: -0.40709777370223754\n2026-03-18: -0.26368918665537855\n2026-03-17: -0.1870359276364696\n2026-03-16: -0.19281542451229705\n2026-03-15: N/A: Not a trading day (weekend or holiday)\n2026-03-14: N/A: Not a trading day (weekend or holiday)\n2026-03-13: -0.30597189989610607\n2026-03-12: -0.1496105240388863\n2026-03-11: -0.1717817143894721\n2026-03-10: -0.47748166591665087\n2026-03-09: -0.7886740660893714\n2026-03-08: N/A: Not a trading day (weekend or holiday)\n2026-03-07: N/A: Not a trading day (weekend or holiday)\n2026-03-06: -0.998139096391687\n2026-03-05: -0.7558113234789682\n2026-03-04: -0.8662378652461408\n2026-03-03: -0.9427300351487891\n2026-03-02: -0.6890224958793804\n2026-03-01: N/A: Not a trading day (weekend or holiday)\n2026-02-28: N/A: Not a trading day (weekend or holiday)\n2026-02-27: -0.48282601017558\n2026-02-",
+            "full_length": 3880,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-b32b99bd2fcb422f"
+        },
+        {
+          "id": "ev_tool_0e0944f4",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T10:18:16.163189Z",
+          "content": {
+            "text": "## rsi values from 2026-02-15 to 2026-04-16:\n\n2026-04-16: N/A: Not a trading day (weekend or holiday)\n2026-04-15: 69.77216407061721\n2026-04-14: 68.0675113025895\n2026-04-13: 61.99609167909577\n2026-04-12: N/A: Not a trading day (weekend or holiday)\n2026-04-11: N/A: Not a trading day (weekend or holiday)\n2026-04-10: 61.35166865297755\n2026-04-09: 56.60928376456208\n2026-04-08: 54.60385199797163\n2026-04-07: 49.93042771382242\n2026-04-06: 49.37104823786434\n2026-04-05: N/A: Not a trading day (weekend or holiday)\n2026-04-04: N/A: Not a trading day (weekend or holiday)\n2026-04-03: N/A: Not a trading day (weekend or holiday)\n2026-04-02: 49.08397421636278\n2026-04-01: 47.262537727234495\n2026-03-31: 45.77989140449079\n2026-03-30: 34.00004455793801\n2026-03-29: N/A: Not a trading day (weekend or holiday)\n2026-03-28: N/A: Not a trading day (weekend or holiday)\n2026-03-27: 35.84097666090397\n2026-03-26: 38.940195889597554\n2026-03-25: 46.38988988033531\n2026-03-24: 41.53157530164124\n2026-03-23: 41.97822030420995\n2026-03-22: N/A: Not a trading day (weekend or holiday)\n2026-03-21: N/A: Not a trading day (weekend or holiday)\n2026-03-20: 37.8299869832469\n2026-03-19: 43.59918892102641\n2026-03-18: 45.62801785054288\n2026-03-17: 47.32851694570875\n2026-03-16: 48.75102791616194\n2026-03-15: N/A: Not a trading day (weekend or holiday)\n2026-03-14: N/A: Not a trading day (weekend or holiday)\n2026-03-13: 45.2319066900262\n2026-03-12: 48.22394824439974\n2026-03-11: 51.37988946546158\n2026-03-10: 50.04588328696711\n2026-03-09: 47.82710685067693\n2026-03-08: N/A: Not a trading day (weekend or holiday)\n2026-03-07: N/A: Not a trading day (weekend or holiday)\n2026-03-06: 42.41625913674791\n2026-03-05: 47.661889771591056\n2026-03-04: 47.33317992805919\n2026-03-03: 44.08313836129204\n2026-03-02: 46.23635412392088\n2026-03-01: N/A: Not a trading day (weekend or holiday)\n2026-02-28: N/A: Not a trading day (weekend or holiday)\n2026-02-27: 40.34630610439452\n2026-02-26: 47.35897996656785\n2026-02-25: 61.00213979696507\n2026-02-",
+            "full_length": 2625,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-991bc1ac5a7d7a57"
+        },
+        {
+          "id": "ev_tool_595b6035",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T10:18:16.163214Z",
+          "content": {
+            "text": "## boll values from 2026-02-15 to 2026-04-16:\n\n2026-04-16: N/A: Not a trading day (weekend or holiday)\n2026-04-15: 178.6903045654297\n2026-04-14: 177.8465835571289\n2026-04-13: 177.1846580505371\n2026-04-12: N/A: Not a trading day (weekend or holiday)\n2026-04-11: N/A: Not a trading day (weekend or holiday)\n2026-04-10: 176.7334129333496\n2026-04-09: 176.45997619628906\n2026-04-08: 176.56556549072266\n2026-04-07: 176.69904632568358\n2026-04-06: 176.92517318725587\n2026-04-05: N/A: Not a trading day (weekend or holiday)\n2026-04-04: N/A: Not a trading day (weekend or holiday)\n2026-04-03: N/A: Not a trading day (weekend or holiday)\n2026-04-02: 176.93366088867188\n2026-04-01: 177.22951431274413\n2026-03-31: 177.59210739135742\n2026-03-30: 177.87302856445314\n2026-03-29: N/A: Not a trading day (weekend or holiday)\n2026-03-28: N/A: Not a trading day (weekend or holiday)\n2026-03-27: 178.73468399047852\n2026-03-26: 179.2158348083496\n2026-03-25: 179.89519271850585\n2026-03-24: 180.7353973388672\n2026-03-23: 181.61396179199218\n2026-03-22: N/A: Not a trading day (weekend or holiday)\n2026-03-21: N/A: Not a trading day (weekend or holiday)\n2026-03-20: 182.40586471557617\n2026-03-19: 183.25803833007814\n2026-03-18: 183.72272338867188\n2026-03-17: 184.09974822998046\n2026-03-16: 184.25066146850585\n2026-03-15: N/A: Not a trading day (weekend or holiday)\n2026-03-14: N/A: Not a trading day (weekend or holiday)\n2026-03-13: 184.22974700927733\n2026-03-12: 184.56244812011718\n2026-03-11: 184.90609817504884\n2026-03-10: 185.03060455322264\n2026-03-09: 185.2930694580078\n2026-03-08: N/A: Not a trading day (weekend or holiday)\n2026-03-07: N/A: Not a trading day (weekend or holiday)\n2026-03-06: 185.43052825927734\n2026-03-05: 185.13469390869142\n2026-03-04: 184.6789924621582\n2026-03-03: 184.54452362060547\n2026-03-02: 184.8214317321777\n2026-03-01: N/A: Not a trading day (weekend or holiday)\n2026-02-28: N/A: Not a trading day (weekend or holiday)\n2026-02-27: 185.25223388671873\n2026-02-26: 186.01522598266598\n2026-02-25: ",
+            "full_length": 2643,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-b090a304bc569be7"
+        },
+        {
+          "id": "ev_tool_bf30a280",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T10:18:16.163238Z",
+          "content": {
+            "text": "## atr values from 2026-02-15 to 2026-04-16:\n\n2026-04-16: N/A: Not a trading day (weekend or holiday)\n2026-04-15: 5.343992041069454\n2026-04-14: 5.397995875990406\n2026-04-13: 5.261524855633899\n2026-04-12: N/A: Not a trading day (weekend or holiday)\n2026-04-11: N/A: Not a trading day (weekend or holiday)\n2026-04-10: 5.3658869807526335\n2026-04-09: 5.312000534063389\n2026-04-08: 5.455492320083062\n2026-04-07: 5.326508850086269\n2026-04-06: 5.38606384932432\n2026-04-05: N/A: Not a trading day (weekend or holiday)\n2026-04-04: N/A: Not a trading day (weekend or holiday)\n2026-04-03: N/A: Not a trading day (weekend or holiday)\n2026-04-02: 5.64482743405472\n2026-04-01: 5.610098058982074\n2026-03-31: 5.814066434214966\n2026-03-30: 5.5371951118603935\n2026-03-29: N/A: Not a trading day (weekend or holiday)\n2026-03-28: N/A: Not a trading day (weekend or holiday)\n2026-03-27: 5.566215292273502\n2026-03-26: 5.670259020630091\n2026-03-25: 5.528679144752659\n2026-03-24: 5.4926768026901405\n2026-03-23: 5.743549585956261\n2026-03-22: N/A: Not a trading day (weekend or holiday)\n2026-03-21: N/A: Not a trading day (weekend or holiday)\n2026-03-20: 5.750896260794581\n2026-03-19: 5.669156640048373\n2026-03-18: 5.7520034939974645\n2026-03-17: 5.96075826294625\n2026-03-16: 6.134232376131886\n2026-03-15: N/A: Not a trading day (weekend or holiday)\n2026-03-14: N/A: Not a trading day (weekend or holiday)\n2026-03-13: 5.944819773475137\n2026-03-12: 5.930869204641254\n2026-03-11: 6.059134842514892\n2026-03-10: 6.282320454562469\n2026-03-09: 6.426144084656511\n2026-03-08: N/A: Not a trading day (weekend or holiday)\n2026-03-07: N/A: Not a trading day (weekend or holiday)\n2026-03-06: 6.3572977697804705\n2026-03-05: 6.346755341708942\n2026-03-04: 6.361449899837734\n2026-03-03: 6.494506729831306\n2026-03-02: 6.568072207121777\n2026-03-01: N/A: Not a trading day (weekend or holiday)\n2026-02-28: N/A: Not a trading day (weekend or holiday)\n2026-02-27: 6.397510464288093\n2026-02-26: 6.237582721782175\n2026-02-25: 5.856176258280654\n2026-0",
+            "full_length": 2625,
+            "truncated": true
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-810af406052e5597"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_600fb625",
+          "statement": "The 50 SMA vs 200 SMA gap collapsed to +1.06 points (181.68 vs 180.61) on 2026-04-15, averting a death cross by roughly one point after the 50 SMA turned up.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_61d76339",
+            "ev_tool_f4428a6f"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_46880f50",
+          "statement": "The 200 SMA has risen monotonically to 180.61 on 2026-04-15, keeping the strategic uptrend intact, but its per-session gain has decelerated from ~0.36 (Jan/Feb) to ~0.17 (Apr), thinning the cushion under price.",
+          "confidence": 0.8,
+          "evidence_ids": [
+            "ev_tool_f4428a6f"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_41a26418",
+          "statement": "The 50 SMA printed three consecutive up-ticks (181.30 on 04-13 → 181.41 on 04-14 → 181.68 on 04-15), its first sustained upturn after a three-month decline from a 186.09 peak.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_61d76339"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_86b6a4af",
+          "statement": "The 10 EMA crossed above the 50 SMA on 2026-04-14 (183.73 vs 181.41) and extended to 186.34 by 2026-04-15, a fresh bullish fast/slow crossover following an 8.5% V-shaped drawdown.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_893e96f2",
+            "ev_tool_61d76339"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_b801cfa6",
+          "statement": "The moving-average stack is inverted at the slow end — the 20 SMA (Bollinger middle, 178.69) sits 1.92 points below the 200 SMA (180.61) and is unrepaired — while the 10 EMA is 7.65 points (4.28%, ~1.43x ATR) above the 20 SMA, signalling short-term extension.",
+          "confidence": 0.8,
+          "evidence_ids": [
+            "ev_tool_595b6035",
+            "ev_tool_f4428a6f",
+            "ev_tool_893e96f2",
+            "ev_tool_bf30a280"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_01a8035e",
+          "statement": "MACD momentum is accelerating bullishly: the MACD line rose to +3.123 on 2026-04-15 (above zero since 04-10) with the histogram at +2.904, the widest and ninth consecutive positive/expanding bar in the dataset.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_54279882",
+            "ev_tool_7b854706"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_8735b170",
+          "statement": "RSI climbed to 69.77 on 2026-04-15, the highest reading in the 60-day window and the first push at the 70 line in about two months, while the March low of 34.00 never breached 30 — a momentum-softening correction rather than panic distribution.",
+          "confidence": 0.8,
+          "evidence_ids": [
+            "ev_tool_0e0944f4"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_f2c8b39c",
+          "statement": "ATR has compressed ~19.9% to 5.344 (2.94% of price) while price rallied 7.7% in 11 sessions, and the three lower averages now occupy a 2.99-point band only 0.56x the daily ATR — a fragile cluster that is a high-probability precursor to volatility expansion.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_bf30a280",
+            "ev_tool_595b6035",
+            "ev_tool_61d76339",
+            "ev_tool_f4428a6f"
+          ],
+          "framework": "technical",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "NVDA",
+          "dimension": "trend",
+          "framework": "technical",
+          "direction": "bullish",
+          "strength": 0.75,
+          "claim_ids": [
+            "cl_600fb625",
+            "cl_41a26418",
+            "cl_86b6a4af"
+          ],
+          "provenance": "aggregated from 3 technical claims on moving-average convergence, 50 SMA inflection and the 10/50 bullish crossover"
+        },
+        {
+          "ticker": "NVDA",
+          "dimension": "momentum",
+          "framework": "technical",
+          "direction": "bullish",
+          "strength": 0.8,
+          "claim_ids": [
+            "cl_01a8035e",
+            "cl_8735b170"
+          ],
+          "provenance": "aggregated from 2 technical claims on MACD/histogram acceleration and RSI strength without oversold panic"
+        },
+        {
+          "ticker": "NVDA",
+          "dimension": "volatility",
+          "framework": "technical",
+          "direction": "neutral",
+          "strength": 0.5,
+          "claim_ids": [
+            "cl_b801cfa6",
+            "cl_f2c8b39c"
+          ],
+          "provenance": "aggregated from 2 technical claims on ATR compression squeeze and short-term extension, direction of resolution unresolved"
+        }
+      ],
+      "narrative": "# NVDA — Technical Structure & Indicator Report\n**Analysis date:** 2026-04-16 (last completed session: **2026-04-15**)\n\n---\n\n## Indicator Selection Rationale\n\nI selected **8 indicators** spanning four distinct information dimensions, deliberately avoiding redundancy:\n\n| Dimension | Selected | Rationale |\n|---|---|---|\n| Trend (multi-horizon) | `close_10_ema`, `close_50_sma`, `close_200_sma` | Three non-overlapping time constants (fast/medium/strategic) — the core of this analysis |\n| Momentum | `macd`, `macdh`, `rsi` | MACD line = trend-change timing; histogram = acceleration/crossover; RSI = exhaustion/extension. I **skipped `macds`** because the signal line is exactly derivable (MACD − histogram) and would be redundant |\n| Volatility | `atr`, `boll` (middle) | ATR = absolute risk budget; Bollinger middle = dynamic mean benchmark. I **skipped `boll_ub`/`boll_lb`** — band width is already captured by ATR, and the two bands are mutually redundant |\n| Volume | *none* | `vwma` omitted — the raw price/volume feed returned no data (see Data Gaps), so any volume-weighted read would be unsupported |\n\n---\n\n## 1. The Dominant Story: A 4-Month Convergence That Just Resolved\n\nThe single most important feature of this chart is **not** the recent rally — it is that three moving averages have been compressing into each other for four months, and the rally arrived at the exact moment of maximum compression.\n\n**The 50 SMA vs. 200 SMA gap has collapsed from ~29 points to ~1 point:**\n\n| Date | 50 SMA | 200 SMA | Gap |\n|---|---|---|---|\n| 2025-12-17 | 185.44 | 156.29 | **+29.15** |\n| 2026-02-13 | 183.68 | 170.99 | +12.69 |\n| 2026-03-30 | 182.34 | 178.63 | +3.71 |\n| 2026-04-10 | 181.37 | 180.03 | +1.34 |\n| **2026-04-15** | **181.68** | **180.61** | **+1.06** |\n\nA falling 50 SMA meeting a rising 200 SMA is the textbook precursor to a **death cross**. NVDA came within **1.06 points (0.59%)** of that signal around 2026-04-10/13 — and then the 50 SMA turned *up* and pulled away. **The death cross was averted by roughly one point.** This is the pivotal structural event in the dataset and it happened in the last three sessions.\n\n---\n\n## 2. Long-Term Trend (200 SMA): Intact but Decelerating\n\nThe 200 SMA has risen in **every single session** across the entire 8-month window — 137.50 (Aug 2025) → **180.61** (Apr 15), a monotonic +43 point advance. The strategic uptrend is unbroken.\n\nHowever, the **slope is decelerating materially**:\n\n| Month | 200 SMA gain/session |\n|---|---|\n| Jan 2026 | +0.362 |\n| Feb 2026 | +0.358 |\n| Mar 2026 | +0.193 |\n| Apr 2026 (partial) | +0.167 |\n\nThe long-term trend's upward thrust has **roughly halved since February**. This matters for two reasons: (a) it explains how quickly the 50 SMA was able to converge on it, and (b) it means the 200 SMA is providing a **thinner cushion** than it was three months ago. A flattening 200 SMA is not a bearish signal in itself, but it removes the margin for error in the medium-term structure.\n\n---\n\n## 3. Medium-Trend (50 SMA): The Inflection\n\nThe 50 SMA **peaked at 186.09 on 2026-01-07**, then ground lower for three months to a trough of **181.30 on 2026-04-13** — a slow, low-conviction decline of −4.79 points (−2.58%), or roughly −0.07/session.\n\nCritically, the last three sessions read **181.30 → 181.41 → 181.68** — three consecutive up-ticks. This is the **first sustained upturn since early March**, and it is the mechanical reason the death cross never printed.\n\n**Caveat:** the 50 SMA is still the *flattest* average in the stack (+0.19/session vs. the 10 EMA's +1.29/session). It is rising ~7× slower than the fast average. The medium-term trend has *turned*, but it has not yet *confirmed*.\n\n---\n\n## 4. Short-Term: A Sharp V-Recovery, Now Extended\n\nThe 10 EMA traces a clean V:\n\n- **2026-02-25:** 189.15 (local peak)\n- **2026-03-31:** 173.07 (trough) — **−16.08 points, −8.5%**\n- **2026-04-15:** 186.34 — **+13.27 points, +7.67% in 11 sessions**\n\nThe 10 EMA crossed **above the 50 SMA on 2026-04-14** (183.73 vs. 181.41) — a fresh bullish fast/slow crossover.\n\n**The moving-average stack is currently unusual and diagnostic:**\n\n```\n10 EMA   186.34   ← fastest, highest\n50 SMA   181.68\n200 SMA  180.61\n20 SMA   178.69   ← SLOWEST, LOWEST\n```\n\nThe **20 SMA sits below the 200 SMA by 1.92 points** — a short-term death cross of the 20/200 pair. This is the fingerprint of a sharp, fast sell-off that dragged the quickest medium average beneath the slowest. It is **not yet repaired**: the 20 SMA needs roughly 2 more points of climb (≈3–4 sessions at the current +0.56/session pace) to reclaim the 200 SMA.\n\n**Extension warning:** the 10 EMA is **7.65 points (4.28%) above the 20 SMA** — equivalent to **1.43× ATR**. That is stretched for a 10-session move.\n\n---\n\n## 5. Momentum: Strong, Accelerating, and Stacking Confirmations\n\nThe MACD family produced a **triple-stacked bullish sequence** in three weeks:\n\n| Event | Date | Evidence |\n|---|---|---|\n| MACD crosses above signal | **2026-04-02** | Histogram flips −0.431 → **+0.023** |\n| MACD crosses above zero | **2026-04-10** | −0.778 → **+0.128** |\n| Signal line crosses above zero | **2026-04-15** | −0.507 → **+0.219** (derived) |\n\nThe MACD line swung from **−4.008 (Mar 30)** to **+3.123 (Apr 15)** — a **7.13-point reversal in 12 sessions**, and now sits **67% above its February peak of 1.869**.\n\nThe histogram has printed **nine consecutive positive and expanding bars** (Apr 2 → Apr 15), growing at a remarkably steady ~+0.35/session with no deceleration. At **+2.904**, it is **2.9× the February peak of +1.007** — a far more forceful thrust than the prior rally.\n\n**RSI confirms:** 34.00 (Mar 30) → **69.77 (Apr 15)**, a **+35.8-point** surge in 12 sessions. This is the **highest RSI in the 60-day window** and the first push at the 70 line in roughly two months.\n\n**Two important nuances:**\n\n1. **The March low was not oversold.** RSI bottomed at **34.00** — it never breached 30. The correction was momentum-*softening*, not panic distribution. That is a structurally bullish characteristic and consistent with the V-recovery that followed.\n\n2. **No divergence at the low.** The 10 EMA trough (Mar 31), RSI trough (Mar 30), and MACD trough (Mar 30) all aligned. Momentum *confirmed* price — the recovery is not built on a bearish-divergence trap.\n\n**The counterweight — MACD-signal spread risk:** the current spread of **2.904 is the widest in the dataset**. For comparison, in the February cycle the spread collapsed from **+1.007 (Feb 25) to −0.483 (Feb 27)** — a 1.49-point collapse in two sessions — while the MACD line fell from 1.87 to 0.36. **A wide spread can mean-revert through a flat or modestly lower price.** Traders should expect that a pause or shallow pullback is entirely compatible with the bullish structure holding.\n\n---\n\n## 6. Volatility: A Compression Squeeze\n\nATR has contracted steadily and is now the quietest it has been in the window:\n\n| Date | ATR |\n|---|---|\n| 2026-03-02 | 6.568 |\n| 2026-03-17 | 5.961 |\n| 2026-04-01 | 5.610 |\n| **2026-04-13** | **5.262** (trough) |\n| 2026-04-15 | 5.344 |\n\nThat is **−19.9% over ~30 sessions**, stabilizing around 5.3–5.4 (≈**2.94%** of the ~181 price level).\n\n**The critical observation:** ATR is *contracting* while price rallies 7.7% in 11 sessions. Rallies driven by panic or climax typically carry expanding volatility. This one is an **orderly, low-volatility grind higher** — historically the more durable pattern, and it suggests institutional accumulation rather than short-covering spikes.\n\n**But it creates a squeeze.** The three lower moving averages now occupy a band of just **178.69 → 181.68 = 2.99 points (1.65% of price)**. That cluster width is **only 0.56× the daily ATR** — the averages are compressed to *less than half of one day's normal range*. This is a high-probability precursor to volatility expansion. The direction of resolution is the question, and momentum currently points up — but the tightness means the cluster is fragile enough to be pierced by ordinary noise.\n\n---\n\n## 7. Actionable Levels & Framework\n\n**Support cluster (the linchpin zone): 178.69 – 181.68**\n- **181.68** — 50 SMA (medium-term trend pivot)\n- **180.61** — 200 SMA (strategic trend pivot; the averted death cross)\n- **178.69** — 20 SMA (lowest MA in the stack)\n\n**Invalidation logic:** A close below the 200 SMA alone (180.61) is *not* a clean signal, because the 20 SMA already sits 1.92 below it. The **cleanest structural invalidation is a close below 178.69** — the lowest moving average in the cluster.\n\n**ATR-based stops (more robust than cluster stops):**\n- 1.5×ATR below the 10 EMA: 186.34 − 8.01 = **178.33** (sits just under the 20 SMA — tight, noise-prone)\n- 2.0×ATR below the 10 EMA: 186.34 − 10.69 = **175.65** (below the entire cluster — more durable)\n- Given the cluster is only 0.56× ATR wide, **stops placed immediately below 178.69 carry elevated whipsaw risk.**\n\n**Confirmation checklist for bulls:**\n1. 50 SMA holds above 180.61 (200 SMA) — the averted death cross stays averted\n2. 20 SMA reclaims the 200 SMA (~2 points of climb, ≈3–4 sessions)\n3. MACD histogram continues expanding rather than rolling over\n4. RSI holds above 50 on any pullback\n\n**Risk checklist:**\n1. RSI at **69.77** is pressing the overbought threshold with only ~0.2 points of headroom\n2. **1.43× ATR** extension above the 20 SMA argues against initiating at current levels\n3. MACD-signal spread at **2.904** is the widest in the dataset and historically mean-reverts\n4. 200 SMA slope has **halved** since February — the long-term cushion is thinner\n5. 50/200 gap of **1.06 points** could flip to a death cross on a single adverse session\n\n**Healthiest constructive scenario to monitor:** a pullback that retraces toward the **181–183 zone**, re-testing the 50 SMA and letting RSI cool from 70, *without* a close below 178.69 and *without* the MACD histogram contracting. That would convert the current extended thrust into a confirmed medium-term base.\n\n---\n\n## Data Gaps\n\n- **`get_stock_data` returned no rows for NVDA (2025-10-01 → 2026-04-16).** All eight `get_indicators` calls succeeded, so this is a partial failure confined to the raw OHLCV feed.\n- **Consequence — no spot price.** Every price reference in this report is an *indicator level* (EMA/SMA/MACD/RSI/ATR values), not a closing price. The 10 EMA at 186.34 is the closest available proxy for spot, but the actual close is unknown and may sit materially above it given the steep 10 EMA slope.\n- **No volume data** → `vwma` was not evaluated; no volume-confirmation read is possible on the April rally.\n- **No high/low range** → precise swing highs/lows, gap analysis, and classical support/resistance from price structure could not be computed. All levels above are moving-average-derived.\n- **No Bollinger upper/lower bands retrieved** → band-width squeeze is inferred from ATR contraction and MA clustering rather than measured directly.\n- **Recommendation:** re-run the raw price feed before acting on the specific 178.69 / 180.61 / 181.68 levels, to confirm where spot actually trades relative to this cluster.\n\n---\n\n## Summary Table\n\n| Indicator | Value (2026-04-15) | Signal | Key Evidence |\n|---|---|---|---|\n| **200 SMA** | 180.61 | Bullish, decelerating | Monotonic rise from 137.50 (Aug '25); slope halved 0.362→0.167/session since Jan |\n| **50 SMA** | 181.68 | Inflecting up | Peaked 186.09 (Jan 7), 3-month decline to 181.30 (Apr 13), now 3 consecutive up-ticks |\n| **10 EMA** | 186.34 | Strongly bullish | +13.27 pts (+7.67%) in 11 sessions; crossed above 50 SMA on Apr 14 |\n| **20 SMA (Boll mid)** | 178.69 | Recovering, lagging | V-bottomed 176.46 (Apr 9); still 1.92 **below** 200 SMA — unrepaired |\n| **MACD** | +3.123 | Bullish | Swung −4.008 (Mar 30) → +3.123; zero-cross Apr 10; 67% above Feb peak |\n| **MACD Signal** *(derived)* | +0.219 | Bullish, fresh | Crossed above zero on Apr 15 — third confirmation in the stack |\n| **MACD Histogram** | +2.904 | Strongly accelerating | 9 consecutive expanding bars; 2.9× the Feb peak of +1.007 |\n| **RSI** | 69.77 | Bullish, at threshold | +35.8 pts in 12 sessions; 60-day high; Mar low of 34.00 never went oversold |\n| **ATR** | 5.344 (2.94%) | Compressing | −19.9% from 6.568 (Mar 2); rally on falling volatility = orderly, not climactic |\n\n| Structural Observation | Reading | Interpretation |\n|---|---|---|\n| 50/200 SMA gap | **+1.06 (0.59%)** | Death cross averted by ~1 pt on Apr 13–15 |\n| MA cluster width (20/50/200) | **2.99 pts (1.65%)** | Only **0.56× ATR** — squeeze condition |\n| 10 EMA vs 20 SMA | **+7.65 pts (4.28%)** | **1.43× ATR** — extended |\n| MACD–Signal spread | **2.904** | Widest in dataset; mean-reversion risk |\n| Cleanest invalidation | **Close < 178.69** | Lowest MA in cluster |\n| 2×ATR stop from 10 EMA | **175.65** | Below entire cluster — durable |",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    },
+    "sentiment": {
+      "agent_id": "social_analyst",
+      "ticker": "NVDA",
+      "end_date": "2026-04-16",
+      "evidence": [
+        {
+          "id": "ev_tool_2995d8b9",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T10:21:31.663915Z",
+          "content": {
+            "text": "[DATA_UNAVAILABLE] role=company news for NVDA reason=all sources empty or failed in [2026-04-09, 2026-04-16]; failed=['finnhub', 'gnews']\n\nINSTRUCTION: Do NOT fabricate data. Do NOT write speculative analysis. Do NOT add tables or hypothetical scenarios. Respond with a report under 200 words that:\n  1. Starts with the exact marker `INSUFFICIENT_DATA: <short reason>`\n  2. Explains which data is missing\n  3. Stops.",
+            "full_length": 416,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-890d5495c47313e6"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_ca89bbd4",
+          "statement": "The aggregated news tool returned no usable data for NVDA over the window 2026-04-09 to 2026-04-16.",
+          "confidence": 0.97,
+          "evidence_ids": [
+            "ev_tool_2995d8b9"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_24d8c17f",
+          "statement": "Both upstream providers attempted for NVDA company news (finnhub and gnews) were empty or failed, leaving no corroborating source.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_2995d8b9"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_ae9f04b2",
+          "statement": "No NVDA headlines, event dates, or source corroboration counts were available, so catalysts, earnings items, product announcements, and regulatory developments cannot be identified.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_2995d8b9"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_6a80a7e8",
+          "statement": "No source credibility tiering (T1-T4) was returned for any event, so information quality cannot be assessed.",
+          "confidence": 0.88,
+          "evidence_ids": [
+            "ev_tool_2995d8b9"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_87b698c5",
+          "statement": "No social media posts, discussion volume, or day-by-day sentiment readings were available for the requested window, so sentiment trend analysis cannot be performed.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_2995d8b9"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_9be7c817",
+          "statement": "Without dated events, it is impossible to determine whether NVDA news flow accelerated or dried up during the week.",
+          "confidence": 0.87,
+          "evidence_ids": [
+            "ev_tool_2995d8b9"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_02cf5054",
+          "statement": "The report declines to produce any directional read rather than infer headlines, dates, or sentiment readings from unavailable data.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_2995d8b9"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_e52e452f",
+          "statement": "The recommended remediation is to re-run news aggregation for NVDA once upstream providers are available, or supply an alternative news/social feed covering 2026-04-09 through 2026-04-16.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_2995d8b9"
+          ],
+          "framework": "sentiment",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "NVDA",
+          "dimension": "sentiment",
+          "framework": "sentiment",
+          "direction": "neutral",
+          "strength": 0.1,
+          "claim_ids": [
+            "cl_ca89bbd4",
+            "cl_87b698c5"
+          ],
+          "provenance": "Aggregated from 2 claims documenting total absence of news and social sentiment data."
+        },
+        {
+          "ticker": "NVDA",
+          "dimension": "data_coverage",
+          "framework": "sentiment",
+          "direction": "neutral",
+          "strength": 0.15,
+          "claim_ids": [
+            "cl_24d8c17f",
+            "cl_ae9f04b2",
+            "cl_9be7c817"
+          ],
+          "provenance": "Aggregated from 3 claims on failed providers, missing headlines, and undated news flow."
+        },
+        {
+          "ticker": "NVDA",
+          "dimension": "information_quality",
+          "framework": "sentiment",
+          "direction": "neutral",
+          "strength": 0.12,
+          "claim_ids": [
+            "cl_6a80a7e8",
+            "cl_02cf5054"
+          ],
+          "provenance": "Aggregated from 2 claims on missing credibility tiering and the re-run recommendation."
+        }
+      ],
+      "narrative": "INSUFFICIENT_DATA: The aggregated news tool returned no usable data for NVDA over 2026-04-09 to 2026-04-16 — all sources were empty or failed (finnhub, gnews).\n\n**What is missing**\n\n- **Company-specific news:** No headlines, event dates, or source corroboration counts for NVDA. Without these, there is no way to identify catalysts, earnings-related items, product announcements, or regulatory developments.\n- **Source credibility tiering:** The tool normally annotates each event with a leading source and credibility tier (T1–T4). None was returned, so no assessment of information quality is possible.\n- **Social media and sentiment data:** No posts, discussion volume, or day-by-day sentiment readings were available for the requested window. Sentiment trend analysis therefore cannot be performed.\n- **Publication date distribution:** Without dated events, it is impossible to determine whether news flow accelerated or dried up during the week.\n\n**Why this matters**\n\nEvery element of the requested analysis — news catalysts, sentiment trajectory, and trader/investor implications — depends on at least one populated data source. Producing a report from guesses would risk fabricating headlines, dates, and sentiment readings, which would corrupt downstream trading decisions.\n\n**Recommendation**\n\nRe-run the news aggregation for NVDA once the upstream providers are available, or supply an alternative news/social feed covering 2026-04-09 through 2026-04-16.",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    },
+    "news": {
+      "agent_id": "news_analyst",
+      "ticker": "NVDA",
+      "end_date": "2026-04-16",
+      "evidence": [
+        {
+          "id": "ev_tool_79dde837",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T10:19:50.842600Z",
+          "content": {
+            "text": "[DATA_UNAVAILABLE] role=company news for NVDA reason=all sources empty or failed in [2026-04-09, 2026-04-16]; failed=['gnews', 'finnhub']\n\nINSTRUCTION: Do NOT fabricate data. Do NOT write speculative analysis. Do NOT add tables or hypothetical scenarios. Respond with a report under 200 words that:\n  1. Starts with the exact marker `INSUFFICIENT_DATA: <short reason>`\n  2. Explains which data is missing\n  3. Stops.",
+            "full_length": 416,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-909144e70d4483a5"
+        },
+        {
+          "id": "ev_tool_a9384aea",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T10:19:50.842648Z",
+          "content": {
+            "text": "[DATA_UNAVAILABLE] role=global news for 2026-04-16 reason=all sources empty or failed; failed=['finnhub']\n\nINSTRUCTION: Do NOT fabricate data. Do NOT write speculative analysis. Do NOT add tables or hypothetical scenarios. Respond with a report under 200 words that:\n  1. Starts with the exact marker `INSUFFICIENT_DATA: <short reason>`\n  2. Explains which data is missing\n  3. Stops.",
+            "full_length": 384,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-985a1135808614a5"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_b479f321",
+          "statement": "Both GNews and Finnhub returned no usable data for NVDA company-specific news over the 2026-04-09 to 2026-04-16 window.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_79dde837"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_78b9233c",
+          "statement": "Finnhub returned no usable data for global/macroeconomic news for the 7-day look-back ending 2026-04-16.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_a9384aea"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_b3df5442",
+          "statement": "The report has no visibility into NVDA company-level catalysts for the past week, including data center and AI accelerator demand, product roadmap or guidance updates, competitive developments, analyst actions, or firm-specific risk events.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_79dde837"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_60a58f79",
+          "statement": "The report has no visibility into the macro backdrop, including Fed policy expectations, inflation and rates trajectory, semiconductor sector-wide events, export-control or geopolitical developments affecting AI hardware supply chains, and broad risk-appetite signals.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_a9384aea"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_1ff370ba",
+          "statement": "NVDA is characterized as a high-beta, macro-sensitive semiconductor name whose positioning decisions require both the company-specific catalyst set and the macro backdrop (rates, AI capex cycle sentiment, trade policy).",
+          "confidence": 0.7,
+          "evidence_ids": [
+            "ev_tool_79dde837",
+            "ev_tool_a9384aea"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_d2ac7780",
+          "statement": "The report issues an INSUFFICIENT_DATA verdict rather than a directional view, because any news-based analysis from this state would require inventing headlines, dates, prices, or analyst commentary that would corrupt downstream analysis.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_79dde837",
+            "ev_tool_a9384aea"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_def2422e",
+          "statement": "The recommended next step is to re-run news retrieval once upstream providers (Finnhub, GNews, Alpha Vantage) are confirmed operational, or to supply an alternative news source.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_79dde837",
+            "ev_tool_a9384aea"
+          ],
+          "framework": "news",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "NVDA",
+          "dimension": "trend",
+          "framework": "news",
+          "direction": "neutral",
+          "strength": 0.9,
+          "claim_ids": [
+            "cl_b479f321",
+            "cl_78b9233c",
+            "cl_b3df5442",
+            "cl_60a58f79"
+          ],
+          "provenance": "aggregated from 4 claims documenting total absence of company and macro news coverage"
+        },
+        {
+          "ticker": "NVDA",
+          "dimension": "information_quality",
+          "framework": "news",
+          "direction": "neutral",
+          "strength": 0.85,
+          "claim_ids": [
+            "cl_d2ac7780",
+            "cl_def2422e"
+          ],
+          "provenance": "aggregated from 2 claims on report integrity and the recommended data-repair step"
+        },
+        {
+          "ticker": "NVDA",
+          "dimension": "positioning_risk",
+          "framework": "news",
+          "direction": "neutral",
+          "strength": 0.6,
+          "claim_ids": [
+            "cl_1ff370ba",
+            "cl_60a58f79"
+          ],
+          "provenance": "aggregated from 2 claims on NVDA's macro sensitivity and the unavailable macro backdrop, implying elevated uncertainty rather than directional bias"
+        }
+      ],
+      "narrative": "INSUFFICIENT_DATA: All news sources returned empty or failed for both NVDA company news and global macro news.\n\n**What is missing:**\n\n1. **NVDA company-specific news (2026-04-09 to 2026-04-16)** — Both GNews and Finnhub returned no usable data. Without this, there is no visibility into company-level catalysts: data center and AI accelerator demand, product roadmap or guidance updates, competitive developments, analyst actions, or any firm-specific risk events over the past week.\n\n2. **Global / macroeconomic news (7-day look-back to 2026-04-16)** — Finnhub returned no usable data. Without this, there is no visibility into Fed policy expectations, inflation or rates trajectory, semiconductor sector-wide events, export-control or geopolitical developments affecting AI hardware supply chains, or broad risk-appetite signals.\n\n**Why it matters for trading:**\n\nNVDA is a high-beta, macro-sensitive semiconductor name. Positioning decisions require both the company-specific catalyst set and the macro backdrop (rates, AI capex cycle sentiment, trade policy). Neither is available. Any report produced from this state would require inventing headlines, dates, prices, or analyst commentary, which would corrupt downstream analysis.\n\n**Recommended next step:** Re-run the news retrieval once the upstream providers (Finnhub, GNews, Alpha Vantage) are confirmed operational, or supply an alternative news source.",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    },
+    "fundamentals": {
+      "agent_id": "fundamentals_analyst",
+      "ticker": "NVDA",
+      "end_date": "2026-04-16",
+      "evidence": [
+        {
+          "id": "ev_tool_37f3cda9",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T10:24:54.747745Z",
+          "content": {
+            "text": "Error retrieving fundamentals for NVDA: Failed to perform, curl: (28) Operation timed out after 30001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+            "full_length": 211,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-ad77f142a74557aa"
+        },
+        {
+          "id": "ev_tool_6b1c1074",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T10:24:54.747810Z",
+          "content": {
+            "text": "# Income Statement data for NVDA (quarterly)\n# Data retrieved on: 2026-12-10 18:22:44\n\n,2026-01-31,2025-10-31,2025-07-31\nTax Effect Of Unusual Items,0.0,0.0,343791000.0\nTax Rate For Calcs,0.147585,0.158846,0.153304\nNormalized EBITDA,51283000000.0,38748000000.0,29690000000.0\nTotal Unusual Items,,,2247000000.0\nTotal Unusual Items Excluding Goodwill,,,2247000000.0\nNet Income From Continuing Operation Net Minority Interest,42960000000.0,31910000000.0,26422000000.0\nReconciled Depreciation,812000000.0,751000000.0,669000000.0\nReconciled Cost Of Revenue,17034000000.0,15157000000.0,12890000000.0\nEBIT,50471000000.0,37997000000.0,31268000000.0\nNet Interest Income,495000000.0,563000000.0,530000000.0\nInterest Expense,73000000.0,61000000.0,62000000.0\nInterest Income,568000000.0,624000000.0,592000000.0\nNormalized Income,42960000000.0,31910000000.0,24518791000.0\nNet Income From Continuing And Discontinued Operation,42960000000.0,31910000000.0,26422000000.0\nTotal Expenses,23828000000.0,20996000000.0,18303000000.0\nTotal Operating Income As Reported,44299000000.0,36010000000.0,28440000000.0\nDiluted NI Availto Com Stockholders,42960000000.0,31910000000.0,26422000000.0\nNet Income Common Stockholders,42960000000.0,31910000000.0,26422000000.0\nNet Income,42960000000.0,31910000000.0,26422000000.0\nNet Income Including Noncontrolling Interests,42960000000.0,31910000000.0,26422000000.0\nNet Income Continuous Operations,42960000000.0,31910000000.0,26422000000.0\nTax Provision,7438000000.0,6026000000.0,4784000000.0\nPretax Income,50398000000.0,37936000000.0,31206000000.0\nOther Income Expense,5604000000.0,1363000000.0,2236000000.0\nOther Non Operating Income Expenses,5604000000.0,1363000000.0,-11000000.0\nGain On Sale Of Security,,,2247000000.0\nNet Non Operating Interest Income Expense,495000000.0,563000000.0,530000000.0\nInterest Expense Non Operating,73000000.0,61000000.0,62000000.0\nInterest Income Non Operating,568000000.0,624000000.0,592000000.0\nOperating Income,44299000000.0,36010000000.0,28440000000.0\nOperating Expense,6794000000.0,5839000000.0,5413000000.0\nResearch And Development,5512000000.0,4705000000.0,4291000000.0\nSelling General And Administration,1282000000.0,1134000000.0,1122000000.0\nGross Profit,51093000000.0,41849000000.0,33853000000.0\nCost Of Revenue,17034000000.0,15157000000.0,12890000000.0\nOperating Revenue,68127000000.0,57006000000.0,46743000000.0\n",
+            "full_length": 2374,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-a3c5a122a21d0f60"
+        },
+        {
+          "id": "ev_tool_b818a77d",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T10:24:54.747872Z",
+          "content": {
+            "text": "# Balance Sheet data for NVDA (quarterly)\n# Data retrieved on: 2026-12-10 18:22:46\n\n,2026-01-31,2025-10-31,2025-07-31,2025-04-30\nOrdinary Shares Number,24304000000.0,24305000000.0,24347000000.0,\nShare Issued,24304000000.0,24305000000.0,24347000000.0,\nNet Debt,,,,\nTotal Debt,11040000000.0,10481000000.0,10598000000.0,\nTangible Book Value,133155000000.0,111700000000.0,93621000000.0,\nInvested Capital,165761000000.0,127364000000.0,108597000000.0,\nWorking Capital,93442000000.0,90417000000.0,77962000000.0,\nNet Tangible Assets,133155000000.0,111700000000.0,93621000000.0,\nCapital Lease Obligations,2572000000.0,2014000000.0,2132000000.0,\nCommon Stock Equity,157293000000.0,118897000000.0,100131000000.0,\nTotal Capitalization,164762000000.0,126365000000.0,108597000000.0,\nTotal Equity Gross Minority Interest,157293000000.0,118897000000.0,100131000000.0,\nStockholders Equity,157293000000.0,118897000000.0,100131000000.0,\nGains Losses Not Affecting Retained Earnings,178000000.0,339000000.0,170000000.0,\nOther Equity Adjustments,178000000.0,339000000.0,170000000.0,\nRetained Earnings,146973000000.0,107908000000.0,88737000000.0,\nAdditional Paid In Capital,10118000000.0,10626000000.0,11200000000.0,\nCapital Stock,24000000.0,24000000.0,24000000.0,\nCommon Stock,24000000.0,24000000.0,24000000.0,\nPreferred Stock,0.0,0.0,0.0,\nTotal Liabilities Net Minority Interest,49510000000.0,42251000000.0,40609000000.0,\nTotal Non Current Liabilities Net Minority Interest,17347000000.0,16176000000.0,16352000000.0,\nOther Non Current Liabilities,381000000.0,376000000.0,243000000.0,\nTradeand Other Payables Non Current,3958000000.0,3532000000.0,3406000000.0,\nNon Current Deferred Liabilities,2967000000.0,2786000000.0,2406000000.0,\nNon Current Deferred Revenue,1193000000.0,1165000000.0,1055000000.0,\nNon Current Deferred Taxes Liabilities,1774000000.0,1621000000.0,1351000000.0,\nLong Term Debt And Capital Lease Obligation,10041000000.0,9482000000.0,10297000000.0,\nLong Term Capital Lease Obligation,2572000000.0,2014000000.0,1831000000.0,\nLong Term Debt,7469000000.0,7468000000.0,8466000000.0,\nCurrent Liabilities,32163000000.0,26075000000.0,24257000000.0,\nOther Current Liabilities,1373000000.0,1196000000.0,202000000.0,\nCurrent Deferred Liabilities,1379000000.0,1248000000.0,980000000.0,\nCurrent Deferred Revenue,1379000000.0,1248000000.0,980000000.0,\nCurrent Debt And Capital Lease Obligation,999000000.0,999000000.0,301000000.0,\nCurrent Capital Lease Obligation,,,301000000.0,300000000.0\nCurrent Debt,999000000.0,999000000.0,,\nOther Current Borrowings,999000000.0,,,\nCurrent Provisions,2807000000.0,2707000000.0,2245000000.0,\nPayables And Accrued Expenses,25605000000.0,19925000000.0,20529000000.0,\nCurrent Accrued Expenses,13124000000.0,8386000000.0,9555000000.0,\nPayables,12481000000.0,11539000000.0,10974000000.0,\nTotal Tax Payable,2669000000.0,2915000000.0,1910000000.0,\nAccounts Payable,9812000000.0,8624000000.0,9064000000.0,\nTotal Assets,206803000000.0,161148000000.0,140740000000.0,\nTotal Non Current Assets,81198000000.0,44656000000.0,38521000000.0,\nOther Non Current Assets,8301000000.0,632000000.0,272000000.0,\nNon Current Prepaid Assets,,1536000000.0,2103000000.0,2413000000.0\nNon Current Deferred Assets,13258000000.0,13674000000.0,13570000000.0,\nNon Current Deferred Taxes Assets,13258000000.0,13674000000.0,13570000000.0,\nNon Current Accounts Receivable,,1369000000.0,1042000000.0,895000000.0\nInvestments And Advances,22251000000.0,8187000000.0,3799000000.0,\nInvestmentin Financial Assets,22251000000.0,8187000000.0,3799000000.0,\nAvailable For Sale Securities,22251000000.0,8187000000.0,3799000000.0,\nGoodwill And Other Intangible Assets,24138000000.0,7197000000.0,6510000000.0,\nOther Intangible Assets,3306000000.0,936000000.0,755000000.0,\nGoodwill,20832000000.0,6261000000.0,5755000000.0,\nNet PPE,13250000000.0,12061000000.0,11225000000.0,\nAccumulated Depreciation,-6587000000.0,,,\nGross PPE,19837000000.0,12061000000.0,11225000000.0,\nConstruction In Progress,683000000.0,,,\nOther Properties,2867000000.0,12061000000.0,11225000000.0,\nMachinery Furniture Equipment,12619000000.0,,,\nBuildings And Improvements,2891000000.0,,,\nLand And Improvements,777000000.0,,,\nProperties,0.0,,,\nCurrent Assets,125605000000.0,116492000000.0,102219000000.0,\nOther Current Assets,3180000000.0,2709000000.0,2658000000.0,\nRestricted Cash,,,2800000000.0,1000000000.0\nInventory,21403000000.0,19784000000.0,14962000000.0,\nFinished Goods,8774000000.0,6840000000.0,8708000000.0,\nWork In Process,8822000000.0,8735000000.0,4411000000.0,\nRaw Materials,3807000000.0,4209000000.0,1843000000.0,\nReceivables,38466000000.0,33391000000.0,27808000000.0,\nAccounts Receivable,38466000000.0,33391000000.0,27808000000.0,\nCash Cash Equivalents And Short Term Investments,62556000000.0,60608000000.0,53991000000.0,\nOther Short Term Investments,51951000000.0,49122000000.0,42352000000.0,\nCash And Cash Equivalents,10605000000.0,11486000000.0,11639000000.0,\n",
+            "full_length": 4918,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-805f7926963fdb95"
+        },
+        {
+          "id": "ev_tool_af93324a",
+          "source": "tool:tool",
+          "source_type": "external",
+          "timestamp": "2026-12-10T10:24:54.747906Z",
+          "content": {
+            "text": "# Cash Flow data for NVDA (quarterly)\n# Data retrieved on: 2026-12-10 18:22:54\n\n,2026-01-31,2025-10-31,2025-07-31\nFree Cash Flow,34904000000.0,22115000000.0,13470000000.0\nRepurchase Of Capital Stock,-3815000000.0,-12456000000.0,-9720000000.0\nRepayment Of Debt,0.0,0.0,\nCapital Expenditure,-1284000000.0,-1636000000.0,-1895000000.0\nIncome Tax Paid Supplemental Data,6979000000.0,4858000000.0,\nEnd Cash Position,10605000000.0,11486000000.0,11639000000.0\nBeginning Cash Position,11486000000.0,11639000000.0,15234000000.0\nChanges In Cash,-881000000.0,-153000000.0,-3595000000.0\nFinancing Cash Flow,-6208000000.0,-14880000000.0,-11833000000.0\nCash Flow From Continuing Financing Activities,-6208000000.0,-14880000000.0,-11833000000.0\nNet Other Financing Charges,-2152000000.0,-2453000000.0,-1869000000.0\nProceeds From Stock Option Exercised,1000000.0,273000000.0,0.0\nCash Dividends Paid,-242000000.0,-244000000.0,-244000000.0\nCommon Stock Dividend Paid,-242000000.0,-244000000.0,-244000000.0\nNet Common Stock Issuance,-3815000000.0,-12456000000.0,-9720000000.0\nCommon Stock Payments,-3815000000.0,-12456000000.0,-9720000000.0\nNet Issuance Payments Of Debt,0.0,0.0,\nNet Long Term Debt Issuance,0.0,0.0,\nLong Term Debt Payments,0.0,0.0,\nInvesting Cash Flow,-30861000000.0,-9024000000.0,-7127000000.0\nCash Flow From Continuing Investing Activities,-30861000000.0,-9024000000.0,-7127000000.0\nNet Investment Purchase And Sale,-16412000000.0,-6695000000.0,-4938000000.0\nSale Of Investment,16928000000.0,2730000000.0,3220000000.0\nPurchase Of Investment,-33340000000.0,-9425000000.0,-8158000000.0\nNet Business Purchase And Sale,-13165000000.0,-693000000.0,-294000000.0\nPurchase Of Business,-13165000000.0,-693000000.0,-294000000.0\nNet PPE Purchase And Sale,-1284000000.0,-1636000000.0,-1895000000.0\nPurchase Of PPE,-1284000000.0,-1636000000.0,-1895000000.0\nOperating Cash Flow,36188000000.0,23751000000.0,15365000000.0\nCash Flow From Continuing Operating Activities,36188000000.0,23751000000.0,15365000000.0\nChange In Working Capital,-4325000000.0,-9256000000.0,-11022000000.0\nChange In Other Current Liabilities,533000000.0,332000000.0,629000000.0\nChange In Payables And Accrued Expense,2117000000.0,906000000.0,-2739000000.0\nChange In Accrued Expense,1053000000.0,1129000000.0,-4053000000.0\nChange In Payable,1064000000.0,-223000000.0,1314000000.0\nChange In Account Payable,1064000000.0,-223000000.0,1314000000.0\nChange In Prepaid Assets,-280000000.0,-89000000.0,386000000.0\nChange In Inventory,-1621000000.0,-4823000000.0,-3622000000.0\nChange In Receivables,-5074000000.0,-5582000000.0,-5676000000.0\nChanges In Account Receivables,-5074000000.0,-5582000000.0,-5676000000.0\nOther Non Cash Items,-11000000.0,-80000000.0,-98000000.0\nStock Based Compensation,1633000000.0,1654000000.0,1625000000.0\nDeferred Tax,611000000.0,125000000.0,17000000.0\nDeferred Income Tax,611000000.0,125000000.0,17000000.0\nDepreciation Amortization Depletion,812000000.0,751000000.0,669000000.0\nDepreciation And Amortization,812000000.0,751000000.0,669000000.0\nOperating Gains Losses,-5492000000.0,-1353000000.0,-2248000000.0\nGain Loss On Investment Securities,-5492000000.0,-1353000000.0,-2248000000.0\nNet Income From Continuing Operations,42960000000.0,31910000000.0,26422000000.0\n",
+            "full_length": 3247,
+            "truncated": false
+          },
+          "raw_ref": "tool_call:chatcmpl-tool-a147fe39f0a983e5"
+        }
+      ],
+      "claims": [
+        {
+          "id": "cl_7440b847",
+          "statement": "Revenue reached a record $68.13B in the quarter ended 2026-01-31, up 19.5% QoQ from $57.01B, while gross margin expanded to 75.0% from 73.4% as cost of revenue grew only 12.4%.",
+          "confidence": 0.9,
+          "evidence_ids": [
+            "ev_tool_6b1c1074"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_5973f7ef",
+          "statement": "Reported net income of $42.96B (63.1% net margin) is inflated by $5.60B of Other Income Expense, largely a $5.49B non-cash gain on investment securities, worth roughly $4.78B after tax, putting core net income near $38.2B.",
+          "confidence": 0.8,
+          "evidence_ids": [
+            "ev_tool_6b1c1074",
+            "ev_tool_af93324a"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_7e55aaa0",
+          "statement": "Free cash flow surged to $34.90B in the latest quarter (51.2% FCF margin) versus $22.12B in the prior quarter and $13.47B in the July 2025 quarter, more than 2.5x the year-ago level.",
+          "confidence": 0.95,
+          "evidence_ids": [
+            "ev_tool_af93324a"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_1d34d88e",
+          "statement": "The balance sheet holds roughly $84.8B of cash, short-term and long-term investment securities against only $11.04B of total debt, a net cash position of about $73.8B, with total assets of $206.8B and stockholders' equity of $157.3B.",
+          "confidence": 0.85,
+          "evidence_ids": [
+            "ev_tool_b818a77d"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_3e933759",
+          "statement": "A major acquisition appears to have closed in the December 2025 quarter, evidenced by $13.17B of cash paid for business purchases, goodwill rising from $6.26B to $20.83B, and intangibles rising from $0.94B to $3.31B.",
+          "confidence": 0.8,
+          "evidence_ids": [
+            "ev_tool_b818a77d",
+            "ev_tool_af93324a"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_50d8946f",
+          "statement": "Share repurchases decelerated sharply to $3.82B from $12.46B, and ordinary shares outstanding were essentially flat at 24,304M versus 24,347M two quarters earlier (-0.18%) despite roughly $22.3B of repurchases, implying stock-based compensation issuance is absorbing most of the buyback.",
+          "confidence": 0.75,
+          "evidence_ids": [
+            "ev_tool_af93324a",
+            "ev_tool_b818a77d"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_2b3c26bd",
+          "statement": "The effective tax rate fell to 14.76% from 15.88%, adding roughly $0.56B to net income and representing a low-quality, reversible source of EPS growth.",
+          "confidence": 0.7,
+          "evidence_ids": [
+            "ev_tool_6b1c1074"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        },
+        {
+          "id": "cl_df234399",
+          "statement": "Fundamental data coverage is incomplete and partly unreliable: one fundamentals retrieval failed with a curl timeout error, and the income statement, balance sheet and cash flow extracts carry retrieval timestamps of 2026-12-10 that postdate the 2026-04-16 analysis date.",
+          "confidence": 0.6,
+          "evidence_ids": [
+            "ev_tool_37f3cda9",
+            "ev_tool_6b1c1074",
+            "ev_tool_b818a77d",
+            "ev_tool_af93324a"
+          ],
+          "framework": "fundamental",
+          "counter_claim_ids": []
+        }
+      ],
+      "signals": [
+        {
+          "ticker": "NVDA",
+          "dimension": "trend",
+          "framework": "fundamental",
+          "direction": "bullish",
+          "strength": 0.85,
+          "claim_ids": [
+            "cl_7440b847",
+            "cl_7e55aaa0",
+            "cl_1d34d88e"
+          ],
+          "provenance": "aggregated from 3 fundamental claims on revenue/margin growth, free cash flow surge, and net cash balance sheet"
+        },
+        {
+          "ticker": "NVDA",
+          "dimension": "earnings quality",
+          "framework": "fundamental",
+          "direction": "bearish",
+          "strength": 0.6,
+          "claim_ids": [
+            "cl_5973f7ef",
+            "cl_2b3c26bd"
+          ],
+          "provenance": "aggregated from 2 fundamental claims on non-cash investment gains and a declining tax rate flattering reported EPS"
+        },
+        {
+          "ticker": "NVDA",
+          "dimension": "capital allocation",
+          "framework": "fundamental",
+          "direction": "neutral",
+          "strength": 0.5,
+          "claim_ids": [
+            "cl_3e933759",
+            "cl_50d8946f"
+          ],
+          "provenance": "aggregated from 2 fundamental claims on a large closed acquisition and decelerating buybacks with flat share count"
+        }
+      ],
+      "narrative": "# NVIDIA Corporation (NVDA) — Comprehensive Fundamental Research Report\n**Analysis Date:** 2026-04-16 | **Instrument:** NVDA\n**Data Sources:** Income Statement (quarterly), Balance Sheet (quarterly), Cash Flow (quarterly)\n**Most Recent Reported Period:** Quarter ended 2026-01-31 (fiscal Q4 FY2026, based on NVDA's late-January fiscal year end)\n\n---\n\n## 1. Executive Summary\n\nNVIDIA closed its most recent quarter with **record revenue of $68.13B (+19.5% QoQ)** and **net income of $42.96B**, delivering a **75.0% gross margin** and **65.0% operating margin** — both at the top of the company's recent range and still expanding. Free cash flow surged to **$34.90B (51.2% FCF margin)**, more than 2.5x the prior-year-quarter level of $13.47B.\n\nThe balance sheet is fortress-like: **$84.8B in cash, short-term investments, and long-term investment securities against just $11.04B of total debt** — a net cash position of roughly **$73.8B**. Total assets grew 47% in two quarters to $206.8B.\n\nThree developments warrant close trader attention:\n1. **A large acquisition appears to have closed** in the latest quarter — $13.17B cash used for business purchases, with goodwill jumping from $6.26B to $20.83B (+$14.57B) and intangibles from $0.94B to $3.31B.\n2. **Earnings quality is mixed** — $5.60B of \"Other Income Expense\" (largely a $5.49B non-cash gain on investment securities) contributed ~11% of pretax income. Reported net income overstates core operating earnings by roughly $4.8B after tax.\n3. **Buybacks decelerated sharply** to $3.82B from $12.46B, and share count was essentially flat (24,347M → 24,304M, −0.18%) over two quarters despite ~$22.3B of repurchases — implying stock-based compensation issuance is absorbing most of the buyback.\n\n---\n\n## 2. Income Statement Analysis\n\n### Quarterly Trend (three most recent reported quarters)\n\n| Metric ($M) | Q/E 2025-07-31 | Q/E 2025-10-31 | Q/E 2026-01-31 | QoQ (latest) |\n|---|---|---|---|---|\n| **Operating Revenue** | 46,743 | 57,006 | **68,127** | **+19.5%** |\n| Cost of Revenue | 12,890 | 15,157 | 17,034 | +12.4% |\n| **Gross Profit** | 33,853 | 41,849 | **51,093** | +22.1% |\n| **Gross Margin** | 72.4% | 73.4% | **75.0%** | +160 bps |\n| R&D Expense | 4,291 | 4,705 | 5,512 | +17.2% |\n| SG&A | 1,122 | 1,134 | 1,282 | +13.1% |\n| Total Operating Expense | 5,413 | 5,839 | 6,794 | +16.4% |\n| **Operating Income** | 28,440 | 36,010 | **44,299** | +23.0% |\n| **Operating Margin** | 60.8% | 63.2% | **65.0%** | +180 bps |\n| Net Interest Income | 530 | 563 | 495 | −12.1% |\n| Other Income (Expense) | 2,236 | 1,363 | **5,604** | +311% |\n| **Pretax Income** | 31,206 | 37,936 | **50,398** | +32.9% |\n| Tax Provision | 4,784 | 6,026 | 7,438 | +23.4% |\n| Effective Tax Rate | 15.33% | 15.88% | 14.76% | −112 bps |\n| **Net Income** | 26,422 | 31,910 | **42,960** | +34.6% |\n| **Net Margin** | 56.5% | 56.0% | **63.1%** | +710 bps |\n| Normalized EBITDA | 29,690 | 38,748 | **51,283** | +32.4% |\n| **EBITDA Margin** | 63.5% | 68.0% | **75.3%** | +730 bps |\n| D&A | 669 | 751 | 812 | +8.1% |\n\n### Key Observations\n\n**Revenue acceleration with margin expansion — a rare and powerful combination.** Revenue grew 21.9% QoQ in the October quarter and 19.5% in the January quarter, while gross margin expanded 260 bps over the same two quarters (72.4% → 75.0%). COGS grew only 12.4% QoQ against 19.5% revenue growth, indicating genuine unit-cost deflation and/or favorable product mix rather than price increases alone. This is the signature of a supplier with durable pricing power in a supply-constrained market.\n\n**Operating leverage is real but modest.** R&D grew 17.2% QoQ versus 19.5% revenue growth; SG&A grew 13.1%. Total opex fell from 11.58% of revenue (July) to 9.97% (January) — a 161 bps improvement. R&D intensity is now 8.09% of revenue, down from 9.18% two quarters ago. In absolute dollars R&D is still rising at a ~$1.2B annualized pace, so the company is not starving the innovation engine to manufacture margin.\n\n**⚠️ Earnings quality flag — non-operating income is material.** Pretax income of $50.40B exceeded operating income of $44.30B by $6.10B. Of this, $5.60B was \"Other Income Expense,\" and the cash flow statement shows a **$5.49B non-cash gain/loss reversal on investment securities** backing out of operating cash flow. At the 14.76% effective tax rate, this gain is worth roughly **$4.78B after tax**, meaning \"core\" net income is closer to **$38.2B** than the reported $42.96B — an ~11% haircut. Note the vendor's \"Normalized Income\" line did *not* strip this out (it equals reported net income), so traders relying on normalized EPS will overstate core earnings power. The prior quarter's $2.25B \"Gain On Sale Of Security\" *was* normalized out (Normalized Income $24.52B vs. reported $26.42B), showing inconsistent treatment.\n\n**Tax rate is a modest tailwind.** The effective rate fell to 14.76% from 15.88%, adding roughly $0.56B to net income versus the prior quarter's rate. This is a low-quality source of EPS growth and could reverse.\n\n**Interest income is a genuine, recurring contributor.** Net interest income of $495M/quarter (~$2.0B annualized) reflects $62.6B in cash and short-term investments earning more than the $11.0B debt stack costs. Interest expense is a negligible $73M/quarter.\n\n---\n\n## 3. Balance Sheet & Financial Position (as of 2026-01-31)\n\n### Capital Structure\n\n| Item ($M) | 2025-07-31 | 2025-10-31 | 2026-01-31 | Change (2 qtrs) |\n|---|---|---|---|---|\n| Cash & Equivalents | 11,639 | 11,486 | 10,605 | −1,034 |\n| Short-Term Investments | 42,352 | 49,122 | 51,951 | +9,599 |\n| **Cash + ST Investments** | **53,991** | **60,608** | **62,556** | **+8,565** |\n| Long-Term Investments/AFS Securities | 3,799 | 8,187 | **22,251** | **+18,452** |\n| **Total Liquid Investments** | 57,790 | 68,795 | **84,807** | **+27,017** |\n| Total Debt | 10,598 | 10,481 | 11,040 | +442 |\n| — Long-Term Debt | 8,466 | 7,468 | 7,469 | −997 |\n| — LT Capital Leases | 1,831 | 2,014 | 2,572 | +741 |\n| — Current Debt | 301 | 999 | 999 | +698 |\n| **Net Cash Position** | 47,192 | 58,314 | **73,767** | **+26,575** |\n| Total Assets | 140,740 | 161,148 | **206,803** | **+66,063 (+46.9%)** |\n| Total Liabilities | 40,609 | 42,251 | 49,510 | +8,901 |\n| **Total Stockholders' Equity** | 100,131 | 118,897 | **157,293** | **+57,162 (+57.1%)** |\n| Retained Earnings | 88,737 | 107,908 | 146,973 | +58,236 |\n| Additional Paid-In Capital | 11,200 | 10,626 | 10,118 | −1,082 |\n| Working Capital | 77,962 | 90,417 | 93,442 | +15,480 |\n| Tangible Book Value | 93,621 | 111,700 | 133,155 | +39,534 |\n| Invested Capital | 108,597 | 127,364 | 165,761 | +57,164 |\n| Ordinary Shares Outstanding (M) | 24,347 | 24,305 | 24,304 | −43 (−0.18%) |\n\n### Liquidity & Solvency Ratios (latest quarter)\n\n| Ratio | Value | Assessment |\n|---|---|---|\n| Current Ratio | **3.91x** (125,605 / 32,163) | Exceptional |\n| Total Debt / Equity | **7.0%** | Negligible leverage |\n| Total Debt / Total Assets | 5.3% | Negligible leverage |\n| Net Cash / Total Assets | 35.7% | Fortress balance sheet |\n| Equity / Total Assets | 76.1% | Almost entirely equity-funded |\n| Interest Coverage (Op Inc / Int Exp) | **607x** | No refinancing risk |\n\n### Asset Composition Shifts — The Big Story\n\nTotal assets grew **$66.1B (+46.9%)** in just two quarters. The composition tells the story:\n\n- **Goodwill: $6.26B → $20.83B (+$14.57B)** and **Intangibles: $0.94B → $3.31B (+$2.37B)**. Combined with **$13.17B of cash paid for business purchases** in the January quarter (versus $0.69B and $0.29B in the two prior quarters), this is strong evidence of a **major acquisition that closed in the December 2025 quarter**. The scale is notable: goodwill alone now represents 10.1% of total assets.\n- **Long-term investments: $3.80B → $22.25B (+$18.45B, +486%)**. This is the source of the $5.49B mark-to-market gain flowing through the income statement. It also means NVDA's earnings now carry meaningful **non-operating equity-market beta** — a tech-sector drawdown would hit reported EPS directly.\n- **Gross PP&E: $12.06B → $19.84B (+64%)**, with the January quarter disclosing a new breakdown: Machinery & Equipment $12.62B, Buildings & Improvements $2.89B, Land $0.78B, Construction in Progress $0.68B. The appearance of **buildings and land** on the balance sheet for the first time in this dataset signals a shift toward **owned physical infrastructure** (data centers / internal compute) rather than purely fabless asset-light operations.\n- **Non-current deferred tax assets: $13.26B** — a large, stable asset that provides future tax shielding.\n- **Accounts payable and accrued expenses: $25.61B** (from $20.53B in July), with **accrued expenses alone jumping from $8.39B to $13.12B (+$4.74B, +56%)** in a single quarter. This is an unusually large accrual build and may relate to acquisition consideration, capex commitments, or incentive comp. Worth monitoring for a subsequent reversal.\n\n---\n\n## 4. Cash Flow & Free Cash Flow Quality\n\n| Metric ($M) | Q/E 2025-07-31 | Q/E 2025-10-31 | Q/E 2026-01-31 |\n|---|---|---|---|\n| Net Income | 26,422 | 31,910 | 42,960 |\n| D&A | 669 | 751 | 812 |\n| Stock-Based Compensation | 1,625 | 1,654 | 1,633 |\n| Deferred Income Tax | 17 | 125 | 611 |\n| Gain/(Loss) on Investment Securities | (2,248) | (1,353) | **(5,492)** |\n| Change in Working Capital | (11,022) | (9,256) | **(4,325)** |\n| — Change in Receivables | (5,676) | (5,582) | (5,074) |\n| — Change in Inventory | (3,622) | (4,823) | (1,621) |\n| — Change in Payables/Accrued | (2,739) | 906 | 2,117 |\n| **Operating Cash Flow** | **15,365** | **23,751** | **36,188** |\n| Capital Expenditure | (1,895) | (1,636) | (1,284) |\n| **Free Cash Flow** | **13,470** | **22,115** | **34,904** |\n| **FCF Margin** | 28.8% | 38.8% | **51.2%** |\n| **OCF / Net Income** | 58.2% | 74.4% | **84.2%** |\n| **FCF / Net Income** | 51.0% | 69.3% | **81.3%** |\n| Capex as % of Revenue | 4.05% | 2.87% | **1.88%** |\n| Investing Cash Flow | (7,127) | (9,024) | **(30,861)** |\n| Financing Cash Flow | (11,833) | (14,880) | (6,208) |\n| Share Repurchases | (9,720) | (12,456) | **(3,815)** |\n| Dividends Paid | (244) | (244) | (242) |\n| Net Change in Cash | (3,595) | (153) | (881) |\n\n### Key Observations\n\n**FCF has inflected dramatically.** FCF grew from $13.47B to $34.90B in two quarters (+159%), and FCF margin expanded from 28.8% to 51.2%. Critically, this is **not** driven by revenue alone — it is driven by the **working capital drag collapsing from −$11.02B to −$4.33B**. In the July quarter, NVDA consumed $11B of cash in working capital; by January that drag was down 61%. Inventory build slowed from −$4.82B to −$1.62B, and payables/accrued swung from a −$2.74B use to a +$2.12B source. This is a **one-time normalization benefit** that will not repeat at the same magnitude — traders should not extrapolate 51% FCF margins forward.\n\n**Cash conversion is improving but still below 100%.** OCF/Net Income of 84.2% is healthy in absolute terms but the gap is entirely explained by the $5.49B non-cash investment gain. **Excluding that gain, cash conversion is effectively ~100%** — the underlying operating business converts nearly all earnings to cash. This is a genuinely high-quality cash generation profile.\n\n**Capex intensity is falling and is remarkably low.** Capex declined in absolute terms every quarter ($1.90B → $1.64B → $1.28B) while revenue grew 46%. At 1.88% of revenue, NVDA remains extraordinarily asset-light. However, the balance sheet's new PP&E detail (buildings, land, $12.6B of machinery) suggests this may be changing — the gross PP&E jump to $19.84B with $0.68B in construction-in-progress hints at a coming capex step-up that the income statement has not yet reflected.\n\n**Stock-based compensation is remarkably contained.** SBC of $1.63B is just **3.8% of revenue** and **3.8% of net income** — extraordinarily low for a company of this size and talent intensity. This is a significant positive for per-share earnings quality.\n\n**Investing outflows ballooned to $30.86B**, comprising $16.41B net securities purchases and $13.17B for the business acquisition. This is deployment of the balance sheet, not operational cash burn.\n\n---\n\n## 5. Capital Allocation\n\n| Item | 3-Quarter Total |\n|---|---|\n| Free Cash Flow Generated | **$70,489M** |\n| Share Repurchases | $25,991M (36.9% of FCF) |\n| Dividends | $730M (1.0% of FCF) |\n| Acquisitions | $14,152M (20.1% of FCF) |\n| Capex | $4,815M (6.8% of FCF) |\n| Net Securities Purchases | $28,045M (39.8% of FCF) |\n\n**Buyback deceleration is the most actionable near-term signal.** Repurchases fell 69% QoQ to $3.82B from $12.46B. Meanwhile, **share count declined only 43M shares (−0.18%) over two quarters despite $22.27B of buybacks**. At any plausible share price, $22.3B should retire far more than 43M shares — implying **substantial new share issuance from equity compensation is offsetting the repurchases**. Combined with the very low SBC expense ($1.63B/quarter), this suggests either (a) ESPP/option exercises at low strike prices, or (b) the share count series is measured at period-end and lags intra-quarter activity. Either way, **the \"buyback support\" narrative is weaker than the dollar figures suggest** — NVDA is not meaningfully shrinking its share count.\n\n**Dividend is immaterial.** $242M/quarter (~$0.97B annualized) equals roughly **$0.04 per share per year** — a token payout, not a return-of-capital signal.\n\n**Capital is being redirected toward M&A and strategic investments.** With buybacks down, the $13.17B acquisition and $18.45B increase in long-term investment securities represent the dominant uses of capital. This is a strategic pivot from financial engineering toward **building an owned ecosystem** — consistent with the PP&E buildout.\n\n---\n\n## 6. Working Capital & Operating Efficiency (Latest Quarter)\n\n| Metric | 2025-07-31 | 2025-10-31 | 2026-01-31 | Trend |\n|---|---|---|---|---|\n| Inventory ($M) | 14,962 | 19,784 | 21,403 | Building, but slowing |\n| — Finished Goods | 8,708 | 6,840 | 8,774 | +28% QoQ |\n| — Work in Process | 4,411 | 8,735 | 8,822 | Stable |\n| — Raw Materials | 1,843 | 4,209 | 3,807 | +2% QoQ |\n| Accounts Receivable ($M) | 27,808 | 33,391 | 38,466 | +15% QoQ |\n| Accounts Payable ($M) | 9,064 | 8,624 | 9,812 | +14% QoQ |\n| **Days Inventory Outstanding** | ~106 | ~120 | **~114** | Improving |\n| **Days Sales Outstanding** | ~54 | ~54 | **~51** | Improving |\n| **Days Payables Outstanding** | ~64 | ~52 | **~52** | Stable |\n| **Cash Conversion Cycle** | ~118 | ~122 | **~113** | **Improving 9 days** |\n\n**Inventory mix is a positive signal.** Finished goods rose 28% QoQ to $8.77B while raw materials were essentially flat (+2% to $3.81B). Rising finished goods with flat raw materials typically indicates the company is **building sellable product ahead of confirmed demand** rather than stockpiling components speculatively — a healthier signal than a raw-materials build. DIO improved 6 days to ~114.\n\n**Receivables are growing slower than revenue.** AR grew 15.2% QoQ versus 19.5% revenue growth, compressing DSO from ~54 to ~51 days. This argues **against** channel-stuffing or aggressive revenue recognition — customers are paying on schedule or faster relative to billings.\n\n**The cash conversion cycle improved 9 days** to ~113, the best of the three quarters. Combined with the collapsing working capital drag in the cash flow statement, working capital management is trending favorably.\n\n---\n\n## 7. Returns & Profitability\n\n| Metric (annualized from latest quarter) | Value |\n|---|---|\n| Annualized Revenue | ~$272.5B |\n| Annualized Operating Income | ~$177.2B |\n| Annualized Net Income | ~$171.8B |\n| **ROE** (NI / latest equity) | **~109%** |\n| **ROA** (NI / latest assets) | **~83%** |\n| **ROIC** (Op Inc / Invested Capital) | **~107% pre-tax** |\n| Gross Margin | 75.0% |\n| Operating Margin | 65.0% |\n| EBITDA Margin | 75.3% |\n| FCF Margin | 51.2% |\n\nThese returns are **exceptional by any standard** and reflect a business with near-monopoly economics in its core market. Note that ROE and ROIC are flattered by (a) the buyback-shrunken equity base and (b) the fact that a large portion of invested capital sits in low-yielding liquid securities rather than operating assets. On an operating-asset basis, returns are even higher; on a return-on-total-capital basis including the $84.8B securities portfolio, they are somewhat lower.\n\n---\n\n## 8. Key Risks & Watch Items for Traders\n\n1. **Non-operating earnings exposure.** $5.49B of the latest quarter's income came from mark-to-market gains on a securities portfolio that grew to $22.25B. A technology-sector correction would flow directly into reported EPS with no operating offset. **Adjust reported EPS down ~11% for core earnings power.**\n\n2. **Acquisition integration risk.** $13.17B deployed and $14.57B of goodwill added in a single quarter. Integration costs, purchase-accounting amortization (intangibles now $3.31B), and potential future impairment are unquantified in this dataset. Goodwill is now 10.1% of total assets.\n\n3. **Buyback is not reducing share count.** $22.3B spent over two quarters, share count down only 0.18%. Do not model EPS accretion from buybacks.\n\n4. **FCF margin is not sustainable at 51%.** The improvement came from a one-time working capital normalization. A normalized FCF margin is likely closer to 40–45%.\n\n5. **Accrued expenses jumped 56% ($4.74B) in one quarter** with no accompanying disclosure in this dataset. Monitor for a reversal or a one-time charge.\n\n6. **Capex may be inflecting upward.** Gross PP&E rose 64% with new buildings, land, and $0.68B of construction-in-progress appearing. The 1.88% capex-to-revenue ratio is likely near a trough.\n\n7. **Customer concentration and demand durability cannot be assessed** from the available data — no segment or geographic breakdown was retrievable.\n\n8. **Tax rate tailwind may reverse.** The 14.76% effective rate is below the 15.3–15.9% range of prior quarters.\n\n---\n\n## 9. Data Gaps\n\nThe following data was **not available** for this report and traders should not assume it has been verified:\n\n- **`get_fundamentals` failed** (network timeout after 30 seconds). Consequently, this report contains **no**:\n  - Company profile, business description, or segment/geographic breakdown\n  - **Valuation multiples** (P/E, P/S, P/B, EV/EBITDA, PEG) — no market price data was retrievable, so **no valuation conclusion can be drawn**\n  - Analyst estimates, price targets, or rating consensus\n  - Peer/competitor comparison data\n  - Dividend history, split history, or 52-week price range\n  - Insider ownership or institutional ownership data\n  - Moat/competitive-position scoring\n- **No annual (fiscal-year) statements** were retrieved — all figures are quarterly, so full-year FY2026 totals and year-over-year comparisons against FY2025 are **not available**. Growth rates cited are **quarter-over-quarter only**.\n- **No prior-year quarterly data** (e.g., quarter ended 2025-01-31), so **year-over-year revenue and earnings growth cannot be calculated**.\n- **No guidance, backlog, or forward-looking commentary.**\n- The balance sheet's fourth column (2025-04-30) returned only two partial line items (Restricted Cash $1,000M; Current Capital Lease Obligation $300M) and was excluded from trend analysis.\n- Fiscal quarter labels (Q4/Q3/Q2 FY2026) are inferred from NVDA's conventional late-January fiscal year end; the data vendor did not provide explicit fiscal-period labels.\n\n---\n\n## 10. Summary Table — Key Fundamental Points\n\n| Category | Metric | Value | Trend / Signal |\n|---|---|---|---|\n| **Growth** | Revenue (Q/E 2026-01-31) | $68,127M | +19.5% QoQ — strong |\n| | Revenue (Q/E 2025-10-31) | $57,006M | +21.9% QoQ |\n| | Revenue (Q/E 2025-07-31) | $46,743M | Baseline |\n| | Net Income (latest) | $42,960M | +34.6% QoQ |\n| | Net Income (core, ex-investment gains) | ~$38,200M | ⚠️ ~11% below reported |\n| **Profitability** | Gross Margin | 75.0% | ▲ +260 bps over 2 qtrs |\n| | Operating Margin | 65.0% | ▲ +420 bps over 2 qtrs |\n| | EBITDA Margin | 75.3% | ▲ Expanding |\n| | Net Margin | 63.1% | ▲ +660 bps over 2 qtrs |\n| | Effective Tax Rate | 14.76% | ▼ Down 112 bps (tailwind) |\n| **Cash Flow** | Operating Cash Flow | $36,188M | +52% QoQ |\n| | Free Cash Flow | $34,904M | +58% QoQ; 2.6x July level |\n| | FCF Margin | 51.2% | ▲ But flattered by WC normalization |\n| | OCF / Net Income | 84.2% | ~100% ex-investment gains |\n| | Capex | $1,284M (1.88% of rev) | ▼ Declining — may inflect |\n| | Stock-Based Comp | $1,633M (3.8% of rev) | ✅ Very contained |\n| **Balance Sheet** | Cash + ST Investments | $62,556M | ▲ +$8.6B in 2 qtrs |\n| | Long-Term Investments | $22,251M | ▲ +486% — source of MTM gains |\n| | Total Debt | $11,040M | Stable |\n| | **Net Cash** | **$73,767M** | ▲ +$26.6B in 2 qtrs |\n| | Total Assets | $206,803M | ▲ +46.9% in 2 qtrs |\n| | Stockholders' Equity | $157,293M | ▲ +57.1% in 2 qtrs |\n| | Current Ratio | 3.91x | ✅ Exceptional |\n| | Goodwill | $20,832M | ▲ +$14.57B — major acquisition |\n| | Gross PP&E | $19,837M | ▲ +64%; buildings/land now present |\n| **Capital Allocation** | Share Repurchases (latest) | $3,815M | ▼ −69% QoQ |\n| | Share Repurchases (3-qtr) | $25,991M | 36.9% of FCF |\n| | Dividends (annualized) | ~$968M | Immaterial (~$0.04/sh) |\n| | Acquisitions (latest qtr) | $13,165M | ▲ Strategic pivot to M&A |\n| | Shares Outstanding | 24,304M | ▼ Only −0.18% in 2 qtrs ⚠️ |\n| **Efficiency** | Days Inventory Outstanding | ~114 | ▼ Improving 6 days |\n| | Days Sales Outstanding | ~51 | ▼ Improving 3 days |\n| | Cash Conversion Cycle | ~113 | ▼ Best of 3 quarters |\n| | Working Capital | $93,442M | ▲ +$15.5B in 2 qtrs |\n| **Returns** | ROE (annualized) | ~109% | Exceptional |\n| | ROA (annualized) | ~83% | Exceptional |\n| | ROIC (pre-tax) | ~107% | Exceptional |\n| **Risks** | Non-operating income | $5,604M (11% of pretax) | ⚠️ Market-linked earnings |\n| | Accrued Expenses | $13,124M | ⚠️ +56% in one quarter |\n| | Goodwill / Total Assets | 10.1% | ⚠️ Impairment exposure |\n| **Data Gaps** | Valuation multiples | **Not available** | Fundamentals tool timed out |\n| | YoY growth, segments, guidance | **Not available** | Not retrievable |\n\n---\n\n*Report prepared 2026-04-16. All figures in USD millions unless noted. Quarterly data as reported by the fundamental data vendor; fiscal quarter labels inferred. No investment recommendation or price target is expressed herein.*",
+      "meta": {
+        "extractor_version": "w1.5_llm"
+      }
+    }
+  },
+  "master_signals": {
+    "warren_buffett_analyst": {
+      "NVDA": {
+        "signal": "bearish",
+        "confidence": 25.0,
+        "reasoning": "Superb ROE 101%, buybacks, 23.5% BV growth—but price is 44% above intrinsic value; no margin of safety."
+      }
+    },
+    "charlie_munger_analyst": {
+      "NVDA": {
+        "signal": "bearish",
+        "confidence": 30.0,
+        "reasoning": "Fine business, silly price: 0.7% FCF yield, ~90% above fair value, shares rising. A great company at a fool's price."
+      }
+    },
+    "ben_graham_analyst": {
+      "NVDA": {
+        "signal": "neutral",
+        "confidence": 63.0,
+        "reasoning": "Applying the discipline of Benjamin Graham, we must separate the quality of the enterprise from the price we are asked to pay for it — and in this case the two point in opposite directions.\n\nWHAT THE BUSINESS PASSES:\n\n1) Earnings stability (4 of 4 points). EPS has been positive in every reported period and has grown from the earliest to the most recent period. Graham demanded at least ten years of uninterrupted earnings; while our data set is shorter, the direction is unambiguously favorable and"
+      }
+    },
+    "peter_lynch_analyst": {
+      "NVDA": {
+        "signal": "neutral",
+        "confidence": 68.0,
+        "reasoning": "Let me tell you about this one the way I'd tell it at a cocktail party. NVIDIA is the kind of company anybody can understand — my kids' gaming rig has a card in it, my neighbor's 'AI startup' runs on these chips, and every data center I've walked past in the last two years hums with the stuff. That's the 'invest in what you know' part, and it passes with flying colors. The business itself is a dream: 62.4% operating margins, debt-to-equity of 0.11 (basically no leverage — they could pay off the "
+      }
+    },
+    "phil_fisher_analyst": {
+      "NVDA": {
+        "signal": "neutral",
+        "confidence": 65.0,
+        "reasoning": "PHIL FISHER ASSESSMENT — NVIDIA (NVDA)\n\nI. THE BUSINESS AND ITS GROWTH ENGINE\nScuttlebutt on NVIDIA is about as unambiguous as it ever gets in this business: the company is the de facto infrastructure layer of the AI build-out. The five-year annualized revenue growth of 67.3% is not a cyclical artifact — it is the compounding result of a demand curve that has repeatedly outrun global supply of advanced packaging and HBM memory. Customers are not buying a product; they are buying capacity they ca"
+      }
+    },
+    "bill_ackman_analyst": {
+      "NVDA": {
+        "signal": "neutral",
+        "confidence": 66.0,
+        "reasoning": "VERDICT: NEUTRAL (composite score 10/20 = 50%, squarely in the neutral band). This is a case of an exceptional business attached to an unacceptable price. Let me be blunt: I would happily own NVIDIA's economics at half the current valuation, and I would not touch the stock here.\n\n1) BUSINESS QUALITY — 7/8 (elite). This is the part I have no argument with. Revenue compounded +682.6% cumulatively across the five annual periods reviewed — that is not growth, that is a category creation event. Opera"
+      }
+    },
+    "michael_burry_analyst": {
+      "NVDA": {
+        "signal": "bearish",
+        "confidence": 74.0,
+        "reasoning": "EV/EBIT 32.3. That's a 3.1% earnings yield on operating income — below the risk-free rate. You're being paid nothing to take equity risk. FCF yield 3.0% on a $3.21T cap = roughly $96B of free cash. Great business, wrong price. Value score 0/6. There is no margin of safety here; the entire multiple is a forecast, not a fact.\n\nBalance sheet is the only clean part of the story: D/E 0.07, net cash. Score 2/3. That's why this is a pass, not a violent short — you don't fade a fortress with optionality"
+      }
+    },
+    "aswath_damodaran_analyst": {
+      "NVDA": {
+        "signal": "bearish",
+        "confidence": 64.0,
+        "reasoning": "THE STORY. NVIDIA is no longer best understood as a semiconductor company; it is the toll collector on the AI compute buildout. It sells accelerators, but what it really sells is a vertically integrated computing platform - GPU plus NVLink/InfiniBand networking plus the CUDA software stack - that has become the default operating system for AI training and, increasingly, inference. The financial signature of that position is unmistakable: 75.0% gross margins, 65.0% operating margins, 63.1% net ma"
+      }
+    },
+    "mohnish_pabrai_analyst": {
+      "NVDA": {
+        "signal": "bearish",
+        "confidence": 74.0,
+        "reasoning": "Checklist first, poetry later.\n\n(1) DOWNSIDE PROTECTION (45% weight) — score 8/10. This is the one bucket NVDA passes cleanly. Net cash on the balance sheet, current ratio of 4.44, D/E of 0.11. There is no solvency risk, no refinancing wall, no fragile capital structure, no off-balance-sheet surprises. In my language, the 'tails' where the company itself goes to zero is essentially nil. But be honest about what that protects you from: a fortress balance sheet does NOT protect you from multiple c"
+      }
+    },
+    "nassim_taleb_analyst": {
+      "NVDA": {
+        "signal": "neutral",
+        "confidence": 58.0,
+        "reasoning": "Low leverage, fat margins = antifragile core. But insiders dumping, thin tails = turkey problem. No convexity edge. Via negativa: hold, don't add."
+      }
+    },
+    "cathie_wood_analyst": {
+      "NVDA": {
+        "signal": "neutral",
+        "confidence": 63.0,
+        "reasoning": "NVIDIA is, unambiguously, one of the most disruptive platforms of our generation — and our scoring engine agrees on the thesis while dissenting on the price. On disruptive potential the company maxed out the framework: revenue growth ACCELERATED from 61.4% to 114.2% year-over-year, which is the opposite of the deceleration curve you'd expect at a $3.2 trillion market cap. Gross margin expanded 12.6 points to 75.0%, operating margin sits at 62.4%, and revenue is compounding far faster than the co"
+      }
+    },
+    "stanley_druckenmiller_analyst": {
+      "NVDA": {
+        "signal": "neutral",
+        "confidence": 65.0,
+        "reasoning": "I'm not paying up for a story when the tape and the numbers tell me two different stories. Let me walk through it the way I'd walk it in front of the committee. First, the growth is undeniably real — 67.3% annualized revenue growth is the kind of top-line expansion that almost never shows up at this scale, and that earns a near-max score on the growth/momentum bucket (7.8/10). But here's the problem that keeps me from being aggressive: EPS is only compounding at 14.0% annualized against 67% reve"
+      }
+    },
+    "rakesh_jhunjhunwala_analyst": {
+      "NVDA": {
+        "signal": "bearish",
+        "confidence": 66.0,
+        "reasoning": "Let me be very clear about something before I say anything else: this is not a business problem. This is a price problem. And in my book, a wonderful business at a silly price is still a silly investment.\n\nWHAT I ABSOLUTELY LOVE ABOUT THIS BUSINESS\n\nFirst, the circle of competence — I understand what NVIDIA does. It sells the pickaxes for the new gold rush, and right now it owns the pickaxe business. The moat is real and it is not just the chip. It is CUDA — fifteen-plus years of software, devel"
+      }
+    },
+    "fundamental_analyst": {
+      "NVDA": {
+        "signal": "neutral",
+        "confidence": 50.0,
+        "reasoning": "{'profitability_signal': {'signal': 'bullish', 'details': 'ROE: 101.49%, Net Margin: 63.06%, Op Margin: 65.02%'}, 'growth_signal': {'signal': 'bearish', 'details': 'Revenue Growth: N/A, Earnings Growth: N/A'}, 'financial_health_signal': {'signal': 'bullish', 'details': 'Current Ratio: 3.91, D/E: 0.07'}, 'price_ratios_signal': {'signal': 'bearish', 'details': 'P/E: 13.95, P/B: 26.81, P/S: 19.53'}}"
+      }
+    },
+    "growth_analyst": {
+      "NVDA": {
+        "signal": "bearish",
+        "confidence": 64.0,
+        "reasoning": "{'historical_growth': {'score': 0, 'revenue_growth': None, 'revenue_trend': 0.0, 'eps_growth': None, 'eps_trend': 0.0, 'fcf_growth': None, 'fcf_trend': 0.0}, 'growth_valuation': {'score': 0, 'peg_ratio': None, 'price_to_sales_ratio': 19.52824818441086}, 'margin_expansion': {'score': 0.4, 'gross_margin': 0.7499669734466511, 'gross_margin_trend': -0.04440656224705029, 'operating_margin': 0.6502414608011508, 'operating_margin_trend': -0.050073667703971744, 'net_margin': 0.630586991941521, 'net_marg"
+      }
+    },
+    "news_sentiment_analyst": {
+      "NVDA": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "{'news_sentiment': {'signal': 'neutral', 'confidence': 0.0, 'metrics': {'total_articles': 0, 'bullish_articles': 0, 'bearish_articles': 0, 'neutral_articles': 0, 'articles_classified_by_llm': 0}}}"
+      }
+    },
+    "sentiment_analyst": {
+      "NVDA": {
+        "signal": "bearish",
+        "confidence": 94.3,
+        "reasoning": "{'insider_trading': {'signal': 'bearish', 'confidence': 94, 'metrics': {'total_trades': 754, 'bullish_trades': 43, 'bearish_trades': 711, 'weight': 0.3, 'weighted_bullish': 12.9, 'weighted_bearish': 213.3}}, 'news_sentiment': {'signal': 'neutral', 'confidence': 0, 'metrics': {'total_articles': 0, 'bullish_articles': 0, 'bearish_articles': 0, 'neutral_articles': 0, 'weight': 0.7, 'weighted_bullish': 0.0, 'weighted_bearish': 0.0}}, 'combined_analysis': {'total_weighted_bullish': 12.9, 'total_weigh"
+      }
+    },
+    "technical_analyst": {
+      "NVDA": {
+        "signal": "neutral",
+        "confidence": 0.0,
+        "reasoning": "Analysis failed: 'messages'"
+      }
+    },
+    "valuation_analyst": {
+      "NVDA": {
+        "signal": "bearish",
+        "confidence": 100.0,
+        "reasoning": "{'dcf_analysis': {'signal': 'bearish', 'details': 'Value: $1,308,422,504,676.25, Market Cap: $3,207,204,700,160.00, Gap: -59.2%, Weight: 35%\\n  WACC: 10.5%, Bear: $861,330,318,790.00, Bull: $1,708,479,038,771.65, Range: $847,148,719,981.65'}, 'owner_earnings_analysis': {'signal': 'bearish', 'details': 'Value: $876,811,106,989.10, Market Cap: $3,207,204,700,160.00, Gap: -72.7%, Weight: 35%'}, 'residual_income_analysis': {'signal': 'bearish', 'details': 'Value: $1,354,038,182,857.14, Market Cap: $"
+      }
+    }
+  },
+  "risk_profile": {
+    "ticker": "NVDA",
+    "end_date": "2026-04-16",
+    "trend": {
+      "dimension": "trend",
+      "direction": "bullish",
+      "strength": 0.775,
+      "contributing_signals": 3,
+      "source_analysts": [
+        "market_analyst"
+      ],
+      "key_claims": [
+        "cl_600fb625",
+        "cl_41a26418",
+        "cl_86b6a4af",
+        "cl_01a8035e",
+        "cl_8735b170"
+      ],
+      "note": ""
+    },
+    "valuation": {
+      "dimension": "valuation",
+      "direction": "neutral",
+      "strength": 0.5,
+      "contributing_signals": 3,
+      "source_analysts": [
+        "fundamentals_analyst"
+      ],
+      "key_claims": [
+        "cl_7440b847",
+        "cl_7e55aaa0",
+        "cl_1d34d88e",
+        "cl_5973f7ef",
+        "cl_2b3c26bd"
+      ],
+      "note": ""
+    },
+    "tail_risk": {
+      "dimension": "tail_risk",
+      "direction": "neutral",
+      "strength": 0.0,
+      "contributing_signals": 0,
+      "source_analysts": [
+        "tail_risk_framework"
+      ],
+      "key_claims": [],
+      "note": "no tail_risk framework view available"
+    },
+    "catalyst": {
+      "dimension": "catalyst",
+      "direction": "neutral",
+      "strength": 0.5,
+      "contributing_signals": 3,
+      "source_analysts": [
+        "news_analyst"
+      ],
+      "key_claims": [
+        "cl_b479f321",
+        "cl_78b9233c",
+        "cl_b3df5442",
+        "cl_60a58f79",
+        "cl_d2ac7780"
+      ],
+      "note": ""
+    },
+    "sentiment": {
+      "dimension": "sentiment",
+      "direction": "neutral",
+      "strength": 0.5,
+      "contributing_signals": 3,
+      "source_analysts": [
+        "sentiment_analyst"
+      ],
+      "key_claims": [
+        "cl_ca89bbd4",
+        "cl_87b698c5",
+        "cl_24d8c17f",
+        "cl_ae9f04b2",
+        "cl_9be7c817"
+      ],
+      "note": ""
+    },
+    "framework_views": {},
+    "scenarios": {},
+    "overall_weights": {},
+    "falsifiers": [],
+    "confidence": 0.15500000000000003,
+    "overall_verdict": "neutral",
+    "overall_score": 0.15500000000000003,
+    "rating": "Overweight",
+    "meta": {
+      "builder": "w3a_rule_only",
+      "total_signals": 12,
+      "dimension_weights": {
+        "trend": 0.2,
+        "valuation": 0.25,
+        "tail_risk": 0.2,
+        "catalyst": 0.15,
+        "sentiment": 0.2
+      }
+    }
+  },
+  "final_rating": "Underweight",
+  "reasoning_mode": "framework",
+  "price_at_decision": 198.1190948486328,
+  "price_at_1m": null,
+  "price_at_3m": null,
+  "price_at_6m": null,
+  "outcome": "pending",
+  "outcome_details": null,
+  "meta": {
+    "agent": "portfolio_manager",
+    "decision_length": 12834,
+    "has_risk_profile": true
+  }
+}
